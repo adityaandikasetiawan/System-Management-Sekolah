@@ -1,0 +1,134 @@
+[
+  {
+    "file": "app.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 4,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "cms-contact.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 0,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "cms-site.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 0,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "cms.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 3,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "page-view.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 2,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "portal.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 8,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "unit-contact.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 0,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "unit-live.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 0,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "unit-site.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 0,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "workspace-v09.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 0,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  },
+  {
+    "file": "workspace.js",
+    "syntax_ok": true,
+    "sink_counts": {
+      "innerHTML": 1,
+      "outerHTML": 0,
+      "insertAdjacentHTML": 0,
+      "document.write": 0,
+      "eval": 0
+    },
+    "syntax_error": ""
+  }
+]

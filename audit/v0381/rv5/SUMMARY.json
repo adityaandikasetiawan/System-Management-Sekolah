@@ -1,0 +1,13 @@
+{
+  "mapping_counts": {
+    "Fresh linked evidence (partial)": 12,
+    "No explicit test reference": 7,
+    "Historical linked evidence (partial)": 85
+  },
+  "fresh_tests": 13,
+  "discovered_tests": 153,
+  "application_tests_discovered": 114,
+  "toolkit_tests_discovered": 39,
+  "formal_acceptance_approved": 0,
+  "gate_issues": 132
+}

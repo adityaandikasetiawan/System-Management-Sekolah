@@ -1,0 +1,3 @@
+# Discipline usage
+
+Admin creates kind (category, name, points, severity); teacher with existing class grant or counselor/admin creates pending incident for active student. Independent counselor/admin approves or rejects; approved record may be voided with reason. Master changes do not alter snapshots. Student and linked parent see approved records without narrative. Staff can read scoped records; history endpoint restricted to counselor/admin. Workspace supports create, decision and per-student report; master edit and history API only. Legacy count separate; legacy writes still possible, reconciliation required before operational cutover. Current unit and teacher class grants used; historical scope and class/semester reporting pending. No automated sanctions.

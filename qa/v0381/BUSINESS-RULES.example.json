@@ -1,0 +1,6 @@
+[
+ {"id":"academic-orphan","kind":"orphan","table":"roster","column":"student_id","parent_table":"student","parent_key":"id"},
+ {"id":"academic-duplicate","kind":"duplicate","table":"roster","columns":["student_id","term"]},
+ {"id":"academic-dates","kind":"date_order","table":"roster","start":"starts","end":"ends"},
+ {"id":"ledger-balance","kind":"ledger","table":"ledger","group":"tx","debit":"debit","credit":"credit"}
+]

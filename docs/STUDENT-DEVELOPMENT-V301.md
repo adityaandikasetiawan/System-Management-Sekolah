@@ -1,0 +1,3 @@
+# v0.30.1-dev — Student Development
+Baseline v0.30.0. Adds counselor-owned sessions, optional approved discipline reference, append-only followups, and independently reviewed achievements with scoped student/guardian portfolio. Workspace forms included. No production readiness claim.
+Two targeted integration tests passed (5.52s). Browser, full regression, UAT not run. Notes stored in SQLite without application-level encryption; database operators can access them. No reassignment, duration overlap checks, student booking, evidence uploads, retention policy, or category masters. Achievement review history stored but no dedicated history endpoint. Legacy discipline remains separate. Existing backlog preserved.

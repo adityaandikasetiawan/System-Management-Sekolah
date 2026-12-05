@@ -1,0 +1,100 @@
+test_case,previous_checkpoint,current_checkpoint,cumulative_status,duration_seconds_current
+tests/test_academic_calendar_v302.py::test_academic_calendar,Not run,Not run,Not run,
+tests/test_academic_completion.py::test_batch_and_correction,Not run,Not run,Not run,
+tests/test_academic_directory.py::test_directory,Not run,Not run,Not run,
+tests/test_academic_integration_v371.py::test_active_roster_writes_and_history,Not run,Not run,Not run,
+tests/test_academic_lifecycle.py::test_teaching_lifecycle,Not run,Not run,Not run,
+tests/test_academic_master.py::test_master,Not run,Not run,Not run,
+tests/test_academic_reports.py::test_report_workflow,Not run,Not run,Not run,
+tests/test_academic_structure.py::test_structure,Not run,Not run,Not run,
+tests/test_academic_structure.py::test_legacy_upgrade_and_cookie_workflow,Passed,Not run,Passed,
+tests/test_academic_teaching.py::test_teaching,Passed,Not run,Passed,
+tests/test_academic_unit_transfer_v2417.py::test_unit_transfer_guard_and_scoped_history,Passed,Not run,Passed,
+tests/test_academic_v24.py::test_academic_records_workflow,Passed,Not run,Passed,
+tests/test_advanced_analytics_v361.py::test_advanced_analytics,Passed,Not run,Passed,
+tests/test_all_routes_security_v18.py::test_all_private_routes_reject_anonymous,Passed,Not run,Passed,
+tests/test_api_object_policy_v17.py::test_teacher_cannot_access_other_class_object_or_change_ownership,Passed,Not run,Passed,
+tests/test_api_rate_v2417.py::test_shared_rate_limit,Passed,Not run,Passed,
+tests/test_api_v14.py::test_scoped_api_detail_update_archive,Passed,Not run,Passed,
+tests/test_asset_directory_v320.py::test_asset_directory,Passed,Not run,Passed,
+tests/test_asset_operations_v321.py::test_asset_operations,Passed,Not run,Passed,
+tests/test_asset_reporting_v322.py::test_asset_reporting,Passed,Not run,Passed,
+tests/test_audit_filter_v377.py::test_audit_filters_and_scope,Passed,Not run,Passed,
+tests/test_browser_v08.py::test_cookie_login_csrf_and_logout,Passed,Not run,Passed,
+tests/test_class_grant_review_v2417.py::test_grant_review_permissions_and_revoke,Passed,Not run,Passed,
+tests/test_cms_media_v271.py::test_media_lifecycle,Passed,Not run,Passed,
+tests/test_cms_publication_v273.py::test_publication_restore_contact,Passed,Not run,Passed,
+tests/test_cms_site_v272.py::test_site_settings_articles,Passed,Not run,Passed,
+tests/test_cms_v11.py::test_cms_unit_isolation_and_publication,Passed,Not run,Passed,
+tests/test_dapodik_staging_v3782.py::test_dapodik_staging,Passed,Not run,Passed,
+tests/test_dashboard_v340.py::test_dashboard_period_and_scope,Passed,Not run,Passed,
+tests/test_discipline_v300.py::test_discipline,Passed,Not run,Passed,
+tests/test_employee_notifications_v352.py::test_employee_notifications,Passed,Not run,Passed,
+tests/test_employee_portal_v332.py::test_employee_portal,Passed,Not run,Passed,
+tests/test_exam_management_v283.py::test_exam_management,Passed,Not run,Passed,
+tests/test_exam_operations_v284.py::test_exam_operations,Not run,Not run,Not run,
+tests/test_exam_scope_v374.py::test_exam_current_roster,Not run,Not run,Not run,
+tests/test_finance_aid_v264.py::test_aid_and_reconciliation,Not run,Passed,Passed,2.670
+tests/test_finance_billing_v252.py::test_finance_billing,Not run,Passed,Passed,2.547
+tests/test_finance_finalize_v268.py::test_finalize_reconciliation,Not run,Passed,Passed,2.702
+tests/test_finance_gateway_v255.py::test_gateway_sandbox,Not run,Passed,Passed,2.326
+tests/test_finance_guardian_v20.py::test_parent_payment_history_cross_unit_and_unlinked_denied,Not run,Passed,Passed,2.000
+tests/test_finance_history_v372.py::test_finance_historical_read_after_transfer,Not run,Passed,Passed,2.954
+tests/test_finance_notification_v3783.py::test_finance_notification_gaps,Not run,Passed,Passed,2.787
+tests/test_finance_operations_v250.py::test_finance_operations,Not run,Passed,Passed,2.873
+tests/test_finance_payment_review_v263.py::test_payment_review_and_adjustments,Not run,Passed,Passed,3.285
+tests/test_finance_reports_v269.py::test_xlsx_and_pdf_v269,Not run,Passed,Passed,2.792
+tests/test_finance_schedule_v262.py::test_schedule_and_approval,Not run,Passed,Passed,2.442
+tests/test_frontend_v376.py::test_workspace_request_and_form,Not run,Not run,Not run,
+tests/test_guardian_announcements_v18.py::test_guardian_announcements_scoped_by_linked_child_and_class,Not run,Not run,Not run,
+tests/test_historical_roster_v2417.py::test_historical_roster_date_boundaries_and_exit,Not run,Not run,Not run,
+tests/test_hr_directory_v310.py::test_hr_directory,Not run,Not run,Not run,
+tests/test_hr_documents_v312.py::test_hr_documents,Not run,Not run,Not run,
+tests/test_hr_operations_v313.py::test_hr_operations,Not run,Not run,Not run,
+tests/test_hr_time_v311.py::test_hr_time,Not run,Not run,Not run,
+tests/test_identity_v07.py::test_unit_user_isolation_and_session_revocation,Not run,Passed,Passed,2.279
+tests/test_integrated_reporting_v360.py::test_integrated_reporting,Not run,Not run,Not run,
+tests/test_integrated_v09.py::test_end_to_end_school_workflow_and_unit_isolation,Not run,Not run,Not run,
+tests/test_integration_v370.py::test_guardian_revocation_persists_and_finance_scope,Not run,Passed,Passed,3.706
+tests/test_library_circulation_v291.py::test_circulation,Not run,Not run,Not run,
+tests/test_library_notifications_v352.py::test_library_notifications,Not run,Not run,Not run,
+tests/test_library_reporting_v292.py::test_reporting,Not run,Not run,Not run,
+tests/test_library_v290.py::test_library,Not run,Not run,Not run,
+tests/test_lms_grading_v282.py::test_lms_grading,Not run,Not run,Not run,
+tests/test_lms_notifications_v3511.py::test_lms_notifications,Not run,Not run,Not run,
+tests/test_lms_scope_v374.py::test_lms_grade_integrity,Not run,Not run,Not run,
+tests/test_lms_tasks_v281.py::test_lms_tasks,Not run,Not run,Not run,
+tests/test_lms_v280.py::test_lms,Not run,Not run,Not run,
+tests/test_management_portal_v333.py::test_management_portal,Not run,Not run,Not run,
+tests/test_notification_center_v350.py::test_notifications,Not run,Not run,Not run,
+tests/test_notification_delivery_v353.py::test_delivery,Not run,Not run,Not run,
+tests/test_notification_templates_v3781.py::test_notification_templates,Not run,Not run,Not run,
+tests/test_password_reset_v378.py::test_password_reset,Not run,Passed,Passed,3.659
+tests/test_payment_notification_v3511.py::test_payment_rejection_notification,Not run,Passed,Passed,2.332
+tests/test_ppdb_integration_v373.py::test_legacy_admission_guards,Not run,Not run,Not run,
+tests/test_ppdb_lifecycle_v2610.py::test_lifecycle,Not run,Not run,Not run,
+tests/test_ppdb_public_receipt_v269.py::test_public_receipt_v269,Not run,Not run,Not run,
+tests/test_ppdb_receipt_v268.py::test_registration_receipt,Not run,Not run,Not run,
+tests/test_ppdb_registration_v267.py::test_registration_payment,Not run,Not run,Not run,
+tests/test_ppdb_selection_v266.py::test_document_selection,Not run,Not run,Not run,
+tests/test_ppdb_v26.py::test_managed_ppdb,Not run,Not run,Not run,
+tests/test_public_access.py::test_public_cms_isolation,Not run,Not run,Not run,
+tests/test_rbac_matrix_v13.py::test_module_permission_matrix_and_object_guards,Not run,Passed,Passed,2.520
+tests/test_rbac_v12.py::test_rbac_multi_child_teacher_unit_and_cms,Not run,Passed,Passed,2.560
+tests/test_role_boundary_v20.py::test_sensitive_routes_deny_non_privileged_roles,Not run,Passed,Passed,3.182
+tests/test_roles_v19.py::test_all_roles_catalog_permissions_and_denials,Not run,Passed,Passed,2.743
+tests/test_school_services_v16.py::test_school_services_integrity_and_access,Not run,Not run,Not run,
+tests/test_student_development_v301.py::test_student_development,Not run,Not run,Not run,
+tests/test_student_notifications_v351.py::test_student_notifications,Not run,Not run,Not run,
+tests/test_student_portal_v330.py::test_portal,Not run,Not run,Not run,
+tests/test_student_search_v21.py::test_student_search_is_role_and_unit_scoped,Not run,Not run,Not run,
+tests/test_support_counseling_v375.py::test_inactive_counseling_schedule,Not run,Not run,Not run,
+tests/test_support_library_v375.py::test_inactive_borrower_renewal,Not run,Not run,Not run,
+tests/test_teacher_portal_v331.py::test_teacher_portal,Not run,Not run,Not run,
+tests/test_traceability_v377.py::test_traceability_integrity,Passed,Not run,Passed,
+tests/test_traceability_v377.py::test_live_inventory,Passed,Not run,Passed,
+tests/test_traceability_v378.py::test_release_traceability_and_inventory,Passed,Not run,Passed,
+tests/test_traceability_v378.py::test_recovery_ui_source_wiring,Passed,Not run,Passed,
+tests/test_v10_export.py::test_offline_export_and_hash_verification,Not run,Not run,Not run,
+tests/test_whatsapp_delivery_v3531.py::test_whatsapp_delivery,Not run,Not run,Not run,
+tests/test_workflows_v15.py::test_cross_module_workflows,Not run,Not run,Not run,

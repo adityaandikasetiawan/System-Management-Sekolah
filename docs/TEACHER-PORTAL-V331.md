@@ -1,0 +1,4 @@
+# Teacher Portal v0.33.1-dev
+GET /api/v1/teacher-portal/overview (teacher only, authenticated, no-store).
+Read-only projection: current active semester assignments, weekly allocated periods, schedule, active class roster, non-archived courses/tasks, published upcoming proctor assignments, own active linked employee profile, attendance last 30 days, leave status, own/assigned work and asset requests, targeted calendar. No new tables. No student contact data or leave reasons. Up to 100 rows per group with truncation indicator; workload calculated over all matching allocations. Current unit only. Transactional modules remain accessible via existing authorized menus.
+Limitations: no historical roster, session reschedule overlay, submission counts or grade summary, no full proctor/operations/asset fixtures in new test, no browser/UAT, no legacy endpoint re-audit; SQLite dev only. No production readiness claim.

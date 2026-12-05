@@ -1,0 +1,77 @@
+﻿ID,Priority,Status,Remaining work
+FIN-001,P1,Partial,Fee catalog and effective tariff versions integrated; legacy fee reconciliation and browser validation pending
+FIN-002,P0,Partial,"Scheduler worker, preview and durable approval integrated; actual deployment schedule, historical/future roster, maker-checker policy and catch-up pending"
+FIN-003,P0,Partial / integrated core,"Proof review, refund/reversal, keyed legacy retry and net ledger integrated; unkeyed legacy retries, global bank reference reconciliation, actual bank/provider refunds, storage encryption/retention, separate refund approval, browser validation and load/stress testing remain"
+FIN-004,P1,Partial,"Policy master, manual eligibility evidence, independent approval, invoice allocation integrated; automatic eligibility, recurring/student-wide aid, stacking, revocation, historical reconciliation and browser checks pending"
+FIN-005,P0,Partial,"VA/QRIS channel selection, sandbox status event deduplication, test receipt integrated; live merchant validation, production ledger posting, settlement, provider refunds, timeout recovery and webhook load/replay controls remain"
+FIN-006,P1,Partial,Adjustment/refund PDF and sandbox receipt integrated; legacy snapshot reconciliation and PDF visual validation remain
+FIN-007,P1,Partial,"Account catalog, atomic simple CSV import and audited unmatch integrated; legacy free-text account reconciliation, XLSX import, split/aggregate match, settlement, formal PDF reports and actual reconciliation pending; v269 adds bounded XLSX import and summary PDFs for cash/reconciliation. Detailed PDF rows and visual checks, legacy reconciliation and split matches remain."
+FIN-008,P1,Partial,Outbound WhatsApp email SMS templates scheduled delivery retry
+FIN-009,P0,Partial,Exhaustive RBAC object matrix load pentest browser business UAT
+PPDB-001,P0,Partial,"Private JPEG/PNG checklist, review/resubmit and name+phone duplicate heuristic integrated; PDF, encryption, antivirus, retention, stronger identity verification and legacy path reconciliation pending"
+PPDB-002,P1,Partial,"Weighted criteria, scoring and ranking integrated; configuration edit/versioning, automatic rank-based decision, period lifecycle, class quotas and future-year enrollment pending"
+PPDB-003,P1,Partial,"Period registration fee, acceptance bill snapshot, full manual cash/transfer proof review, private tracking, exact amount approval, atomic invoice/payment posting at enrollment integrated; pre-enrollment receipts excluded from main ledger until enrollment; provider checkout, applicant PDF receipt before enrollment, refund/withdrawal, deadline extension, future-year activation, account provisioning, communications and recovery remain. Staff-only pre-enrollment PDF and receipts register now implemented; applicant self-service PDF, full reconciliation, refund/withdrawal, future activation and account provisioning remain.; v269 adds applicant PDF via tracking code; account provisioning, future activation, refund/withdrawal, deadline extension, pre-enrollment reconciliation and notification remain. v2610: explicit account creation with rotation and verified multi-child guardian link, unpaid withdrawal and deadline extension integrated. Automatic provisioning, future-year activation, paid withdrawal/refund, pre-enrollment reconciliation and notifications remain."
+PPDB-004,P0,Pending,Legacy public route policy and end-to-end browser UAT
+ACA-REMAIN,P0,Open,Prior academic open findings retained in earlier audit registers
+INFRA,P0,Open,Production database backup restore monitoring TLS secrets deployment
+PPDB-F01,P1,Partial,Admin-initiated provisioning tested; auto-provision at enrollment and legacy account uniqueness remain
+PPDB-F02,P1,Partial,Verified guardian linkage tested; automatic identity verification and secure delivery remain
+PPDB-F05,P0,Partial,Unpaid withdrawal tested; paid withdrawal/refund remain
+CMS-270,P0,Partial,"Published snapshots, revisions, templates, media library and drag-drop code integrated; browser validation, restore, identity UI, dynamic news, contact submissions and SEO remain"
+CMS-271,P1,Partial,"JPEG/PNG media, search, preview, safe delete, reorder, duplication and layout integrated; browser validation, touch drag-drop, media metadata editing, revision retention, pagination, quotas and object storage remain"
+CMS-272,P1,Partial,"Unit branding, flat page menu, article CRUD/search and server-rendered article SEO, dynamic sitemap implemented; category master, nested navigation, article publication snapshots, page canonical/OG, full theme consistency, contact submissions, browser validation and UAT pending"
+CMS-273,P1,Partial,"Article snapshot, explicit unpublish, page restore to draft, public contact form and private inbox integrated; review, scheduled publishing, archive, nested navigation, category master, page canonical/OG/SSR, full theme consistency, PPDB unit linkage, inbox pagination/retention and spam protection remain. Browser and UAT deferred."
+LMS-280,P0,Partial integrated,"Course per active teaching assignment, PDF/link/text and student progress implemented; separate module/category master, UI search, other document formats, historical access, semester date enforcement, assignment submission and grading pending"
+LMS-281,P0,Partial integrated,"Task create/edit/archive, private PDF attachment, text/PDF submissions, immutable attempts, late flag, current roster and frontend integrated; grading, historical roster/access, deadline extensions, malware scanning, other formats, pagination, retry idempotency and browser verification pending"
+LMS-282,P0,Partial integrated,"Score revisions, published feedback, one academic grade per task/student, task weighting and legacy correction guard integrated; historical roster, published report refresh workflow, grade withdrawal, grade dashboard KPIs, browser and UAT pending"
+EXAM-283,P0,Partial integrated,"Period create, exam schedule, room allocation and published schedules implemented; period edit/archive, historical roster, timetable/proctor conflict, reschedule, cards, attendance, legacy routes, filters, browser and UAT pending"
+EXAM-284,P0,Partial integrated,"Individual/bulk PDF per exam, proctors, room roster and attendance history integrated; grade integration, period-wide card, historical snapshots, proctor timetable conflicts, browser verification and UAT pending"
+LIB-290,P0,Partial integrated,"Unit-scoped relational catalogue, category and copy APIs, search and archive; legacy migration, loan-aware availability, covers, full edit UI and browser/UAT pending"
+LIB-291,P0,Partial integrated,"Copy-level student loans, policy, renewals, automatic late fees, condition return, loan-aware stock, legacy guard and transfer guard; legacy migration, teacher borrowers, multi-copy batches, fine payments and finance posting, frontend pagination and browser/UAT pending."
+LIB-REPORT-V292,P1,Partial,"Scoped date-of-borrow reports, status filters, JSON and XLSX integrated and tested; PDF, historical snapshots, fine payment/waiver and finance posting, legacy reconciliation, portal KPI and browser verification pending"
+DISC-300,P0,Partial integrated,"Unit-scoped violation master, independent approval/rejection/void, snapshot points, student/guardian summary, workspace; legacy reconciliation, class reports, evidence, sanctions, year scope, history UI and UAT pending"
+DEV-301,P0,Partial integrated,"Counselor-owned sessions, approved discipline reference, followups, achievement review and scoped portfolio; evidence, master categories, reassignment, duration conflicts, retention, review history UI, browser and UAT pending"
+CAL-001,P1,Partial,"Calendar events, holidays, role-targeted announcements and read markers integrated; class targeting, exam and semester integration, legacy reconciliation, notifications, browser validation pending"
+HR-001,P0,Partial,"Directory, department/position creation, unit scope and history tested; master edit/deactivation, identity reconciliation, documents and contract lifecycle pending"
+HR-002,P0,Partial,"Existing account link validated at HR writes; coordinated account activation/deactivation, teacher edits and linked transfer integration pending"
+HR-003,P1,Partial,"Unit work policy, manual attendance, correction history, annual quota and independent leave approval integrated; self punches, rotating shifts, workday calendar, aggregate reporting, history UI, legacy reconciliation and operational workflows pending"
+HR-004,P1,Pending,"HR export, browser validation and PostgreSQL migration"
+HR-005,P0,Partial,"Private PDF upload/list/download and contract history with overlap validation; correction, termination, expiration notifications, encryption, scanning, retention and browser validation pending"
+HR-006,P1,Pending,"Operational request approval, task assignment and completion; monthly HR summaries and export pending"
+HR-OPS-313,P1,Partial Integrated,"Core requests, review, assignment, completion, history and reports implemented; category edit/archive, reassignment, attachments, procurement, notifications, historical snapshots, frontend pagination, browser/UAT pending"
+ASSET-320,P0,Partial Integrated,"Unit scoped categories, asset register, location/custodian references, history, archive, search, guards and workspace; cross-unit transfer, photographs, QR/barcode, maintenance, reporting, legacy reconciliation and browser/UAT pending"
+ASSET-321,P0,Partial Integrated,"Loan and maintenance lifecycle, exclusive reservation, employee assignment, condition/cost, history, workspace; cross-unit transfer, recurring schedule, HR work order linkage, attachments, independent acceptance, reporting, browser/UAT pending"
+ASSET-322,P1,Partial Integrated,"Report JSON/XLSX and snapshot stock count, observations, discrepancies, independent review; automatic reconciliation, observation revision history, PDF, QR/barcode, count export, browser/UAT pending"
+PORTAL-330,P0,Partial Integrated,"Scoped student/parent overview and selector; full populated schedule/exam/LMS/loan testing, history policy, pagination, payment/download UX, legacy route audit, browser/UAT pending"
+TCH-331,P1,Partial,"Teacher portal read-only; pending submission monitoring, grade summaries, session changes, historical scope, populated exam/ops/asset tests, browser/UAT"
+ESS-332,P1,Partial,"Employee overview and leave submission; pending correction workflow, private document access, historical snapshots, populated asset/operations tests, browser/UAT"
+PORTAL-333,P1,Partial,"Management aggregate API and workspace integrated; timetable, period filters, legacy RBAC audit, browser and UAT pending"
+DSH-340,P1,Partial,"Shared dashboard UI, unit and attendance filter and PPDB distribution integrated; full browser validation, global period filters, additional trend charts, legacy RBAC audit and UAT pending"
+NTF-001,P1,Partial,"Inbox, announcement preference and read status integrated; domain adapters, high-volume query optimization, live badge, browser and UAT pending"
+NTF-002,P1,Pending,"Academic, finance, HR, library and asset domain notification producers; object-level recipient revalidation"
+NTF-003,P2,Pending,"Email and WhatsApp delivery, retries and delivery audit"
+NTF-351,P1,Partial Integrated,"Live student/guardian invoice, payment, report, attendance and exam projections; populated exam tests, LMS, grade, payment rejection, PPDB identity mapping, scheduler and browser/UAT pending"
+NTF-3511,P1,Partial Integrated,"LMS task, due reminder, published grade and rejected proof projections; PPDB identity, issuance notice, populated exam test, parent LMS test, scheduler and browser/UAT pending"
+NTF-352,P1,Partial Integrated,"Employee leave, contract, lateness, operations and assets; student/guardian library reminders. E2E workflow, rejected leave and maintenance fixtures, durable events, scheduler, gateway, browser/UAT pending."
+NTF-EXT-001,P1,Partial,"Email opt-in digest and worker implemented; live SMTP, verified-contact workflow, WhatsApp, webhook, uncertain-state reconciliation, browser and load tests pending"
+NTF-EXT-002,P1,Partial Integrated,"WA opt-in, outbox, mock adapter, signed webhook and admin log API; approved template/live provider, scheduler, contact verification, admin UI, HTML email, stale/uncertain reconciliation, full QA pending"
+RPT-360-01,P1,Partial,Aggregate reports JSON/XLSX/PDF and daily receipts integrated; historical snapshots and nonzero supporting-module test fixtures pending
+RPT-360-02,P1,Pending,"Detailed grades, graduation, teaching workload, PPDB conversion cohorts, accrual reports"
+RPT-360-03,P1,Pending,"Browser verification, chart rendering, pagination, PDF visual validation, load tests and UAT"
+ANA-361,P1,Partial,"Current aging, monthly and fee receipts, enrollment ratio, allocated workload and published grade distribution implemented; installment aging, historical cohort, semester filter, populated workload and browser/UAT pending"
+INT-370-01,P0,Targeted tests passed,Guardian revocation survives restart; legacy pointer cleared; broader migration and object authorization review pending
+INT-370-02,P0,Partial,Legacy invoice and payment listing scope tightened; audit remaining finance routes
+INT-370-03,P1,Pending,53 FR without recorded evidence; full 104 FR verification and 406 API authorization review pending
+AKD-INT-371,P0,Partial,"Legacy active roster checks tested; linked academic pathways, lifecycle and browser/UAT pending"
+FIN-REG-371,P0,Targeted regression passed,Historical read verified; portal historical integration and full financial audit pending
+PPDB-INT-373,P1,Partial,"Legacy validation tested; managed reverse duplicate check, consent, enrollment after transfer, public website integration pending"
+CMS-INT-373,P1,Partial,"Publication/media regression passed; restart, withdrawal and browser coverage pending"
+LMS-INT-374,P0,Targeted tested,Grade assignment link validation; existing inconsistent links and full audit pending
+EXAM-INT-374,P0,Targeted tested,"Current roster authorization for proctors; historical roster snapshots, online exam engine, browser/UAT pending"
+SUP-LIB-375,P0,Targeted tested,Inactive borrower renewal blocked; returns allowed; historical access and legacy reconciliation pending
+SUP-DEV-375,P0,Targeted tested,Inactive student cannot schedule followup; authorized completion retained; historical counseling policy and duration conflicts pending
+SUP-REG-375,P1,Targeted regression passed,"Discipline, HR operations, assets and ESS regressions passed; wider audit and browser/UAT pending"
+UI-376-01,P0,Targeted tested,Shared workspace form duplicate-submit protection and stale navigation; custom forms and backend idempotency remain
+UI-376-02,P1,Targeted tested,JSON and HTTP errors handled; full route/method/payload audit pending
+UI-376-03,P1,Blocked,Chromium navigation ERR_BLOCKED_BY_ADMINISTRATOR; desktop/tablet/mobile UAT pending
+UI-376-04,P1,Partial,"Literal candidate inventory only; dynamic requests, full 10-role UI and demo replacement pending"

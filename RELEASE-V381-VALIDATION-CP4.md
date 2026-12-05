@@ -1,0 +1,6 @@
+# v0.38.1 Release Validation CP4 (development candidate)
+Baseline CP3 ZIP SHA256 746e25841131687f948d731524f01f874c2a6d0af0c78814b8ecff15fd22dcd5; manifest verified before changes.
+CMS unit option and page button ID attributes now use existing HTML escaping. Node DOM stub regression with synthetic malformed IDs failed before and passed after; backend IDs normally numeric, so this is defense in depth, not evidence of exploitable production XSS. No design changes.
+Three new tests: CMS encoding, parallel login/session isolation/logout-all, password change revocation across sessions. Six existing tests rerun; 9 passed in 17.40s. Tests use synthetic data and temporary SQLite, no browser or real providers.
+104 draft measurable acceptance criteria retain original requirements and candidate evidence references; references are not verified per criterion; approval and formal execution pending. Additional business rules (e.g. deletion/archive, time zone, calculation weights) require owner confirmation.
+Gate remains BLOCKED; no claims of full authorization coverage, PostgreSQL compatibility or production readiness. Full regression after CP3/CP4 changes remains pending. Historical regression 105/105 is not a fresh result.

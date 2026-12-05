@@ -1,0 +1,2905 @@
+[
+  {
+    "method": "GET",
+    "path": "/openapi.json",
+    "result": "excluded",
+    "status": null
+  },
+  {
+    "method": "HEAD",
+    "path": "/openapi.json",
+    "result": "excluded",
+    "status": null
+  },
+  {
+    "method": "POST",
+    "path": "/setup",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/students",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/students/search",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/students",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/attendance",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/attendance/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/grades",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/grades/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/invoices",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/invoices",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/payments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/admissions",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "PATCH",
+    "path": "/admissions/{application_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/audit",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/health",
+    "result": "public-smoke-tested",
+    "status": 200,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/teacher-classes",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units",
+    "result": "public-smoke-tested",
+    "status": 200,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}",
+    "result": "public-smoke-tested",
+    "status": 404,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/units",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/admin/units/{unit_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/modules/{module}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/modules/{module}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/auth/me",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/content",
+    "result": "public-smoke-tested",
+    "status": 404,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/units/mine",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/modules/{module}/{record_id}/status",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/access/roles",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/access/permissions",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/users",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/guardians/{user_id}/students",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/guardians/{user_id}/students",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/guardians/{user_id}/students/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/change-password",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout-all",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/browser/login",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/browser/logout",
+    "result": "public-smoke-tested",
+    "status": 200,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/academic/classes",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/academic/classes",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/academic/attendance-summary",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/academic/grade-summary/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/finance/summary",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/finance/payments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/admissions",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/dashboard/overview",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{unit_id}/pages",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{unit_id}/pages",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/cms/units/{unit_id}/pages/{page_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/cms/units/{unit_id}/pages/{page_id}/status",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/pages",
+    "result": "public-smoke-tested",
+    "status": 404,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/pages/{page_slug}",
+    "result": "public-smoke-tested",
+    "status": 404,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{unit_id}/pages/{page_id}/revisions",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{unit_id}/pages/{page_id}/revisions/{rid}/restore",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{unit_id}/media",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{unit_id}/media",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{unit_id}/media/{mid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/public/cms-media/{unit_id}/{mid}",
+    "result": "public-smoke-tested",
+    "status": 404,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "DELETE",
+    "path": "/cms/units/{unit_id}/media/{mid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{uid}/site-settings",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/cms/units/{uid}/site-settings",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/site-settings",
+    "result": "public-smoke-tested",
+    "status": 404,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{uid}/articles",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{uid}/articles",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/cms/units/{uid}/articles/{aid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "DELETE",
+    "path": "/cms/units/{uid}/articles/{aid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/articles",
+    "result": "public-smoke-tested",
+    "status": 404,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/articles/{article_slug}",
+    "result": "public-smoke-tested",
+    "status": 404,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{uid}/articles/{aid}/unpublish",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/public/units/{slug}/contact",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{uid}/contacts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{uid}/contacts/{mid}/read",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/public/sitemap.xml",
+    "result": "public-smoke-tested",
+    "status": 503,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "result": "public-smoke-tested",
+    "status": 200,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/catalog",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/students/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/students/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/modules/{module}/{record_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/modules/{module}/{record_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/modules/{module}/{record_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/admissions/{application_id}/enroll",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/admissions/{application_id}/enrollment",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/invoices/bulk",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/students/{student_id}/overview",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/units/{unit_id}/operations-summary",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/years",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/years/{year_id}/activate",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/years",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/student-cycle",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library/books",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library/books",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library/loans",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library/loans/{loan_id}/return",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library/loans",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-affairs/incidents",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-affairs/students/{student_id}/incidents",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/calendar/events",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/calendar/events",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/announcements",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/announcements",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/attendance/batch",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/grades/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/grades/{grade_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/teachers",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/teachers",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/teachers/{user_id}/status",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/teachers/{user_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/subjects",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/subjects/{subject_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/subjects",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/teachers/{user_id}/placements",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/teachers/{user_id}/transfer",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/curricula",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/curricula",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/curricula/{curriculum_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/allocations",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/allocations",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/allocations/{allocation_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/academic/allocations/{allocation_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/template",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/export",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/template.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/export.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/directory/{kind}/import.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/directory/{kind}/import",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/semester-periods/{year_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/semester-periods/{year_id}/{semester}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/memberships",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/memberships/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/membership-history/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/memberships/{student_id}/move",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/sessions/{slot_id}/changes",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/sessions/{slot_id}/changes",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/session-roster/{slot_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/session-attendance",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/semester-grades/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/rooms",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/rooms",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/rooms/{room_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/session-attendance/{slot_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/teachers/{teacher_id}/workload-limit",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/assignments/{assignment_id}/history",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/assignments/{assignment_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/assignments/{assignment_id}/pending",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/assignments/{assignment_id}/apply-pending",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/assignments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/assignments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/workload",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/timetable",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/calendar",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/timetable",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/timetable/{slot_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/academic/timetable/{slot_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/linked-grades",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/reports/weights/{assignment_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/reports/normalize/{grade_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/reports/generate/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/reports/student/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/reports/{id}/transition",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/reports/{id}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/memberships/{student_id}/transfer-unit",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/historical-records/{student_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/class-grant-review",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/class-grant-review",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/ledger",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/manual-payments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/receipts/{payment_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/receipts/{payment_id}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/tariffs",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/tariffs",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/finance/tariffs/{tariff_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/billing-runs",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-run",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/finance/invoices/{invoice_id}/discount",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aging",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/invoices/{invoice_id}/installments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/invoices/{invoice_id}/installments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/invoices/{invoice_id}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/cash-report",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/cash-report.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/arrears",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/reminders",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/cash-report.pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/checkout",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/gateway/sandbox/orders",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/orders/{order_id}/reconcile",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/webhook",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/gateway/sandbox/orders/{order_id}/receipt.pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/periods",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/periods",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/periods/{period_id}/quota",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/public/periods",
+    "result": "public-smoke-tested",
+    "status": 200,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/status",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{application_id}/review",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{application_id}/enroll",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/fee-types",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/fee-types",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/fee-types/{fee_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/tariff-versions",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/tariffs/{tid}/versions",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/schedules",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/schedules/{tid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-preview",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-queue",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/billing-queue",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-queue/{qid}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/payment-proofs",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/payment-proofs",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/payment-proofs/{proof_id}/image",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/payment-proofs/{proof_id}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/payments/{payment_id}/adjustments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/payments/{payment_id}/adjustments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/adjustments/{adjustment_id}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aid-policies",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/aid-policies",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/aid-policies/{id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aid-requests",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/aid-requests",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/aid-requests/{id}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aid-report",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-lines",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/statement-lines",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-lines/{id}/match",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/reconciliation",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/reconciliation.pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/periods/{pid}/selection-config",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/periods/{pid}/requirements",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/periods/{pid}/criteria",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications/{aid}/documents",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/public/applications/{aid}/documents/{rid}",
+    "result": "public-smoke-tested",
+    "status": 404,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications/{aid}/documents",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/documents/{did}/image",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/documents/{did}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/applications/{aid}/score",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/periods/{pid}/ranking",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/periods/{period_id}/registration-fee",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications/{aid}/registration",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications/{aid}/registration",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/public/applications/{aid}/registration-proof",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{aid}/registration-payment",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/registration-payments/{pid}/image",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/registration-payments/{pid}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/registration-receipts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/registration-payments/{pid}/receipt.pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications/{aid}/registration-payments/{pid}/receipt.pdf",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/accounts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/accounts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/accounts/{id}/active",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-import",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-lines/{id}/unmatch",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-import.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications/{aid}/accounts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{aid}/accounts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{aid}/guardian-link",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/applications/{aid}/registration-deadline",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{aid}/withdraw",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications/{aid}/lifecycle-events",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/assignments",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/materials",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses/{cid}/materials",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}/progress",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses/{cid}/tasks",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions/{sid}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/roster",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/grades",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/grades",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/reference",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/periods",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/exam-management/periods",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/exam-management/schedules",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/exam-management/schedules/{eid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/roster",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/exam-management/schedules/{eid}/rooms",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/exam-management/schedules/{eid}/rooms/{sid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/exam-management/schedules/{eid}/status",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/proctor-reference",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/proctors",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/exam-management/schedules/{eid}/proctors",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/exam-management/schedules/{eid}/proctors/{rid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/room-roster",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/exam-management/schedules/{eid}/attendance/{sid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/attendance/{sid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/cards.pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-catalog/categories",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-catalog/categories",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/library-catalog/categories/{cid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-catalog/books",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-catalog/books",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/library-catalog/books/{bid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-catalog/books/{bid}/copies",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-catalog/books/{bid}/copies",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/library-catalog/books/{bid}/copies/{cid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/units/{uid}/legacy-check",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/units/{uid}/policy",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/library-circulation/units/{uid}/policy",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/loans",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-circulation/loans",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-circulation/loans/{lid}/renew",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-circulation/loans/{lid}/return",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/units/{uid}/report",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/units/{uid}/report.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/discipline/kinds",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/discipline/kinds",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/discipline/kinds/{kid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/discipline/records",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/discipline/records/{rid}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/discipline/students/{sid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/discipline/records/{rid}/history",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-development/sessions",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-development/sessions",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-development/sessions/{sid}/followups",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-development/sessions/{sid}/followups",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-development/achievements",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-development/achievements/{aid}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-development/students/{sid}/achievements",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic-calendar/entries",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic-calendar/entries",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic-calendar/entries/{eid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic-calendar/entries/{eid}/read",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-directory/masters",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-directory/masters",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-directory/employees",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-directory/employees",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/hr-directory/employees/{eid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-directory/employees/{eid}/history",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/hr-time/units/{uid}/policy",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-time/units/{uid}/policy",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/hr-time/attendance",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-time/attendance",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/hr-time/quotas",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-time/quotas",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-time/leaves",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-time/leaves",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-time/leaves/{lid}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-documents/employees/{eid}/contracts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-documents/employees/{eid}/contracts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-documents/employees/{eid}/documents",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-documents/employees/{eid}/documents",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-documents/employees/{eid}/documents/{did}/pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/categories",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-operations/categories",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-operations/requests",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/requests",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-operations/requests/{rid}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/requests/{rid}/history",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/units/{uid}/report",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/units/{uid}/report.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-directory/references",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-directory/categories",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/asset-directory/categories/{cid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-directory/assets",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-directory/assets",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/asset-directory/assets/{aid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-directory/assets/{aid}/history",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-operations/availability",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-operations/requests",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-operations/requests",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-operations/requests/{rid}/decision",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-operations/requests/{rid}/history",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-reporting/units/{uid}/report",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-reporting/units/{uid}/report.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-reporting/counts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-reporting/counts",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-reporting/counts/{cid}/items",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/asset-reporting/counts/{cid}/items/{aid}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-reporting/counts/{cid}/review",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-portal/students",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-portal/students/{sid}/overview",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/teacher-portal/overview",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/employee-portal/overview",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/management-portal/overview",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notifications",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/notifications/read-all",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/notifications/{notification_id}/read",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notifications/preferences",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/notifications/preferences",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notification-delivery/preferences",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/notification-delivery/preferences",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notification-delivery/summary",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/whatsapp-delivery/preferences",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/whatsapp-delivery/preferences",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/whatsapp-delivery/summary",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/whatsapp-delivery/webhook",
+    "result": "public-smoke-tested",
+    "status": 403,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/whatsapp-delivery/webhook",
+    "result": "public-smoke-tested",
+    "status": 503,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/whatsapp-delivery/log",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/integrated-reporting/overview",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/integrated-reporting/report.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/integrated-reporting/report.pdf",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/password-reset/request",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/password-reset/confirm",
+    "result": "public-smoke-tested",
+    "status": 422,
+    "evidence": "audit/v0381/rv3/PUBLIC-ROUTES.json"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users/{user_id}/password-reset",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notification-templates/{unit_id}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/notification-templates/{unit_id}/{kind}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/notification-templates/{unit_id}/{kind}",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/integrations/dapodik/staging.xlsx",
+    "result": "denied",
+    "status": 401,
+    "evidence": "audit/v0381/rv2/COVERAGE.json (prior checkpoint)"
+  }
+]

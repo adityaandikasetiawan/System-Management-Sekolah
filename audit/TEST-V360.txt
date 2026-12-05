@@ -1,0 +1,5 @@
+...                                                                      [100%]
+3 passed in 9.59s
+
+Node --check workspace-v09.js: PASS
+Python py_compile integrated_reporting.py main.py: PASS

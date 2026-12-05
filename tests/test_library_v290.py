@@ -1,0 +1,44 @@
+import os,subprocess,sys,tempfile
+from pathlib import Path
+
+def test_library():
+ with tempfile.TemporaryDirectory() as d:
+  code=r'''
+from main import app,conn,hash_pw
+from fastapi.testclient import TestClient
+c=TestClient(app)
+with conn() as db:
+ for i in (1,2):db.execute('INSERT INTO units(id,name,slug) VALUES(?,?,?)',(i,'Unit '+str(i),'u'+str(i)))
+ for i,role,unit in [(1,'admin',1),(2,'librarian',1),(3,'librarian',2),(4,'student',1),(5,'student',2)]:db.execute('INSERT INTO users(id,username,password_hash,role,unit_id) VALUES(?,?,?,?,?)',(i,'user'+str(i),hash_pw('password-123456'),role,unit))
+def h(i):
+ r=c.post('/auth/login',json={'username':'user'+str(i),'password':'password-123456'});assert r.status_code==200,r.text
+ return {'Authorization':'Bearer '+r.json()['access_token']}
+a,l,x,s,t=[h(i) for i in range(1,6)]
+def check(r,n):
+ assert r.status_code==n,(r.status_code,r.text)
+ return r.json()
+b='/api/v1/library-catalog/'
+k=check(c.post(b+'categories',headers=l,json={'unit_id':1,'name':'Science'}),201)['id']
+k2=check(c.post(b+'categories',headers=x,json={'unit_id':2,'name':'Science'}),201)['id']
+check(c.post(b+'categories',headers=l,json={'unit_id':2,'name':'Test'}),403)
+check(c.post(b+'categories',headers=l,json={'unit_id':1,'name':'science'}),409)
+d={'unit_id':1,'category_id':k,'code':'B001','title':'Physics','author':'Author','published_year':2026}
+check(c.post(b+'books',headers=s,json=d),403)
+check(c.post(b+'books',headers=a,json={**d,'category_id':k2}),422)
+i=check(c.post(b+'books',headers=l,json=d),201)['id'];p=b+'books/'+str(i)
+check(c.post(b+'books',headers=l,json=d),409)
+check(c.get(p+'/copies',headers=x),403)
+check(c.get(p+'/copies',headers=s),403)
+r={'code':'C001','shelf':'A','condition':'good'}
+j=check(c.post(p+'/copies',headers=l,json=r),201)['id']
+check(c.post(p+'/copies',headers=l,json=r),409)
+assert check(c.get(b+'books?q=physics',headers=s),200)['items'][0]['available']==1
+assert check(c.get(b+'books',headers=t),200)['total']==0
+check(c.put(p+'/copies/'+str(j),headers=l,json={**r,'condition':'damaged'}),200)
+assert check(c.get(b+'books',headers=s),200)['items'][0]['available']==0
+check(c.put(p,headers=l,json={**d,'active':False}),200)
+assert check(c.get(b+'books',headers=s),200)['total']==0
+check(c.post(p+'/copies',headers=l,json={**r,'code':'C002'}),409)
+'''
+  r=subprocess.run([sys.executable,'-c',code],cwd=Path(__file__).resolve().parents[1]/'backend',env={**os.environ,'SMS_DB':str(Path(d)/'test.sqlite')},capture_output=True,text=True)
+  assert r.returncode==0,r.stdout+r.stderr

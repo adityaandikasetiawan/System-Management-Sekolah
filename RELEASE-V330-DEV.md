@@ -1,0 +1,2 @@
+# v0.33.0-dev — Student & Parent Portal
+Baseline v0.32.2-dev. Added two read-only portal operations and default workspace for students/parents. Uses existing SQLite tables and explicit current-unit/guardian scope. No schema migration. See docs/STUDENT-PORTAL-V330.md for scope and limitations. Targeted portal and asset reporting regression tests passed; no production readiness claim. Next v0.33.1 Teacher Portal.

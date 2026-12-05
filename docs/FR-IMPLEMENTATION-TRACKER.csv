@@ -1,0 +1,105 @@
+FR,Modul,Kebutuhan SRS,Status aktual v0.5,Catatan
+FR-01,Auth,Pengguna login dengan akun,Parsial,API dasar tersedia; belum lulus UAT
+FR-02,Auth,Sistem batasi menu sesuai peran,Parsial,API dasar tersedia; belum lulus UAT
+FR-03,Siswa,Admin tambah/ubah/hapus data siswa,Parsial,API dasar tersedia; belum lulus UAT
+FR-04,Siswa,Cari siswa dengan nama/NIS,Parsial,API dasar tersedia; belum lulus UAT
+FR-05,Guru,Admin kelola data guru,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-06,Kelas,Admin buat kelas dan isi siswa,Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-07,Jadwal,Admin susun jadwal pelajaran,Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-08,Absensi,Guru catat absensi per kelas,Parsial,API dasar tersedia; belum lulus UAT
+FR-09,Absensi,Sistem rekap absensi per bulan,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-10,Nilai,Guru input nilai per penilaian,Parsial,API dasar tersedia; belum lulus UAT
+FR-11,Nilai,Sistem hitung rata-rata otomatis,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-12,Rapor,Sistem cetak rapor siswa,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-13,Finance,TU buat tagihan SPP,Parsial,API dasar tersedia; belum lulus UAT
+FR-14,Finance,TU catat pembayaran,Parsial,API dasar tersedia; belum lulus UAT
+FR-15,Finance,Sistem tandai tunggakan,Parsial,API dasar tersedia; belum lulus UAT
+FR-16,Portal,Orang tua & siswa lihat data sendiri,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-17,Laporan,Kepala sekolah lihat dashboard,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-18,Notifikasi,Sistem kirim info tagihan/nilai,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-19,Unit,Admin buat halaman unit pendidikan,Parsial,API unit dan publikasi dasar; CMS workflow belum lengkap
+FR-20,Unit,Admin ubah/nonaktifkan unit,Parsial,API unit dan publikasi dasar; CMS workflow belum lengkap
+FR-21,Unit,Admin tunjuk Admin Unit per unit,Parsial,API unit dan publikasi dasar; CMS workflow belum lengkap
+FR-22,Unit,Admin Unit edit halaman unit sendiri,Parsial,API unit dan publikasi dasar; CMS workflow belum lengkap
+FR-23,Unit,Sistem batasi data unit hanya untuk unit itu,Parsial,API unit dan publikasi dasar; CMS workflow belum lengkap
+FR-24,Unit,"Halaman unit punya profil, logo, kontak",Parsial,API unit dan publikasi dasar; CMS workflow belum lengkap
+FR-25,Finance,"TU kelola jenis biaya (SPP bulanan, uang gedung, seragam, ujian, ekskul)",Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-26,Finance,TU atur nominal biaya per jenjang/kelas,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-27,Finance,TU buat tagihan massal untuk satu kelas/angkatan,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-28,Finance,Sistem buat tagihan SPP otomatis tiap bulan,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-29,Finance,TU catat pembayaran (tunai/transfer),Parsial,API dasar tersedia; belum lulus UAT
+FR-30,Finance,Sistem dukung pembayaran sebagian/cicilan,Parsial,API dasar tersedia; belum lulus UAT
+FR-31,Finance,Sistem beri nomor kuitansi otomatis,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-32,Finance,Sistem cetak kuitansi/bukti bayar (PDF),Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-33,Finance,Sistem hitung sisa tagihan & status (lunas/kurang/nunggak),Parsial,API dasar tersedia; belum lulus UAT
+FR-34,Finance,TU beri diskon/keringanan dengan catatan,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-35,Finance,Sistem rekap pemasukan harian,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-36,Finance,Sistem rekap pemasukan bulanan per jenis biaya,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-37,Finance,Sistem laporan tunggakan per kelas/unit,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-38,Finance,Sistem laporan keuangan per unit,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-39,Finance,TU ekspor laporan ke Excel/PDF,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-40,Finance,Sistem catat riwayat setiap transaksi (audit),Parsial,API dasar tersedia; belum lulus UAT
+FR-41,Finance,Ortu/siswa lihat tagihan & riwayat bayar di portal,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-42,Notifikasi,Sistem kirim pemberitahuan saat tagihan SPP terbit,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-43,Notifikasi,"Isi pesan tagihan: nama siswa, jenis, jumlah, jatuh tempo",Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-44,Notifikasi,Sistem kirim pengingat sebelum jatuh tempo (H-3),Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-45,Notifikasi,Sistem kirim pengingat saat tunggakan lewat tempo,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-46,Notifikasi,Sistem kirim konfirmasi saat pembayaran lunas,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-47,Notifikasi,"Isi pesan lunas: jumlah bayar, sisa, nomor kuitansi",Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-48,Notifikasi,Kirim lewat WhatsApp / email / SMS (sesuai setelan),Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-49,Notifikasi,Admin/TU atur template pesan per unit,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-50,Notifikasi,Sistem catat status kirim (terkirim/gagal) & bisa kirim ulang,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-51,Siswa,Sistem wajibkan & validasi kontak ortu (HP/email) saat simpan,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-52,Siswa,Sistem tolak simpan jika nomor HP kosong/salah format,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-53,PPDB,Calon siswa daftar online (formulir pendaftaran),Parsial,API dasar tersedia; belum lulus UAT
+FR-54,PPDB,Admin verifikasi berkas & seleksi calon,Parsial,API dasar tersedia; belum lulus UAT
+FR-55,PPDB,"Admin terima/tolak calon, kirim pengumuman",Parsial,API dasar tersedia; belum lulus UAT
+FR-56,PPDB,Calon diterima jadi siswa aktif otomatis,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-57,Siklus,Admin jalankan kenaikan kelas tiap tahun ajaran,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-58,Siklus,Admin tandai siswa tinggal kelas,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-59,Siklus,Admin buka tahun ajaran baru,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-60,Siklus,Admin proses kelulusan siswa akhir,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-61,Siklus,Admin catat mutasi (pindah masuk/keluar) dengan surat,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-62,Siklus,Siswa keluar/lulus jadi status nonaktif/alumni,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-63,Auth,Pengguna reset password sendiri lewat email/HP,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-64,Auth,Admin reset password pengguna,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-65,Auth,Pengguna ganti password sendiri,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-66,Perpustakaan,"Admin kelola data buku (judul, stok)",Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-67,Perpustakaan,Petugas catat peminjaman buku,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-68,Perpustakaan,Petugas catat pengembalian & denda telat,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-69,Perpustakaan,Sistem laporan buku dipinjam & telat,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-70,Kesiswaan,Guru/BK catat pelanggaran & poin siswa,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-71,Kesiswaan,Sistem rekap poin pelanggaran per siswa,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-72,Kesiswaan,Ortu lihat catatan pelanggaran anak di portal,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-73,Kalender,"Admin kelola kalender akademik (libur, ujian, acara)",Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-74,Kalender,Admin buat pengumuman untuk unit/kelas,Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-75,Kalender,Pengguna lihat kalender & pengumuman,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-76,Integrasi,Sistem ekspor data siswa/nilai untuk Dapodik,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-77,Integrasi,Sistem ekspor rapor ke format standar (PDF/Excel),Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-78,Absensi,"Absensi punya status: hadir, sakit, izin, alpa, terlambat",Parsial,API dasar tersedia; belum lulus UAT
+FR-79,Absensi,Siswa/ortu lihat rekap absensi di portal,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-80,Audit,"Sistem catat semua aksi penting (login, ubah data, hapus)",Parsial,API dasar tersedia; belum lulus UAT
+FR-81,Audit,Admin lihat log aktivitas & filter per pengguna/tanggal,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-82,Keamanan,Sistem catat & batasi percobaan login gagal,Parsial,API dasar tersedia; belum lulus UAT
+FR-83,E-learning,Guru unggah materi pelajaran (file/link),Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-84,E-learning,Guru buat tugas online dengan batas waktu,Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-85,E-learning,Siswa lihat materi & unduh,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-86,E-learning,Siswa kumpul tugas (unggah file/teks),Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-87,E-learning,Sistem tandai tugas telat,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-88,E-learning,Guru nilai tugas & beri komentar,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-89,E-learning,Nilai tugas masuk ke modul Nilai,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-90,Ujian,Admin buat jadwal ujian per mapel/kelas,Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-91,Ujian,"Admin kelola data ruang (nama, kapasitas)",Fondasi data,"Penyimpanan generik, belum workflow khusus"
+FR-92,Ujian,Admin bagi siswa ke ruang ujian,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-93,Ujian,Sistem cegah bentrok ruang & waktu,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-94,Ujian,Sistem buat kartu ujian siswa (nomor & ruang),Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-95,Ujian,Pengawas lihat daftar peserta per ruang,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-96,Payment,Siswa/ortu bayar tagihan online di portal,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-97,Payment,"Sistem tampilkan pilihan bayar (VA, e-wallet, kartu)",Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-98,Payment,Sistem buka sesi bayar ke payment gateway,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-99,Payment,Gateway kirim konfirmasi (callback) saat bayar sukses,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-100,Payment,Sistem update status tagihan otomatis setelah bayar,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-101,Payment,Sistem buat kuitansi otomatis dari bayar online,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-102,Payment,"Sistem catat transaksi gateway (id, status, waktu)",Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-103,Payment,Sistem tangani bayar gagal/kadaluarsa & bisa ulang,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"
+FR-104,Payment,Sistem rekap pembayaran online vs tunai,Belum diimplementasikan,"Perlu implementasi workflow, validasi, UI, tes"

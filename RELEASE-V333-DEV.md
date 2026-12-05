@@ -1,0 +1,2 @@
+# v0.33.3-dev — Principal & Administration Portal
+Baseline v0.33.2. Added role-specific read-only aggregate API and workspace entry for seven management/support roles. Default landing page for those roles uses new management overview; existing modules retained. See docs/MANAGEMENT-PORTAL-V333.md for metrics and limitations. Integration tests: management portal and ESS regression, 2 passed in 5.74s. No browser/UAT/full regression. Next v0.34.0 integrated dashboard ten roles.

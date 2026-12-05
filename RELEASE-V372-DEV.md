@@ -1,0 +1,3 @@
+# v0.37.2 — Finance historical access remediation
+Read-only invoice/payment history after verified unit transfer is restored for the student and currently linked guardian; unrelated units remain excluded. Existing unit-scoped staff access is retained. No new gateway functionality or production provider verification in this release. Portal overview historical integration, full financial RBAC audit, browser/UAT and PostgreSQL remain open.
+Tests: historical finance, academic unit transfer, system integration (3 passed in 9.95s); gateway sandbox, guardian, finalization (3 passed in 7.26s). FIN-REG-371 reproduced previously and passes now in targeted regression.

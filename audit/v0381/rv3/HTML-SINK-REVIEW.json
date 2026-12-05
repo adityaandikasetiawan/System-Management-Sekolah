@@ -1,0 +1,146 @@
+[
+  {
+    "file": "app.js",
+    "line": 1,
+    "offset": 2047,
+    "context": "Navigation",
+    "review": "Static module list; selected name from menu",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "app.js",
+    "line": 1,
+    "offset": 2341,
+    "context": "Overview",
+    "review": "Static demo content",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "app.js",
+    "line": 2,
+    "offset": 5245,
+    "context": "Module page",
+    "review": "Static module metadata selected from menu",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "app.js",
+    "line": 2,
+    "offset": 6082,
+    "context": "Table rows",
+    "review": "Static demo records; search filters rather than interpolates input",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "cms.js",
+    "line": 6,
+    "offset": 1086,
+    "context": "Unit selector",
+    "review": "Names escaped; unit IDs interpolated without encoding, currently numeric from API",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "cms.js",
+    "line": 7,
+    "offset": 1411,
+    "context": "Page list",
+    "review": "Title/status escaped; page IDs interpolated without encoding, currently numeric from API",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "cms.js",
+    "line": 9,
+    "offset": 2157,
+    "context": "Block editor",
+    "review": "Block text/attribute values escaped; index and layout options locally generated",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "page-view.js",
+    "line": 3,
+    "offset": 777,
+    "context": "Public renderer",
+    "review": "Text and attribute escaping; URL scheme checks; Node regression available",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "page-view.js",
+    "line": 4,
+    "offset": 2846,
+    "context": "Error page",
+    "review": "Error message escaped",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "portal.js",
+    "line": 4,
+    "offset": 2149,
+    "context": "Home",
+    "review": "Static demo data",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "portal.js",
+    "line": 4,
+    "offset": 5208,
+    "context": "Unit filter",
+    "review": "Static unit list; input used only for filtering",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "portal.js",
+    "line": 4,
+    "offset": 5402,
+    "context": "News filter",
+    "review": "Static article list; input used only for filtering",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "portal.js",
+    "line": 5,
+    "offset": 5567,
+    "context": "Missing unit",
+    "review": "Constant markup",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "portal.js",
+    "line": 5,
+    "offset": 5708,
+    "context": "Unit detail",
+    "review": "Unit resolved against static allowlist",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "portal.js",
+    "line": 5,
+    "offset": 7266,
+    "context": "Tab content",
+    "review": "Locally constructed panels from static demo data",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "portal.js",
+    "line": 5,
+    "offset": 7803,
+    "context": "Official pages",
+    "review": "API titles escaped; slug and unit encoded in link",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "portal.js",
+    "line": 6,
+    "offset": 8075,
+    "context": "Admission form",
+    "review": "Constant markup; API results use textContent/DOM methods",
+    "status": "Static reviewed; browser validation pending"
+  },
+  {
+    "file": "workspace.js",
+    "line": 1,
+    "offset": 3406,
+    "context": "Module form",
+    "review": "Constant form markup",
+    "status": "Static reviewed; browser validation pending"
+  }
+]

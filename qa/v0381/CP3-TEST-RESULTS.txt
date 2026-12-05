@@ -1,0 +1,13 @@
+test_archive (test_toolkit.ToolkitTests.test_archive) ... ok
+test_inventory (test_toolkit.ToolkitTests.test_inventory) ... ok
+test_sqlite (test_toolkit.ToolkitTests.test_sqlite) ... ok
+test_unsafe_archive (test_toolkit.ToolkitTests.test_unsafe_archive) ... ok
+test_bad_roles (test_matrix.MatrixTests.test_bad_roles) ... ok
+test_coverage (test_matrix.MatrixTests.test_coverage) ... ok
+test_empty_spec (test_matrix.MatrixTests.test_empty_spec) ... ok
+test_scope_coverage (test_matrix.MatrixTests.test_scope_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.965s
+
+OK

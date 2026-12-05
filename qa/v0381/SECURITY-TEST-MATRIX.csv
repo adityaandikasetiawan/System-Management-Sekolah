@@ -1,0 +1,9 @@
+backlog_id,area,scenario,expected,status,evidence
+SEC-001,Input handling,Use benign malformed values and boundary cases in isolated test environment,No unhandled errors or unintended data access; parameterized queries verified by review,Not executed,
+SEC-002,Output encoding,Render harmless HTML markers in relevant UI fields,Markers displayed as data; no active content execution,Not executed,
+SEC-003,CSRF,Check state-changing cookie-authenticated requests without valid anti-CSRF context,Unauthorized cross-origin changes rejected; review applicability for token-only APIs,Not executed,
+SEC-004,Authentication,"Missing, invalid, expired credentials on protected endpoints",No access or state changes,Not executed,
+SEC-005,Session,"Logout, expiry and session rotation",Invalidated credentials rejected according to policy,Not executed,
+SEC-006,Rate limits,Bounded repeated requests in test environment,Configured limit enforced without harming normal use,Not executed,
+SEC-007,File upload,"Harmless mismatched types, oversized fixture and unauthorized access",Policy enforced; private files inaccessible to unauthorized actors,Not executed,
+SEC-008,Sensitive data,"Review responses, errors and logs with synthetic accounts",No secrets or unauthorized personal data disclosed,Not executed,

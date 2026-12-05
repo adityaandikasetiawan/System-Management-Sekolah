@@ -1,0 +1,2 @@
+# v0.38.1 Actual Checkpoint 2
+Baseline: Actual CP1 (713 files). Fixed case-insensitive Bearer extraction after authentication in logout and admin password reset. Added three targeted tests; four existing tests rerun. 7 passed in 16.41s. Evidence audit/v0381/cp2/tests.xml and tests.txt. Search literal check is not a comprehensive SQL injection audit. CMS media test verifies existing validation and unit isolation; no new upload hardening. XSS, full endpoint coverage, PostgreSQL, full regression and UAT remain open. No production approval. Synthetic test data only.

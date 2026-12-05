@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="4.595" timestamp="2026-12-02T15:50:33.816741+00:00" hostname="3d4b4c0f700f"><testcase classname="tests.test_release_coverage_v381" name="test_release_coverage" time="4.569" /></testsuite></testsuites>

@@ -1,0 +1,7 @@
+Selected tests (actual):
+....                                                                     [100%]
+4 passed in 17.60s
+....                                                                     [100%]
+4 passed in 15.86s
+node --check workspace-v09.js: passed
+python -m compileall -q backend: passed

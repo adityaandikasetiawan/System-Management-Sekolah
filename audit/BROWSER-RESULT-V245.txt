@@ -1,0 +1,3 @@
+Attempt: python tests/browser_academic_structure.py (Chromium via Playwright, disposable local Uvicorn server)
+Result: BLOCKED before UI loaded. Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:42423/site/workspace-v09.html
+No browser workflow or responsive rendering result was obtained. Cookie/CSRF integration independently passed via FastAPI TestClient. JavaScript syntax checked separately. Do not record as browser test passed.

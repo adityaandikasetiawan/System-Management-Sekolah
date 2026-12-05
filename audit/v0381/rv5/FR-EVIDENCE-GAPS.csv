@@ -1,0 +1,8 @@
+ID,Module,Requirement,Evidence mapping status,Reviewed scope / gaps
+FR-03,Siswa,Admin tambah/ubah/hapus data siswa,No explicit test reference,Candidate reference linkage only; individual assertions and owner acceptance not verified.
+FR-06,Kelas,Admin buat kelas dan isi siswa,No explicit test reference,Candidate reference linkage only; individual assertions and owner acceptance not verified.
+FR-07,Jadwal,Admin susun jadwal pelajaran,No explicit test reference,Candidate reference linkage only; individual assertions and owner acceptance not verified.
+FR-20,Unit,Admin ubah/nonaktifkan unit,No explicit test reference,Candidate reference linkage only; individual assertions and owner acceptance not verified.
+FR-51,Siswa,Sistem wajibkan & validasi kontak ortu (HP/email) saat simpan,No explicit test reference,Candidate reference linkage only; individual assertions and owner acceptance not verified.
+FR-52,Siswa,Sistem tolak simpan jika nomor HP kosong/salah format,No explicit test reference,Candidate reference linkage only; individual assertions and owner acceptance not verified.
+FR-80,Audit,"Sistem catat semua aksi penting (login, ubah data, hapus)",No explicit test reference,Candidate reference linkage only; individual assertions and owner acceptance not verified.

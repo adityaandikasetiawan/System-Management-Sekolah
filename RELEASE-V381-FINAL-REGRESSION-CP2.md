@@ -1,0 +1,3 @@
+# v0.38.1 Final Regression Checkpoint 2 (not final release)
+
+Baseline: Final Regression CP1, 736 files, verified SHA-256. Batches 5–9: Academic (6), PPDB (7), CMS/public (5), Finance (6), LMS/examination (8), all passed. 32 new executions, cumulative 59/105 application tests passed, 46 not run. Batch times: 16.77, 19.66, 7.43, 15.84, 23.07 seconds; total 82.77 s. No runtime changes. Toolkit tests not rerun. Evidence in audit/v0381/FINAL-REGRESSION-BATCH5–9 XML/TXT and updated register. Synthetic data, not production. Comprehensive API/RBAC security, XSS, FR acceptance, PostgreSQL, browser/UAT and final release quality gate remain open.

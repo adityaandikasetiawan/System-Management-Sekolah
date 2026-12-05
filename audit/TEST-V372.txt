@@ -1,0 +1,7 @@
+pytest finance history, academic unit transfer, integration v370
+...                                                                      [100%]
+3 passed in 9.95s
+
+pytest finance gateway, guardian, finalization
+...                                                                      [100%]
+3 passed in 7.26s

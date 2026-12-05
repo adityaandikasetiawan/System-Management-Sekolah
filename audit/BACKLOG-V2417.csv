@@ -1,0 +1,15 @@
+ID,Stage,Priority,Status,Remaining
+ACA-002,1,P0,Partial,Historical roster implemented; legacy effective dates need reconciliation
+ACA-003,1,P0,Partial,Development-only transfer; cross-module UAT pending
+ACA-004,1,P0,Partial,Unit-scoped history; full cross-module access audit pending
+ACA-005,2,P0,Partial,Full endpoint-role-object matrix pending
+ACA-009,2,P1,Partial,Review API implemented; real data reconciliation pending
+ACA-015,2,P1,Partial,Database middleware tested; proxy/load verification pending
+ACA-011,3,P1,Open,Homeroom review
+ACA-012,3,P1,Open,Rejection and revision
+ACA-013,3,P1,Open,Historical report eligibility
+ACA-014,3,P1,Partial,Enhanced PDF format
+ACA-016,3,P1,Partial,Legacy grade reconciliation
+ACA-008,4,P1,Partial,Worker exists; deployed scheduler pending
+ACA-006,5,P0,Pending,Browser E2E not rerun
+ACA-007,5,P0,Pending,School UAT and signoff

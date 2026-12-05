@@ -1,0 +1,1 @@
+[{"case_id":"FIXTURE-001","reviewed":true,"policy_reference":"Synthetic example only","expected_decision":"deny","expected_statuses":[403],"evidence":{"reference":"Synthetic example only","status":403,"unauthorized_disclosure":false,"unauthorized_mutation":false,"business_assertions_passed":true}}]

@@ -1,0 +1,4 @@
+# CP23 — partial final regression
+Baseline CP22: all 929 files preserved, manifest verified. No runtime changes.
+128 application tests collected; five targeted lifecycle/teaching tests passed (14.27s). Full suite not executed at this checkpoint. QA toolkit 39 passed (1.87s), all 11 root JS files passed node --check. Fresh synthetic SQLite: 153 tables, integrity ok, zero foreign key violations. OpenAPI 416 operations.
+Three gate diagnostics retained: GATE.json uses empty template registers; GATE-REVIEW.json demonstrates incompatibility of lowercase historical regression register with gate schema and is not comparable; GATE-HISTORICAL-REGISTER.json uses existing release registers and historical baseline IDs, not fresh full regression. No approvals granted. Production blocked. Next: execute remaining full regression, refresh evidence, browser/UAT, PostgreSQL and deployment validation.

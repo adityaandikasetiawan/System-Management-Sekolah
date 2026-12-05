@@ -1,0 +1,22 @@
+test_archive (test_toolkit.ToolkitTests.test_archive) ... ok
+test_inventory (test_toolkit.ToolkitTests.test_inventory) ... ok
+test_sqlite (test_toolkit.ToolkitTests.test_sqlite) ... ok
+test_unsafe_archive (test_toolkit.ToolkitTests.test_unsafe_archive) ... ok
+test_bad_roles (test_matrix.MatrixTests.test_bad_roles) ... ok
+test_coverage (test_matrix.MatrixTests.test_coverage) ... ok
+test_empty_spec (test_matrix.MatrixTests.test_empty_spec) ... ok
+test_scope_coverage (test_matrix.MatrixTests.test_scope_coverage) ... ok
+test_duplicate (test_business.BusinessTests.test_duplicate) ... ok
+test_history (test_business.BusinessTests.test_history) ... ok
+test_ledger (test_business.BusinessTests.test_ledger) ... ok
+test_missing_schema (test_business.BusinessTests.test_missing_schema) ... ok
+test_no_rules (test_business.BusinessTests.test_no_rules) ... ok
+test_orphan (test_business.BusinessTests.test_orphan) ... ok
+test_readonly (test_business.BusinessTests.test_readonly) ... ok
+test_rollback_fixture (test_business.BusinessTests.test_rollback_fixture) ... ok
+test_valid (test_business.BusinessTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.384s
+
+OK

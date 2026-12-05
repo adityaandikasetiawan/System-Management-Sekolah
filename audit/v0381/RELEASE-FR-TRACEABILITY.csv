@@ -1,0 +1,105 @@
+ID,Requirement,Module,Status,Evidence
+FR-01,Pengguna login dengan akun,Auth,Partial — related test rerun passed,backend/main.py; tests/test_identity_v07.py
+FR-02,Sistem batasi menu sesuai peran,Auth,Partial — source reference only,backend/main.py
+FR-03,Admin tambah/ubah/hapus data siswa,Siswa,Partial — source reference only,backend/main.py; backend/api_extensions.py
+FR-04,Cari siswa dengan nama/NIS,Siswa,Partial — related test rerun passed,backend/main.py; tests/test_student_search_v21.py
+FR-05,Admin kelola data guru,Guru,Partial — related test rerun passed,backend/academic_master.py; tests/test_academic_master.py
+FR-06,Admin buat kelas dan isi siswa,Kelas,Partial — source reference only,backend/main.py; backend/academic_roster.py
+FR-07,Admin susun jadwal pelajaran,Jadwal,Partial — source reference only,backend/academic_teaching.py
+FR-08,Guru catat absensi per kelas,Absensi,Partial integrated; targeted backend tested,backend/main.py; backend/academic_completion.py; tests/test_academic_integration_v371.py; tests/test_academic_completion.py
+FR-09,Sistem rekap absensi per bulan,Absensi,Partial integrated; targeted backend tested,backend/main.py; backend/academic_completion.py; tests/test_academic_integration_v371.py; tests/test_academic_completion.py
+FR-10,Guru input nilai per penilaian,Nilai,Partial integrated; targeted backend tested,backend/main.py; backend/academic_completion.py; tests/test_academic_integration_v371.py; tests/test_academic_completion.py
+FR-11,Sistem hitung rata-rata otomatis,Nilai,Partial integrated; targeted backend tested,backend/main.py; backend/academic_completion.py; tests/test_academic_integration_v371.py; tests/test_academic_completion.py
+FR-12,Sistem cetak rapor siswa,Rapor,Partial — related test rerun passed,backend/academic_reports.py; tests/test_academic_reports.py
+FR-13,TU buat tagihan SPP,Finance,Partial — related test rerun passed,backend/finance_billing.py; tests/test_finance_billing_v252.py
+FR-14,TU catat pembayaran,Finance,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt
+FR-15,Sistem tandai tunggakan,Finance,Partial — related test rerun passed,backend/finance_billing.py; tests/test_finance_billing_v252.py
+FR-16,Orang tua & siswa lihat data sendiri,Portal,Partial Integrated,backend/student_portal.py; tests/test_student_portal_v330.py; backend/main.py; tests/test_integration_v370.py; audit/TEST-V370.txt; tests/test_finance_history_v372.py; audit/TEST-V372.txt
+FR-17,Kepala sekolah lihat dashboard,Laporan,Partial — related test rerun passed,backend/management_portal.py; tests/test_dashboard_v340.py
+FR-18,Sistem kirim info tagihan/nilai,Notifikasi,Partial — related test rerun passed,backend/student_notifications.py; tests/test_student_notifications_v351.py
+FR-19,Admin buat halaman unit pendidikan,Unit,Partial,backend/cms.py; cms.js; tests/test_cms_v11.py; tests/test_cms_media_v271.py; backend/cms_site.py; cms-site.js; unit-site.js; tests/test_cms_site_v272.py; tests/test_cms_publication_v273.py; cms-contact.js; unit-contact.js
+FR-20,Admin ubah/nonaktifkan unit,Unit,Partial — source reference only,backend/main.py
+FR-21,Admin tunjuk Admin Unit per unit,Unit,Partial — related test rerun passed,backend/main.py; tests/test_identity_v07.py
+FR-22,Admin Unit edit halaman unit sendiri,Unit,Partial,backend/cms.py; cms.js; tests/test_cms_v11.py; tests/test_cms_media_v271.py; backend/cms_site.py; cms-site.js; unit-site.js; tests/test_cms_site_v272.py; tests/test_cms_publication_v273.py; cms-contact.js; unit-contact.js
+FR-23,Sistem batasi data unit hanya untuk unit itu,Unit,Partial — related test rerun passed,backend/main.py; backend/academic_master.py; tests/test_identity_v07.py
+FR-24,"Halaman unit punya profil, logo, kontak",Unit,Partial,backend/cms.py; cms.js; tests/test_cms_v11.py; tests/test_cms_media_v271.py; backend/cms_site.py; cms-site.js; unit-site.js; tests/test_cms_site_v272.py; tests/test_cms_publication_v273.py; cms-contact.js; unit-contact.js
+FR-25,"TU kelola jenis biaya (SPP bulanan, uang gedung, seragam, ujian, ekskul)",Finance,Implementasi dan tes integrasi dasar; UAT pending,backend/finance_schedule.py; workspace-v09.js; tests/test_finance_schedule_v262.py; audit/TEST-V262.txt
+FR-26,TU atur nominal biaya per jenjang/kelas,Finance,Implementasi dan tes integrasi dasar; UAT pending,backend/finance_schedule.py; workspace-v09.js; tests/test_finance_schedule_v262.py; audit/TEST-V262.txt
+FR-27,TU buat tagihan massal untuk satu kelas/angkatan,Finance,Implementasi dan tes integrasi dasar; UAT pending,backend/finance_schedule.py; workspace-v09.js; tests/test_finance_schedule_v262.py; audit/TEST-V262.txt
+FR-28,Sistem buat tagihan SPP otomatis tiap bulan,Finance,Implementasi dan tes integrasi dasar; UAT pending,backend/finance_schedule.py; workspace-v09.js; tests/test_finance_schedule_v262.py; audit/TEST-V262.txt
+FR-29,TU catat pembayaran (tunai/transfer),Finance,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt
+FR-30,Sistem dukung pembayaran sebagian/cicilan,Finance,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt
+FR-31,Sistem beri nomor kuitansi otomatis,Finance,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt
+FR-32,Sistem cetak kuitansi/bukti bayar (PDF),Finance,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt
+FR-33,Sistem hitung sisa tagihan & status (lunas/kurang/nunggak),Finance,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt
+FR-34,TU beri diskon/keringanan dengan catatan,Finance,Partial — integrasi API diuji,tests/test_finance_aid_v264.py
+FR-35,Sistem rekap pemasukan harian,Finance,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt
+FR-36,Sistem rekap pemasukan bulanan per jenis biaya,Finance,Partial — related test rerun passed,backend/advanced_analytics.py; backend/integrated_reporting.py; tests/test_advanced_analytics_v361.py
+FR-37,Sistem laporan tunggakan per kelas/unit,Finance,Partial — related test rerun passed,backend/advanced_analytics.py; backend/integrated_reporting.py; tests/test_advanced_analytics_v361.py
+FR-38,Sistem laporan keuangan per unit,Finance,Partial — related test rerun passed,backend/advanced_analytics.py; backend/integrated_reporting.py; tests/test_advanced_analytics_v361.py
+FR-39,TU ekspor laporan ke Excel/PDF,Finance,Partial — related test rerun passed,backend/integrated_reporting.py; tests/test_advanced_analytics_v361.py
+FR-40,Sistem catat riwayat setiap transaksi (audit),Finance,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt
+FR-41,Ortu/siswa lihat tagihan & riwayat bayar di portal,Finance,Partial Integrated,backend/student_portal.py; tests/test_student_portal_v330.py; backend/main.py; tests/test_integration_v370.py; audit/TEST-V370.txt; tests/test_finance_history_v372.py; audit/TEST-V372.txt
+FR-42,Sistem kirim pemberitahuan saat tagihan SPP terbit,Notifikasi,Partial — related test rerun passed,backend/student_notifications.py; tests/test_student_notifications_v351.py
+FR-43,"Isi pesan tagihan: nama siswa, jenis, jumlah, jatuh tempo",Notifikasi,Partial — related test rerun passed,backend/student_notifications.py; tests/test_student_notifications_v351.py
+FR-44,Sistem kirim pengingat sebelum jatuh tempo (H-3),Notifikasi,Partial — targeted backend tested,backend/student_notifications.py; tests/test_student_notifications_v351.py; tests/test_finance_notification_v3783.py; backend/finance_documents.py
+FR-45,Sistem kirim pengingat saat tunggakan lewat tempo,Notifikasi,Partial — related test rerun passed,backend/student_notifications.py; tests/test_student_notifications_v351.py
+FR-46,Sistem kirim konfirmasi saat pembayaran lunas,Notifikasi,Partial — related test rerun passed,backend/student_notifications.py; tests/test_student_notifications_v351.py
+FR-47,"Isi pesan lunas: jumlah bayar, sisa, nomor kuitansi",Notifikasi,Partial — targeted backend tested,backend/student_notifications.py; tests/test_student_notifications_v351.py; tests/test_finance_notification_v3783.py; backend/finance_documents.py
+FR-48,Kirim lewat WhatsApp / email / SMS (sesuai setelan),Notifikasi,Partial — related test rerun passed,backend/notification_delivery.py; backend/whatsapp_delivery.py; tests/test_notification_delivery_v353.py; tests/test_whatsapp_delivery_v3531.py
+FR-49,Admin/TU atur template pesan per unit,Notifikasi,"Partial — backend tested, UI implemented",backend/notification_templates.py; backend/student_notifications.py; workspace-v09.js; tests/test_notification_templates_v3781.py
+FR-50,Sistem catat status kirim (terkirim/gagal) & bisa kirim ulang,Notifikasi,Partial — related test rerun passed,backend/notification_delivery.py; backend/whatsapp_delivery.py; tests/test_notification_delivery_v353.py; tests/test_whatsapp_delivery_v3531.py
+FR-51,Sistem wajibkan & validasi kontak ortu (HP/email) saat simpan,Siswa,Partial — source reference only,backend/main.py; backend/api_extensions.py
+FR-52,Sistem tolak simpan jika nomor HP kosong/salah format,Siswa,Partial — source reference only,backend/main.py; backend/api_extensions.py
+FR-53,Calon siswa daftar online (formulir pendaftaran),PPDB,Belum diverifikasi end-to-end,tests/test_ppdb_selection_v266.py; tests/test_ppdb_v26.py; audit/TEST-V266.txt; tests/test_ppdb_registration_v267.py; audit/TEST-V267.txt; tests/test_ppdb_integration_v373.py; audit/TEST-V373.txt
+FR-54,Admin verifikasi berkas & seleksi calon,PPDB,Belum diverifikasi end-to-end,tests/test_ppdb_selection_v266.py; tests/test_ppdb_v26.py; audit/TEST-V266.txt; tests/test_ppdb_registration_v267.py; audit/TEST-V267.txt
+FR-55,"Admin terima/tolak calon, kirim pengumuman",PPDB,Belum diverifikasi end-to-end,tests/test_ppdb_selection_v266.py; tests/test_ppdb_v26.py; audit/TEST-V266.txt; tests/test_ppdb_registration_v267.py; audit/TEST-V267.txt; tests/test_ppdb_integration_v373.py; audit/TEST-V373.txt
+FR-56,Calon diterima jadi siswa aktif otomatis,PPDB,Belum diverifikasi end-to-end,tests/test_ppdb_selection_v266.py; tests/test_ppdb_v26.py; audit/TEST-V266.txt; tests/test_ppdb_registration_v267.py; audit/TEST-V267.txt
+FR-57,Admin jalankan kenaikan kelas tiap tahun ajaran,Siklus,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py
+FR-58,Admin tandai siswa tinggal kelas,Siklus,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py
+FR-59,Admin buka tahun ajaran baru,Siklus,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py
+FR-60,Admin proses kelulusan siswa akhir,Siklus,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py
+FR-61,Admin catat mutasi (pindah masuk/keluar) dengan surat,Siklus,Partial — related test rerun passed,backend/academic_history.py; tests/test_academic_unit_transfer_v2417.py
+FR-62,Siswa keluar/lulus jadi status nonaktif/alumni,Siklus,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py
+FR-63,Pengguna reset password sendiri lewat email/HP,Auth,"Partial — backend integration tested, UI source wired",backend/password_reset.py; backend/main.py; tests/test_password_reset_v378.py; workspace-v09.html; workspace-v09.js; tests/test_traceability_v378.py
+FR-64,Admin reset password pengguna,Auth,"Partial — backend integration tested, UI source wired",backend/password_reset.py; backend/main.py; tests/test_password_reset_v378.py; workspace-v09.html; workspace-v09.js; tests/test_traceability_v378.py
+FR-65,Pengguna ganti password sendiri,Auth,Partial — related test rerun passed,backend/main.py; tests/test_identity_v07.py
+FR-66,"Admin kelola data buku (judul, stok)",Perpustakaan,Implementasi katalog relasional parsial; belum UAT,tests/test_school_services_v16.py; tests/test_library_v290.py
+FR-67,Petugas catat peminjaman buku,Perpustakaan,Partial — targeted backend tested,tests/test_school_services_v16.py; backend/library_circulation.py; tests/test_support_library_v375.py
+FR-68,Petugas catat pengembalian & denda telat,Perpustakaan,Partial — targeted backend tested,tests/test_school_services_v16.py; backend/library_circulation.py; tests/test_support_library_v375.py
+FR-69,Sistem laporan buku dipinjam & telat,Perpustakaan,Partial Integrated,backend/library_reporting.py; tests/test_library_reporting_v292.py
+FR-70,Guru/BK catat pelanggaran & poin siswa,Kesiswaan,Implementasi API parsial; belum UAT,tests/test_discipline_v300.py
+FR-71,Sistem rekap poin pelanggaran per siswa,Kesiswaan,Implementasi API parsial; belum UAT,tests/test_discipline_v300.py
+FR-72,Ortu lihat catatan pelanggaran anak di portal,Kesiswaan,Implementasi API parsial; belum UAT,tests/test_discipline_v300.py
+FR-73,"Admin kelola kalender akademik (libur, ujian, acara)",Kalender,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py
+FR-74,Admin buat pengumuman untuk unit/kelas,Kalender,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py
+FR-75,Pengguna lihat kalender & pengumuman,Kalender,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py
+FR-76,Sistem ekspor data siswa/nilai untuk Dapodik,Integrasi,Partial — staging export tested; official integration pending,backend/dapodik_export.py; tests/test_dapodik_staging_v3782.py; workspace-v09.js
+FR-77,Sistem ekspor rapor ke format standar (PDF/Excel),Integrasi,Partial — related test rerun passed,backend/academic_reports.py; tests/test_academic_reports.py
+FR-78,"Absensi punya status: hadir, sakit, izin, alpa, terlambat",Absensi,Partial — related test rerun passed,backend/main.py; backend/academic_completion.py; tests/test_academic_v24.py
+FR-79,Siswa/ortu lihat rekap absensi di portal,Absensi,Partial Integrated,backend/student_portal.py; tests/test_student_portal_v330.py
+FR-80,"Sistem catat semua aksi penting (login, ubah data, hapus)",Audit,Partial — source reference only,backend/main.py
+FR-81,Admin lihat log aktivitas & filter per pengguna/tanggal,Audit,Partial — related test rerun passed,backend/main.py; tests/test_audit_filter_v377.py; workspace-v09.js; tests/test_traceability_v378.py
+FR-82,Sistem catat & batasi percobaan login gagal,Keamanan,Partial — source reference only,backend/main.py
+FR-83,Guru unggah materi pelajaran (file/link),E-learning,Partial integrated,backend/lms.py; tests/test_lms_v280.py
+FR-84,Guru buat tugas online dengan batas waktu,E-learning,Partial integrated,backend/lms_tasks.py; workspace-v09.js; tests/test_lms_tasks_v281.py
+FR-85,Siswa lihat materi & unduh,E-learning,Partial integrated,backend/lms.py; tests/test_lms_v280.py
+FR-86,Siswa kumpul tugas (unggah file/teks),E-learning,Partial integrated,backend/lms_tasks.py; workspace-v09.js; tests/test_lms_tasks_v281.py
+FR-87,Sistem tandai tugas telat,E-learning,Partial integrated,backend/lms_tasks.py; workspace-v09.js; tests/test_lms_tasks_v281.py
+FR-88,Guru nilai tugas & beri komentar,E-learning,Partial integrated,tests/test_lms_grading_v282.py; tests/test_lms_scope_v374.py; audit/TEST-V374.txt
+FR-89,Nilai tugas masuk ke modul Nilai,E-learning,Partial integrated,tests/test_lms_grading_v282.py; tests/test_lms_scope_v374.py; audit/TEST-V374.txt
+FR-90,Admin buat jadwal ujian per mapel/kelas,Ujian,Partial integrated,backend/exam_management.py; tests/test_exam_management_v283.py
+FR-91,"Admin kelola data ruang (nama, kapasitas)",Ujian,Partial integrated,backend/exam_management.py; tests/test_exam_management_v283.py
+FR-92,Admin bagi siswa ke ruang ujian,Ujian,Partial integrated,backend/exam_management.py; tests/test_exam_management_v283.py
+FR-93,Sistem cegah bentrok ruang & waktu,Ujian,Partial integrated,backend/exam_management.py; tests/test_exam_management_v283.py
+FR-94,Sistem buat kartu ujian siswa (nomor & ruang),Ujian,Partial integrated,backend/exam_operations.py; tests/test_exam_operations_v284.py; tests/test_exam_scope_v374.py; audit/TEST-V374.txt
+FR-95,Pengawas lihat daftar peserta per ruang,Ujian,Partial integrated,backend/exam_operations.py; tests/test_exam_operations_v284.py; tests/test_exam_scope_v374.py; audit/TEST-V374.txt
+FR-96,Siswa/ortu bayar tagihan online di portal,Payment,Partial — related test rerun passed,backend/finance_gateway.py; tests/test_finance_gateway_v255.py
+FR-97,"Sistem tampilkan pilihan bayar (VA, e-wallet, kartu)",Payment,Partial — related test rerun passed,backend/finance_gateway.py; tests/test_finance_gateway_v255.py
+FR-98,Sistem buka sesi bayar ke payment gateway,Payment,Partial — related test rerun passed,backend/finance_gateway.py; tests/test_finance_gateway_v255.py
+FR-99,Gateway kirim konfirmasi (callback) saat bayar sukses,Payment,Partial — related test rerun passed,backend/finance_gateway.py; tests/test_finance_gateway_v255.py
+FR-100,Sistem update status tagihan otomatis setelah bayar,Payment,Partial — related test rerun passed,backend/finance_gateway.py; tests/test_finance_gateway_v255.py
+FR-101,Sistem buat kuitansi otomatis dari bayar online,Payment,Partial — related test rerun passed,backend/finance_gateway.py; tests/test_finance_gateway_v255.py
+FR-102,"Sistem catat transaksi gateway (id, status, waktu)",Payment,Partial — related test rerun passed,backend/finance_gateway.py; tests/test_finance_gateway_v255.py
+FR-103,Sistem tangani bayar gagal/kadaluarsa & bisa ulang,Payment,Partial — related test rerun passed,backend/finance_gateway.py; tests/test_finance_gateway_v255.py
+FR-104,Sistem rekap pembayaran online vs tunai,Payment,Partial — targeted backend tested,backend/integrated_reporting.py; backend/finance_finalize.py; tests/test_finance_reports_v269.py; tests/test_finance_notification_v3783.py; backend/finance_documents.py

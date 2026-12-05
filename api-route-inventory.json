@@ -1,0 +1,1238 @@
+[
+  {
+    "method": "GET",
+    "path": "/openapi.json",
+    "access_boundary": "authenticated",
+    "endpoint": "openapi"
+  },
+  {
+    "method": "HEAD",
+    "path": "/openapi.json",
+    "access_boundary": "authenticated",
+    "endpoint": "openapi"
+  },
+  {
+    "method": "POST",
+    "path": "/setup",
+    "access_boundary": "public",
+    "endpoint": "setup"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "access_boundary": "public",
+    "endpoint": "login"
+  },
+  {
+    "method": "GET",
+    "path": "/students",
+    "access_boundary": "authenticated",
+    "endpoint": "students"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/students/search",
+    "access_boundary": "authenticated",
+    "endpoint": "search_students"
+  },
+  {
+    "method": "POST",
+    "path": "/students",
+    "access_boundary": "authenticated",
+    "endpoint": "add_student"
+  },
+  {
+    "method": "POST",
+    "path": "/attendance",
+    "access_boundary": "authenticated",
+    "endpoint": "record_attendance"
+  },
+  {
+    "method": "GET",
+    "path": "/attendance/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "attendance"
+  },
+  {
+    "method": "POST",
+    "path": "/grades",
+    "access_boundary": "authenticated",
+    "endpoint": "add_grade"
+  },
+  {
+    "method": "GET",
+    "path": "/grades/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "grades"
+  },
+  {
+    "method": "POST",
+    "path": "/invoices",
+    "access_boundary": "authenticated",
+    "endpoint": "create_invoice"
+  },
+  {
+    "method": "GET",
+    "path": "/invoices",
+    "access_boundary": "authenticated",
+    "endpoint": "invoices"
+  },
+  {
+    "method": "POST",
+    "path": "/payments",
+    "access_boundary": "authenticated",
+    "endpoint": "pay"
+  },
+  {
+    "method": "POST",
+    "path": "/admissions",
+    "access_boundary": "public",
+    "endpoint": "apply"
+  },
+  {
+    "method": "PATCH",
+    "path": "/admissions/{application_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "decide"
+  },
+  {
+    "method": "GET",
+    "path": "/audit",
+    "access_boundary": "authenticated",
+    "endpoint": "audit_log"
+  },
+  {
+    "method": "GET",
+    "path": "/health",
+    "access_boundary": "public",
+    "endpoint": "health"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout",
+    "access_boundary": "authenticated",
+    "endpoint": "logout"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/teacher-classes",
+    "access_boundary": "authenticated",
+    "endpoint": "assign_teacher"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units",
+    "access_boundary": "public",
+    "endpoint": "public_units"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}",
+    "access_boundary": "public",
+    "endpoint": "public_unit"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/units",
+    "access_boundary": "authenticated",
+    "endpoint": "create_unit"
+  },
+  {
+    "method": "PATCH",
+    "path": "/admin/units/{unit_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "update_unit"
+  },
+  {
+    "method": "GET",
+    "path": "/modules/{module}",
+    "access_boundary": "authenticated",
+    "endpoint": "list_module"
+  },
+  {
+    "method": "POST",
+    "path": "/modules/{module}",
+    "access_boundary": "authenticated",
+    "endpoint": "create_module_record"
+  },
+  {
+    "method": "GET",
+    "path": "/auth/me",
+    "access_boundary": "authenticated",
+    "endpoint": "me"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/content",
+    "access_boundary": "public",
+    "endpoint": "public_content"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/units/mine",
+    "access_boundary": "authenticated",
+    "endpoint": "my_unit"
+  },
+  {
+    "method": "PATCH",
+    "path": "/modules/{module}/{record_id}/status",
+    "access_boundary": "authenticated",
+    "endpoint": "set_record_status"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/access/roles",
+    "access_boundary": "authenticated",
+    "endpoint": "list_role_catalog"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/access/permissions",
+    "access_boundary": "authenticated",
+    "endpoint": "my_permissions"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/users",
+    "access_boundary": "authenticated",
+    "endpoint": "list_users"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users",
+    "access_boundary": "authenticated",
+    "endpoint": "create_user"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/guardians/{user_id}/students",
+    "access_boundary": "authenticated",
+    "endpoint": "guardian_children"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/guardians/{user_id}/students",
+    "access_boundary": "authenticated",
+    "endpoint": "link_guardian"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/guardians/{user_id}/students/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "unlink_guardian"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/change-password",
+    "access_boundary": "authenticated",
+    "endpoint": "change_password"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout-all",
+    "access_boundary": "authenticated",
+    "endpoint": "logout_all"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/browser/login",
+    "access_boundary": "public",
+    "endpoint": "browser_login"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/browser/logout",
+    "access_boundary": "public",
+    "endpoint": "browser_logout"
+  },
+  {
+    "method": "GET",
+    "path": "/academic/classes",
+    "access_boundary": "authenticated",
+    "endpoint": "get_classes"
+  },
+  {
+    "method": "POST",
+    "path": "/academic/classes",
+    "access_boundary": "authenticated",
+    "endpoint": "add_class"
+  },
+  {
+    "method": "GET",
+    "path": "/academic/attendance-summary",
+    "access_boundary": "authenticated",
+    "endpoint": "attendance_summary"
+  },
+  {
+    "method": "GET",
+    "path": "/academic/grade-summary/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "grade_summary"
+  },
+  {
+    "method": "GET",
+    "path": "/finance/summary",
+    "access_boundary": "authenticated",
+    "endpoint": "finance_summary"
+  },
+  {
+    "method": "GET",
+    "path": "/finance/payments",
+    "access_boundary": "authenticated",
+    "endpoint": "payment_history"
+  },
+  {
+    "method": "GET",
+    "path": "/admissions",
+    "access_boundary": "public",
+    "endpoint": "list_applicants"
+  },
+  {
+    "method": "GET",
+    "path": "/dashboard/overview",
+    "access_boundary": "authenticated",
+    "endpoint": "dashboard_overview"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{unit_id}/pages",
+    "access_boundary": "authenticated",
+    "endpoint": "cms_list"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{unit_id}/pages",
+    "access_boundary": "authenticated",
+    "endpoint": "cms_create"
+  },
+  {
+    "method": "PUT",
+    "path": "/cms/units/{unit_id}/pages/{page_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "cms_update"
+  },
+  {
+    "method": "PATCH",
+    "path": "/cms/units/{unit_id}/pages/{page_id}/status",
+    "access_boundary": "authenticated",
+    "endpoint": "cms_status"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/pages",
+    "access_boundary": "public",
+    "endpoint": "cms_public_list"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/pages/{page_slug}",
+    "access_boundary": "public",
+    "endpoint": "cms_public_page"
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "access_boundary": "public",
+    "endpoint": "home"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/catalog",
+    "access_boundary": "authenticated",
+    "endpoint": "api_catalog"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/students/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "student_detail"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/students/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "student_update"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/modules/{module}/{record_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "module_detail"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/modules/{module}/{record_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "module_update"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/modules/{module}/{record_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "module_archive"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/admissions/{application_id}/enroll",
+    "access_boundary": "authenticated",
+    "endpoint": "enroll"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/admissions/{application_id}/enrollment",
+    "access_boundary": "authenticated",
+    "endpoint": "enrollment"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/invoices/bulk",
+    "access_boundary": "authenticated",
+    "endpoint": "bulk_invoice"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/students/{student_id}/overview",
+    "access_boundary": "authenticated",
+    "endpoint": "student_overview"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/units/{unit_id}/operations-summary",
+    "access_boundary": "authenticated",
+    "endpoint": "operations_summary"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/years",
+    "access_boundary": "authenticated",
+    "endpoint": "add_year"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/years/{year_id}/activate",
+    "access_boundary": "authenticated",
+    "endpoint": "activate_year"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/years",
+    "access_boundary": "authenticated",
+    "endpoint": "list_years"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/student-cycle",
+    "access_boundary": "authenticated",
+    "endpoint": "student_cycle"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library/books",
+    "access_boundary": "authenticated",
+    "endpoint": "add_book"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library/books",
+    "access_boundary": "authenticated",
+    "endpoint": "list_books"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library/loans",
+    "access_boundary": "authenticated",
+    "endpoint": "borrow"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library/loans/{loan_id}/return",
+    "access_boundary": "authenticated",
+    "endpoint": "return_book"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library/loans",
+    "access_boundary": "authenticated",
+    "endpoint": "loans"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-affairs/incidents",
+    "access_boundary": "authenticated",
+    "endpoint": "add_incident"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-affairs/students/{student_id}/incidents",
+    "access_boundary": "authenticated",
+    "endpoint": "student_incidents"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/calendar/events",
+    "access_boundary": "authenticated",
+    "endpoint": "add_event"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/calendar/events",
+    "access_boundary": "authenticated",
+    "endpoint": "list_events"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/announcements",
+    "access_boundary": "authenticated",
+    "endpoint": "add_announcement"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/announcements",
+    "access_boundary": "authenticated",
+    "endpoint": "list_announcements"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/attendance/batch",
+    "access_boundary": "authenticated",
+    "endpoint": "batch"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/grades/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "records"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/grades/{grade_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "correct"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/teachers",
+    "access_boundary": "authenticated",
+    "endpoint": "teachers"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/teachers",
+    "access_boundary": "authenticated",
+    "endpoint": "create_teacher"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/teachers/{user_id}/status",
+    "access_boundary": "authenticated",
+    "endpoint": "teacher_status"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/teachers/{user_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "teacher"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/subjects",
+    "access_boundary": "authenticated",
+    "endpoint": "subjects"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/subjects/{subject_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "save"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/subjects",
+    "access_boundary": "authenticated",
+    "endpoint": "save"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/teachers/{user_id}/placements",
+    "access_boundary": "authenticated",
+    "endpoint": "placements"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/teachers/{user_id}/transfer",
+    "access_boundary": "authenticated",
+    "endpoint": "transfer"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/curricula",
+    "access_boundary": "authenticated",
+    "endpoint": "curricula"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/curricula",
+    "access_boundary": "authenticated",
+    "endpoint": "create_curriculum"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/curricula/{curriculum_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "update_curriculum"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/allocations",
+    "access_boundary": "authenticated",
+    "endpoint": "allocations"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/allocations",
+    "access_boundary": "authenticated",
+    "endpoint": "create_allocation"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/allocations/{allocation_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "update_allocation"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/academic/allocations/{allocation_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "remove_allocation"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}",
+    "access_boundary": "authenticated",
+    "endpoint": "directory"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/template",
+    "access_boundary": "authenticated",
+    "endpoint": "template"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/export",
+    "access_boundary": "authenticated",
+    "endpoint": "export"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/template.xlsx",
+    "access_boundary": "authenticated",
+    "endpoint": "template_xlsx"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/export.xlsx",
+    "access_boundary": "authenticated",
+    "endpoint": "export_xlsx"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/directory/{kind}/import.xlsx",
+    "access_boundary": "authenticated",
+    "endpoint": "import_xlsx"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/directory/{kind}/import",
+    "access_boundary": "authenticated",
+    "endpoint": "import_csv"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/semester-periods/{year_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "semester_periods"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/semester-periods/{year_id}/{semester}",
+    "access_boundary": "authenticated",
+    "endpoint": "set_semester_period"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/memberships",
+    "access_boundary": "authenticated",
+    "endpoint": "membership"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/memberships/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "memberships"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/membership-history/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "membership_history"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/memberships/{student_id}/move",
+    "access_boundary": "authenticated",
+    "endpoint": "move_member"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/sessions/{slot_id}/changes",
+    "access_boundary": "authenticated",
+    "endpoint": "session_changes"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/sessions/{slot_id}/changes",
+    "access_boundary": "authenticated",
+    "endpoint": "change_session"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/session-roster/{slot_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "session_roster"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/session-attendance",
+    "access_boundary": "authenticated",
+    "endpoint": "session_attendance"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/semester-grades/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "semester_grades"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/rooms",
+    "access_boundary": "authenticated",
+    "endpoint": "rooms"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/rooms",
+    "access_boundary": "authenticated",
+    "endpoint": "create_room"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/rooms/{room_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "edit_room"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/session-attendance/{slot_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "attendance_history"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/teachers/{teacher_id}/workload-limit",
+    "access_boundary": "authenticated",
+    "endpoint": "limit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/assignments/{assignment_id}/history",
+    "access_boundary": "authenticated",
+    "endpoint": "history"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/assignments/{assignment_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "change"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/assignments/{assignment_id}/pending",
+    "access_boundary": "authenticated",
+    "endpoint": "pending_replacement"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/assignments/{assignment_id}/apply-pending",
+    "access_boundary": "authenticated",
+    "endpoint": "apply_pending"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/assignments",
+    "access_boundary": "authenticated",
+    "endpoint": "assignments"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/assignments",
+    "access_boundary": "authenticated",
+    "endpoint": "create"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/workload",
+    "access_boundary": "authenticated",
+    "endpoint": "workload"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/timetable",
+    "access_boundary": "authenticated",
+    "endpoint": "timetable"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/calendar",
+    "access_boundary": "authenticated",
+    "endpoint": "calendar"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/timetable",
+    "access_boundary": "authenticated",
+    "endpoint": "schedule"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/timetable/{slot_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "move"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/academic/timetable/{slot_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "delete"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/linked-grades",
+    "access_boundary": "authenticated",
+    "endpoint": "grade"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/reports/weights/{assignment_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "set_weights"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/reports/normalize/{grade_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "normalize"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/reports/generate/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "generate"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/reports/student/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "list_reports"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/reports/{id}/transition",
+    "access_boundary": "authenticated",
+    "endpoint": "transition"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/reports/{id}/pdf",
+    "access_boundary": "authenticated",
+    "endpoint": "pdf"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/memberships/{student_id}/transfer-unit",
+    "access_boundary": "authenticated",
+    "endpoint": "transfer_unit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/historical-records/{student_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "historical_records"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/class-grant-review",
+    "access_boundary": "authenticated",
+    "endpoint": "candidates"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/class-grant-review",
+    "access_boundary": "authenticated",
+    "endpoint": "reconcile"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/ledger",
+    "access_boundary": "authenticated",
+    "endpoint": "ledger"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/manual-payments",
+    "access_boundary": "authenticated",
+    "endpoint": "record"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/receipts/{payment_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "get_receipt"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/receipts/{payment_id}/pdf",
+    "access_boundary": "authenticated",
+    "endpoint": "receipt_pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/tariffs",
+    "access_boundary": "authenticated",
+    "endpoint": "tariffs"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/tariffs",
+    "access_boundary": "authenticated",
+    "endpoint": "create_tariff"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/finance/tariffs/{tariff_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "update_tariff"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/billing-runs",
+    "access_boundary": "authenticated",
+    "endpoint": "billing_runs"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-run",
+    "access_boundary": "authenticated",
+    "endpoint": "billing"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/finance/invoices/{invoice_id}/discount",
+    "access_boundary": "authenticated",
+    "endpoint": "discount"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aging",
+    "access_boundary": "authenticated",
+    "endpoint": "aging"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/invoices/{invoice_id}/installments",
+    "access_boundary": "authenticated",
+    "endpoint": "set_plan"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/invoices/{invoice_id}/installments",
+    "access_boundary": "authenticated",
+    "endpoint": "get_plan"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/invoices/{invoice_id}/pdf",
+    "access_boundary": "authenticated",
+    "endpoint": "invoice_pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/cash-report",
+    "access_boundary": "authenticated",
+    "endpoint": "report"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/cash-report.xlsx",
+    "access_boundary": "authenticated",
+    "endpoint": "xlsx"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/arrears",
+    "access_boundary": "authenticated",
+    "endpoint": "arrears"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/reminders",
+    "access_boundary": "authenticated",
+    "endpoint": "reminders"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/checkout",
+    "access_boundary": "authenticated",
+    "endpoint": "checkout"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/gateway/sandbox/orders",
+    "access_boundary": "authenticated",
+    "endpoint": "orders"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/orders/{order_id}/reconcile",
+    "access_boundary": "authenticated",
+    "endpoint": "sync"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/webhook",
+    "access_boundary": "public",
+    "endpoint": "webhook"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/periods",
+    "access_boundary": "authenticated",
+    "endpoint": "periods"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/periods",
+    "access_boundary": "authenticated",
+    "endpoint": "create_period"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/periods/{period_id}/quota",
+    "access_boundary": "authenticated",
+    "endpoint": "quota"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/public/periods",
+    "access_boundary": "public",
+    "endpoint": "public_periods"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications",
+    "access_boundary": "public",
+    "endpoint": "apply"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/status",
+    "access_boundary": "public",
+    "endpoint": "track"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications",
+    "access_boundary": "authenticated",
+    "endpoint": "applications"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{application_id}/review",
+    "access_boundary": "authenticated",
+    "endpoint": "review"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{application_id}/enroll",
+    "access_boundary": "authenticated",
+    "endpoint": "enroll"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/fee-types",
+    "access_boundary": "authenticated",
+    "endpoint": "fees"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/fee-types",
+    "access_boundary": "authenticated",
+    "endpoint": "add_fee"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/fee-types/{fee_id}",
+    "access_boundary": "authenticated",
+    "endpoint": "update_fee"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/tariff-versions",
+    "access_boundary": "authenticated",
+    "endpoint": "versions"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/tariffs/{tid}/versions",
+    "access_boundary": "authenticated",
+    "endpoint": "version"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/schedules",
+    "access_boundary": "authenticated",
+    "endpoint": "schedules"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/schedules/{tid}",
+    "access_boundary": "authenticated",
+    "endpoint": "schedule"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-preview",
+    "access_boundary": "authenticated",
+    "endpoint": "preview"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-queue",
+    "access_boundary": "authenticated",
+    "endpoint": "request_queue"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/billing-queue",
+    "access_boundary": "authenticated",
+    "endpoint": "queue"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-queue/{qid}/decision",
+    "access_boundary": "authenticated",
+    "endpoint": "decide"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/payment-proofs",
+    "access_boundary": "authenticated",
+    "endpoint": "upload"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/payment-proofs",
+    "access_boundary": "authenticated",
+    "endpoint": "list_proofs"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/payment-proofs/{proof_id}/image",
+    "access_boundary": "authenticated",
+    "endpoint": "preview"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/payment-proofs/{proof_id}/decision",
+    "access_boundary": "authenticated",
+    "endpoint": "decision"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/payments/{payment_id}/adjustments",
+    "access_boundary": "authenticated",
+    "endpoint": "adjust"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/payments/{payment_id}/adjustments",
+    "access_boundary": "authenticated",
+    "endpoint": "adjustments"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aid-policies",
+    "access_boundary": "authenticated",
+    "endpoint": "policies"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/aid-policies",
+    "access_boundary": "authenticated",
+    "endpoint": "create_policy"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/aid-policies/{id}",
+    "access_boundary": "authenticated",
+    "endpoint": "update_policy"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aid-requests",
+    "access_boundary": "authenticated",
+    "endpoint": "requests"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/aid-requests",
+    "access_boundary": "authenticated",
+    "endpoint": "submit"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/aid-requests/{id}/decision",
+    "access_boundary": "authenticated",
+    "endpoint": "decide"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aid-report",
+    "access_boundary": "authenticated",
+    "endpoint": "aid_report"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-lines",
+    "access_boundary": "authenticated",
+    "endpoint": "statement"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/statement-lines",
+    "access_boundary": "authenticated",
+    "endpoint": "statements"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-lines/{id}/match",
+    "access_boundary": "authenticated",
+    "endpoint": "match"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/reconciliation",
+    "access_boundary": "authenticated",
+    "endpoint": "reconciliation"
+  }
+]

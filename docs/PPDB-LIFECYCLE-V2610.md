@@ -1,0 +1,6 @@
+# PPDB account provisioning and lifecycle
+In workspace PPDB, Admin Pusat or Admin Unit may use Akun dan Lifecycle PPDB. Enroll an accepted applicant using the existing paid-registration workflow first. Create a student or parent account using an unused username and strong temporary password (minimum 12 characters). Distribute credentials via a secure channel. First login requires password change. For an existing parent account, verify the guardian relationship outside the app and link by account ID with a reason. Unit administrators can link only accounts in their unit; central admin can link across units. Do not infer identity from a matching telephone number.
+
+For an accepted applicant with an unpaid registration bill, extend the deadline to a later date. Withdrawal is available only with no pending or approved payment. Paid withdrawals require a future refund workflow. Audit records preserve the reason and date changes. No automatic future-year activation or notification service is included.
+
+API prefix `/api/v1/ppdb/applications/{aid}/`: GET/POST `accounts`, POST `guardian-link`, PUT `registration-deadline`, POST `withdraw`, GET `lifecycle-events`. All require admin or admin_unit; write operations are transactional.

@@ -1,0 +1,5 @@
+.....                                                                    [100%]
+5 passed in 13.56s
+
+node --check workspace-v09.js: passed
+Python py_compile main and management_portal: passed

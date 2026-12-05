@@ -1,0 +1,9 @@
+test_archive (test_toolkit.ToolkitTests.test_archive) ... ok
+test_inventory (test_toolkit.ToolkitTests.test_inventory) ... ok
+test_sqlite (test_toolkit.ToolkitTests.test_sqlite) ... ok
+test_unsafe_archive (test_toolkit.ToolkitTests.test_unsafe_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.776s
+
+OK

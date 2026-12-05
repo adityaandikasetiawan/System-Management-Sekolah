@@ -1,0 +1,17 @@
+﻿ID,Prioritas,Severity,Area,Temuan,Bukti / Kondisi,Tindakan,Status,PIC,Target,Bukti Selesai
+AUD-001,P0,Critical,Database,PostgreSQL runtime & migrasi,"SQLite masih runtime; skema SQL dan export JSONL ada, import/rollback belum","Implement adapter PostgreSQL, importer, dry-run, rollback test",Open,,,
+AUD-002,P0,Critical,Functional,104 FR end-to-end,Tracker v0.5 tidak membuktikan 104 FR lulus UAT,Implement tiap FR dan tautkan test evidence,Open,,,
+AUD-003,P0,Critical,Authorization,RBAC seluruh endpoint,v0.13: central generic-module permission map; role x module x action matrix and object-access regression tests; full endpoint coverage remains open,Matrix authorization dan negative tests per endpoint,In Progress,,,Partial evidence: SECURITY-AUDIT-V13.md; pytest 8 passed; full endpoint matrix not yet complete
+AUD-004,P0,Critical,Payment,Gateway & webhook aman,"Webhook signature, replay protection, idempotency, reconciliation belum tersedia",Implement provider sandbox dan verification tests,Open,,,
+AUD-005,P0,Critical,Security,Security assessment,"Penetration test, ASVS, dependency audit belum tersedia","Jalankan SAST/DAST, dependency scan dan pentest",Open,,,
+AUD-006,P0,Critical,Operations,Backup/restore & DR,"Backup terenkripsi, restore drill, RPO/RTO belum dibuktikan",Implement encrypted backups dan restore rehearsal,Open,,,
+AUD-007,P0,Critical,Deployment,TLS/secrets/deployment,"Deployment infra, secrets, TLS, rollback belum dibuktikan","IaC, secret store, deployment staging, rollback",Open,,,
+AUD-008,P1,Sedang,Notifications,WhatsApp/SMS/email,"Provider, retry, consent, delivery receipt belum tersedia","Integrasi provider, queue, retry, audit",Open,,,
+AUD-009,P1,Sedang,Frontend,Responsive & accessibility QA,Layout dasar responsif; belum ada matrix device/browser dan accessibility test,"E2E mobile/tablet/desktop, WCAG review",Open,,,
+AUD-010,P1,Sedang,Monitoring,Observability & alerting,"Centralized logs, metrics, tracing, alerts belum tersedia","Structured logs, metrics, alert routing",Open,,,
+AUD-011,P1,Sedang,Performance,Load/performance test,Belum ada load test atau SLO,Uji beban dan tetapkan SLO,Open,,,
+AUD-012,P1,Sedang,CMS,CMS end-to-end per unit,CMS API dasar ada; alur admin unit dan moderasi belum terbukti lengkap,UAT CMS per unit dan publication workflow,Open,,,
+AUD-013,P1,Sedang,Documentation,Operational runbooks,Go-live docs tersedia tetapi prosedur operator aktual belum diuji,"Runbook insiden, deploy, recovery, ownership",Open,,,
+AUD-014,P2,Tidak critical,UX,Polish UI & animasi,"Tidak memblokir keamanan dasar, setelah core stabil",Design QA dan optimasi animasi,Open,,,
+AUD-015,P2,Tidak critical,Enhancement,Virtual tour / galeri lanjutan,Fitur tambahan di luar gate minimum,Kerjakan pasca go-live,Open,,,
+AUD-016,P2,Tidak critical,Enhancement,Theme customization lanjut,Tema unit dasar dapat dikembangkan setelah stabil,Sediakan design tokens per unit,Open,,,

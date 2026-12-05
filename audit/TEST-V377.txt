@@ -1,0 +1,7 @@
+..............                                                           [100%]
+14 passed in 37.06s
+.                                                                        [100%]
+1 passed in 2.59s
+..                                                                       [100%]
+2 passed in 2.06s
+Three separate pytest runs: 14 regression tests, 1 audit filter test, 2 traceability/inventory tests. 17 passed total, 41.71 seconds summed. Not full regression. Browser not attempted in this release; previous environment blocker remains unresolved.

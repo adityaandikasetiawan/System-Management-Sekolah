@@ -1,0 +1,105 @@
+﻿FR,Modul,Kebutuhan SRS,Status verifikasi,Evidence,Catatan
+FR-01,Auth,Pengguna login dengan akun,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-02,Auth,Sistem batasi menu sesuai peran,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-03,Siswa,Admin tambah/ubah/hapus data siswa,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-04,Siswa,Cari siswa dengan nama/NIS,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-05,Guru,Admin kelola data guru,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-06,Kelas,Admin buat kelas dan isi siswa,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-07,Jadwal,Admin susun jadwal pelajaran,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-08,Absensi,Guru catat absensi per kelas,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-09,Absensi,Sistem rekap absensi per bulan,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-10,Nilai,Guru input nilai per penilaian,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-11,Nilai,Sistem hitung rata-rata otomatis,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-12,Rapor,Sistem cetak rapor siswa,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-13,Finance,TU buat tagihan SPP,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-14,Finance,TU catat pembayaran,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt,"Implementasi terkait pembayaran manual, bukti, adjustment dan net ledger; bukan verifikasi seluruh FR atau audit produksi."
+FR-15,Finance,Sistem tandai tunggakan,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-16,Portal,Orang tua & siswa lihat data sendiri,Partial Integrated,backend/student_portal.py; tests/test_student_portal_v330.py,Scoped read-only overview; full end-to-end verification pending
+FR-17,Laporan,Kepala sekolah lihat dashboard,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-18,Notifikasi,Sistem kirim info tagihan/nilai,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-19,Unit,Admin buat halaman unit pendidikan,Partial,backend/cms.py; cms.js; tests/test_cms_v11.py; tests/test_cms_media_v271.py; backend/cms_site.py; cms-site.js; unit-site.js; tests/test_cms_site_v272.py; tests/test_cms_publication_v273.py; cms-contact.js; unit-contact.js,"API publication and isolation tested; frontend browser and complete FR not verified; media lifecycle and isolation API tested; browser pending; branding, flat navigation and article API tested; browser pending; article snapshot, page restore and contact API tested; browser pending"
+FR-20,Unit,Admin ubah/nonaktifkan unit,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-21,Unit,Admin tunjuk Admin Unit per unit,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-22,Unit,Admin Unit edit halaman unit sendiri,Partial,backend/cms.py; cms.js; tests/test_cms_v11.py; tests/test_cms_media_v271.py; backend/cms_site.py; cms-site.js; unit-site.js; tests/test_cms_site_v272.py; tests/test_cms_publication_v273.py; cms-contact.js; unit-contact.js,"API publication and isolation tested; frontend browser and complete FR not verified; media lifecycle and isolation API tested; browser pending; branding, flat navigation and article API tested; browser pending; article snapshot, page restore and contact API tested; browser pending"
+FR-23,Unit,Sistem batasi data unit hanya untuk unit itu,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-24,Unit,"Halaman unit punya profil, logo, kontak",Partial,backend/cms.py; cms.js; tests/test_cms_v11.py; tests/test_cms_media_v271.py; backend/cms_site.py; cms-site.js; unit-site.js; tests/test_cms_site_v272.py; tests/test_cms_publication_v273.py; cms-contact.js; unit-contact.js,"API publication and isolation tested; frontend browser and complete FR not verified; media lifecycle and isolation API tested; browser pending; branding, flat navigation and article API tested; browser pending; article snapshot, page restore and contact API tested; browser pending"
+FR-25,Finance,"TU kelola jenis biaya (SPP bulanan, uang gedung, seragam, ujian, ekskul)",Implementasi dan tes integrasi dasar; UAT pending,backend/finance_schedule.py; workspace-v09.js; tests/test_finance_schedule_v262.py; audit/TEST-V262.txt,Fitur terintegrasi; pengujian browser belum dilakukan
+FR-26,Finance,TU atur nominal biaya per jenjang/kelas,Implementasi dan tes integrasi dasar; UAT pending,backend/finance_schedule.py; workspace-v09.js; tests/test_finance_schedule_v262.py; audit/TEST-V262.txt,Fitur terintegrasi; pengujian browser belum dilakukan
+FR-27,Finance,TU buat tagihan massal untuk satu kelas/angkatan,Implementasi dan tes integrasi dasar; UAT pending,backend/finance_schedule.py; workspace-v09.js; tests/test_finance_schedule_v262.py; audit/TEST-V262.txt,Fitur terintegrasi; pengujian browser belum dilakukan
+FR-28,Finance,Sistem buat tagihan SPP otomatis tiap bulan,Implementasi dan tes integrasi dasar; UAT pending,backend/finance_schedule.py; workspace-v09.js; tests/test_finance_schedule_v262.py; audit/TEST-V262.txt,FR-28 worker membuat antrean persetujuan otomatis; deployment scheduler belum aktif
+FR-29,Finance,TU catat pembayaran (tunai/transfer),Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt,"Implementasi terkait pembayaran manual, bukti, adjustment dan net ledger; bukan verifikasi seluruh FR atau audit produksi."
+FR-30,Finance,Sistem dukung pembayaran sebagian/cicilan,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt,"Implementasi terkait pembayaran manual, bukti, adjustment dan net ledger; bukan verifikasi seluruh FR atau audit produksi."
+FR-31,Finance,Sistem beri nomor kuitansi otomatis,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt,"Implementasi terkait pembayaran manual, bukti, adjustment dan net ledger; bukan verifikasi seluruh FR atau audit produksi."
+FR-32,Finance,Sistem cetak kuitansi/bukti bayar (PDF),Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt,"Implementasi terkait pembayaran manual, bukti, adjustment dan net ledger; bukan verifikasi seluruh FR atau audit produksi."
+FR-33,Finance,Sistem hitung sisa tagihan & status (lunas/kurang/nunggak),Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt,"Implementasi terkait pembayaran manual, bukti, adjustment dan net ledger; bukan verifikasi seluruh FR atau audit produksi."
+FR-34,Finance,TU beri diskon/keringanan dengan catatan,Partial — integrasi API diuji,tests/test_finance_aid_v264.py,"Pengajuan TU, approval admin independen, potongan invoice; browser/UAT belum dilakukan"
+FR-35,Finance,Sistem rekap pemasukan harian,Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt,"Implementasi terkait pembayaran manual, bukti, adjustment dan net ledger; bukan verifikasi seluruh FR atau audit produksi."
+FR-36,Finance,Sistem rekap pemasukan bulanan per jenis biaya,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-37,Finance,Sistem laporan tunggakan per kelas/unit,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-38,Finance,Sistem laporan keuangan per unit,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-39,Finance,TU ekspor laporan ke Excel/PDF,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-40,Finance,Sistem catat riwayat setiap transaksi (audit),Implementasi terkait dan tes integrasi dasar; UAT pending,backend/finance_payment_review.py; backend/finance_operations.py; backend/finance_documents.py; workspace-v09.js; tests/test_finance_payment_review_v263.py; audit/TEST-V263.txt,"Implementasi terkait pembayaran manual, bukti, adjustment dan net ledger; bukan verifikasi seluruh FR atau audit produksi."
+FR-41,Finance,Ortu/siswa lihat tagihan & riwayat bayar di portal,Partial Integrated,backend/student_portal.py; tests/test_student_portal_v330.py,Scoped read-only overview; full end-to-end verification pending
+FR-42,Notifikasi,Sistem kirim pemberitahuan saat tagihan SPP terbit,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-43,Notifikasi,"Isi pesan tagihan: nama siswa, jenis, jumlah, jatuh tempo",Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-44,Notifikasi,Sistem kirim pengingat sebelum jatuh tempo (H-3),Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-45,Notifikasi,Sistem kirim pengingat saat tunggakan lewat tempo,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-46,Notifikasi,Sistem kirim konfirmasi saat pembayaran lunas,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-47,Notifikasi,"Isi pesan lunas: jumlah bayar, sisa, nomor kuitansi",Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-48,Notifikasi,Kirim lewat WhatsApp / email / SMS (sesuai setelan),Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-49,Notifikasi,Admin/TU atur template pesan per unit,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-50,Notifikasi,Sistem catat status kirim (terkirim/gagal) & bisa kirim ulang,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-51,Siswa,Sistem wajibkan & validasi kontak ortu (HP/email) saat simpan,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-52,Siswa,Sistem tolak simpan jika nomor HP kosong/salah format,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-53,PPDB,Calon siswa daftar online (formulir pendaftaran),Belum diverifikasi end-to-end,tests/test_ppdb_selection_v266.py; tests/test_ppdb_v26.py; audit/TEST-V266.txt; tests/test_ppdb_registration_v267.py; audit/TEST-V267.txt,"Targeted registration API tests passed; external provider, future-year enrollment, provisioning, browser/UAT not verified"
+FR-54,PPDB,Admin verifikasi berkas & seleksi calon,Belum diverifikasi end-to-end,tests/test_ppdb_selection_v266.py; tests/test_ppdb_v26.py; audit/TEST-V266.txt; tests/test_ppdb_registration_v267.py; audit/TEST-V267.txt,"Targeted registration API tests passed; external provider, future-year enrollment, provisioning, browser/UAT not verified"
+FR-55,PPDB,"Admin terima/tolak calon, kirim pengumuman",Belum diverifikasi end-to-end,tests/test_ppdb_selection_v266.py; tests/test_ppdb_v26.py; audit/TEST-V266.txt; tests/test_ppdb_registration_v267.py; audit/TEST-V267.txt,"Targeted registration API tests passed; external provider, future-year enrollment, provisioning, browser/UAT not verified"
+FR-56,PPDB,Calon diterima jadi siswa aktif otomatis,Belum diverifikasi end-to-end,tests/test_ppdb_selection_v266.py; tests/test_ppdb_v26.py; audit/TEST-V266.txt; tests/test_ppdb_registration_v267.py; audit/TEST-V267.txt,"Targeted registration API tests passed; external provider, future-year enrollment, provisioning, browser/UAT not verified"
+FR-57,Siklus,Admin jalankan kenaikan kelas tiap tahun ajaran,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-58,Siklus,Admin tandai siswa tinggal kelas,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-59,Siklus,Admin buka tahun ajaran baru,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-60,Siklus,Admin proses kelulusan siswa akhir,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-61,Siklus,Admin catat mutasi (pindah masuk/keluar) dengan surat,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-62,Siklus,Siswa keluar/lulus jadi status nonaktif/alumni,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-63,Auth,Pengguna reset password sendiri lewat email/HP,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-64,Auth,Admin reset password pengguna,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-65,Auth,Pengguna ganti password sendiri,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-66,Perpustakaan,"Admin kelola data buku (judul, stok)",Implementasi katalog relasional parsial; belum UAT,tests/test_school_services_v16.py; tests/test_library_v290.py,Ketersediaan hanya kondisi fisik; migrasi dan peminjaman belum terintegrasi
+FR-67,Perpustakaan,Petugas catat peminjaman buku,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-68,Perpustakaan,Petugas catat pengembalian & denda telat,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-69,Perpustakaan,Sistem laporan buku dipinjam & telat,Partial Integrated,backend/library_reporting.py; tests/test_library_reporting_v292.py,"JSON/XLSX report tested; PDF, historical snapshots, browser/UAT pending"
+FR-70,Kesiswaan,Guru/BK catat pelanggaran & poin siswa,Implementasi API parsial; belum UAT,tests/test_discipline_v300.py,Legacy terpisah; portal workspace dasar; belum selesai end-to-end
+FR-71,Kesiswaan,Sistem rekap poin pelanggaran per siswa,Implementasi API parsial; belum UAT,tests/test_discipline_v300.py,Legacy terpisah; portal workspace dasar; belum selesai end-to-end
+FR-72,Kesiswaan,Ortu lihat catatan pelanggaran anak di portal,Implementasi API parsial; belum UAT,tests/test_discipline_v300.py,Legacy terpisah; portal workspace dasar; belum selesai end-to-end
+FR-73,Kalender,"Admin kelola kalender akademik (libur, ujian, acara)",Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-74,Kalender,Admin buat pengumuman untuk unit/kelas,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-75,Kalender,Pengguna lihat kalender & pengumuman,Implementasi API parsial; belum UAT,tests/test_school_services_v16.py,Status ini tidak menyatakan FR selesai
+FR-76,Integrasi,Sistem ekspor data siswa/nilai untuk Dapodik,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-77,Integrasi,Sistem ekspor rapor ke format standar (PDF/Excel),Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-78,Absensi,"Absensi punya status: hadir, sakit, izin, alpa, terlambat",Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-79,Absensi,Siswa/ortu lihat rekap absensi di portal,Partial Integrated,backend/student_portal.py; tests/test_student_portal_v330.py,Scoped read-only overview; full end-to-end verification pending
+FR-80,Audit,"Sistem catat semua aksi penting (login, ubah data, hapus)",Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-81,Audit,Admin lihat log aktivitas & filter per pengguna/tanggal,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-82,Keamanan,Sistem catat & batasi percobaan login gagal,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-83,E-learning,Guru unggah materi pelajaran (file/link),Partial integrated,backend/lms.py; tests/test_lms_v280.py,"PDF/link/text, API tested; browser and other formats pending"
+FR-84,E-learning,Guru buat tugas online dengan batas waktu,Partial integrated,backend/lms_tasks.py; workspace-v09.js; tests/test_lms_tasks_v281.py,API tests passed; browser and full UAT deferred
+FR-85,E-learning,Siswa lihat materi & unduh,Partial integrated,backend/lms.py; tests/test_lms_v280.py,"PDF/link/text, API tested; browser and other formats pending"
+FR-86,E-learning,Siswa kumpul tugas (unggah file/teks),Partial integrated,backend/lms_tasks.py; workspace-v09.js; tests/test_lms_tasks_v281.py,API tests passed; browser and full UAT deferred
+FR-87,E-learning,Sistem tandai tugas telat,Partial integrated,backend/lms_tasks.py; workspace-v09.js; tests/test_lms_tasks_v281.py,API tests passed; browser and full UAT deferred
+FR-88,E-learning,Guru nilai tugas & beri komentar,Partial integrated,tests/test_lms_grading_v282.py,Backend tested; frontend code connected; browser/UAT and report snapshot lifecycle pending
+FR-89,E-learning,Nilai tugas masuk ke modul Nilai,Partial integrated,tests/test_lms_grading_v282.py,Backend tested; frontend code connected; browser/UAT and report snapshot lifecycle pending
+FR-90,Ujian,Admin buat jadwal ujian per mapel/kelas,Partial integrated,backend/exam_management.py; tests/test_exam_management_v283.py,Targeted API tests; existing room master; exam-to-exam conflicts only; browser and historical roster pending
+FR-91,Ujian,"Admin kelola data ruang (nama, kapasitas)",Partial integrated,backend/exam_management.py; tests/test_exam_management_v283.py,Targeted API tests; existing room master; exam-to-exam conflicts only; browser and historical roster pending
+FR-92,Ujian,Admin bagi siswa ke ruang ujian,Partial integrated,backend/exam_management.py; tests/test_exam_management_v283.py,Targeted API tests; existing room master; exam-to-exam conflicts only; browser and historical roster pending
+FR-93,Ujian,Sistem cegah bentrok ruang & waktu,Partial integrated,backend/exam_management.py; tests/test_exam_management_v283.py,Targeted API tests; existing room master; exam-to-exam conflicts only; browser and historical roster pending
+FR-94,Ujian,Sistem buat kartu ujian siswa (nomor & ruang),Partial integrated,backend/exam_operations.py; tests/test_exam_operations_v284.py,Targeted API tests; browser and historical roster pending
+FR-95,Ujian,Pengawas lihat daftar peserta per ruang,Partial integrated,backend/exam_operations.py; tests/test_exam_operations_v284.py,Targeted API tests; browser and historical roster pending
+FR-96,Payment,Siswa/ortu bayar tagihan online di portal,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-97,Payment,"Sistem tampilkan pilihan bayar (VA, e-wallet, kartu)",Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-98,Payment,Sistem buka sesi bayar ke payment gateway,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-99,Payment,Gateway kirim konfirmasi (callback) saat bayar sukses,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-100,Payment,Sistem update status tagihan otomatis setelah bayar,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-101,Payment,Sistem buat kuitansi otomatis dari bayar online,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-102,Payment,"Sistem catat transaksi gateway (id, status, waktu)",Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-103,Payment,Sistem tangani bayar gagal/kadaluarsa & bisa ulang,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai
+FR-104,Payment,Sistem rekap pembayaran online vs tunai,Belum diverifikasi end-to-end,,Status ini tidak menyatakan FR selesai

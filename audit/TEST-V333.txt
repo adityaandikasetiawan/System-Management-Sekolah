@@ -1,0 +1,3 @@
+..                                                                       [100%]
+2 passed in 5.74s
+Python compilation and JavaScript syntax passed

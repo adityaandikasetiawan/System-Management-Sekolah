@@ -1,0 +1,16 @@
+ID,Priority,Status,Remaining work
+FIN-001,P1,Partial,Fee catalog and effective tariff versions integrated; legacy fee reconciliation and browser validation pending
+FIN-002,P0,Partial,"Scheduler worker, preview and durable approval integrated; actual deployment schedule, historical/future roster, maker-checker policy and catch-up pending"
+FIN-003,P0,Partial / integrated core,"Proof review, refund/reversal, keyed legacy retry and net ledger integrated; unkeyed legacy retries, global bank reference reconciliation, actual bank/provider refunds, storage encryption/retention, separate refund approval, browser validation and load/stress testing remain"
+FIN-004,P1,Partial,"Policy master, manual eligibility evidence, independent approval, invoice allocation integrated; automatic eligibility, recurring/student-wide aid, stacking, revocation, historical reconciliation and browser checks pending"
+FIN-005,P0,Partial,"VA/QRIS channel selection, sandbox status event deduplication, test receipt integrated; live merchant validation, production ledger posting, settlement, provider refunds, timeout recovery and webhook load/replay controls remain"
+FIN-006,P1,Partial,Adjustment/refund PDF and sandbox receipt integrated; legacy snapshot reconciliation and PDF visual validation remain
+FIN-007,P1,Partial,"Manual cash/bank one-to-one reconciliation and period differences integrated; statement import, account master, split/aggregate match, unmatch, settlement, formal PDF reports and actual reconciliation pending"
+FIN-008,P1,Partial,Outbound WhatsApp email SMS templates scheduled delivery retry
+FIN-009,P0,Partial,Exhaustive RBAC object matrix load pentest browser business UAT
+PPDB-001,P0,Partial,Secure document upload applicant privacy and duplicate detection
+PPDB-002,P1,Partial,Period lifecycle quotas selection scoring future-year enrollment
+PPDB-003,P1,Partial,Registration payments applicant communications and account recovery
+PPDB-004,P0,Pending,Legacy public route policy and end-to-end browser UAT
+ACA-REMAIN,P0,Open,Prior academic open findings retained in earlier audit registers
+INFRA,P0,Open,Production database backup restore monitoring TLS secrets deployment

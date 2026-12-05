@@ -1,0 +1,5 @@
+..                                                                       [100%]
+2 passed in 5.85s
+
+node --check workspace-v09.js: passed
+Python compileall changed modules: passed

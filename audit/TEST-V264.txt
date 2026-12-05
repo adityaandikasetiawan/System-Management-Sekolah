@@ -1,0 +1,6 @@
+...                                                                      [100%]
+3 passed in 9.33s
+
+Expanded scenarios and further regression:
+....                                                                     [100%]
+4 passed in 8.58s

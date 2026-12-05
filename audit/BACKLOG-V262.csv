@@ -1,0 +1,16 @@
+ID,Priority,Status,Remaining work
+FIN-001,P1,Partial,Fee catalog and effective tariff versions integrated; legacy fee reconciliation and browser validation pending
+FIN-002,P0,Partial,"Scheduler worker, preview and durable approval integrated; actual deployment schedule, historical/future roster, maker-checker policy and catch-up pending"
+FIN-003,P0,Partial,Proof upload and verification; refund reversal; legacy idempotency and concurrent stress test
+FIN-004,P1,Partial,Scholarship master eligibility approval and allocation
+FIN-005,P0,Partial,Live merchant sandbox verification VA QRIS and production settlement reconciliation
+FIN-006,P1,Partial,Legacy snapshot reconciliation and PDF visual validation
+FIN-007,P1,Partial,Cash bank reconciliation formal reporting fee-type grouping and report PDF
+FIN-008,P1,Partial,Outbound WhatsApp email SMS templates scheduled delivery retry
+FIN-009,P0,Partial,Exhaustive RBAC object matrix load pentest browser business UAT
+PPDB-001,P0,Partial,Secure document upload applicant privacy and duplicate detection
+PPDB-002,P1,Partial,Period lifecycle quotas selection scoring future-year enrollment
+PPDB-003,P1,Partial,Registration payments applicant communications and account recovery
+PPDB-004,P0,Pending,Legacy public route policy and end-to-end browser UAT
+ACA-REMAIN,P0,Open,Prior academic open findings retained in earlier audit registers
+INFRA,P0,Open,Production database backup restore monitoring TLS secrets deployment

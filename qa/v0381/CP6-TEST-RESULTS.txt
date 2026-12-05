@@ -1,0 +1,44 @@
+test_duplicate (test_business.BusinessTests.test_duplicate) ... ok
+test_history (test_business.BusinessTests.test_history) ... ok
+test_ledger (test_business.BusinessTests.test_ledger) ... ok
+test_missing_schema (test_business.BusinessTests.test_missing_schema) ... ok
+test_no_rules (test_business.BusinessTests.test_no_rules) ... ok
+test_orphan (test_business.BusinessTests.test_orphan) ... ok
+test_readonly (test_business.BusinessTests.test_readonly) ... ok
+test_rollback_fixture (test_business.BusinessTests.test_rollback_fixture) ... ok
+test_valid (test_business.BusinessTests.test_valid) ... ok
+test_bad_roles (test_matrix.MatrixTests.test_bad_roles) ... ok
+test_coverage (test_matrix.MatrixTests.test_coverage) ... ok
+test_empty_spec (test_matrix.MatrixTests.test_empty_spec) ... ok
+test_scope_coverage (test_matrix.MatrixTests.test_scope_coverage) ... ok
+test_closed_with_evidence (test_release_gate.GateTests.test_closed_with_evidence) ... ok
+test_closed_without_evidence (test_release_gate.GateTests.test_closed_without_evidence) ... ok
+test_complete (test_release_gate.GateTests.test_complete) ... ok
+test_duplicate_fr (test_release_gate.GateTests.test_duplicate_fr) ... ok
+test_empty_expected (test_release_gate.GateTests.test_empty_expected) ... ok
+test_failed_regression (test_release_gate.GateTests.test_failed_regression) ... ok
+test_high_open (test_release_gate.GateTests.test_high_open) ... ok
+test_missing_evidence (test_release_gate.GateTests.test_missing_evidence) ... ok
+test_missing_fr (test_release_gate.GateTests.test_missing_fr) ... ok
+test_unknown_severity (test_release_gate.GateTests.test_unknown_severity) ... ok
+test_wrong_test_identity (test_release_gate.GateTests.test_wrong_test_identity) ... ok
+test_allowed (test_security_runner.EvidenceTests.test_allowed) ... ok
+test_denied (test_security_runner.EvidenceTests.test_denied) ... ok
+test_disclosure (test_security_runner.EvidenceTests.test_disclosure) ... ok
+test_duplicate (test_security_runner.EvidenceTests.test_duplicate) ... ok
+test_empty (test_security_runner.EvidenceTests.test_empty) ... ok
+test_missing_assertion (test_security_runner.EvidenceTests.test_missing_assertion) ... ok
+test_missing_evidence (test_security_runner.EvidenceTests.test_missing_evidence) ... ok
+test_mutation (test_security_runner.EvidenceTests.test_mutation) ... ok
+test_server_error (test_security_runner.EvidenceTests.test_server_error) ... ok
+test_unreviewed (test_security_runner.EvidenceTests.test_unreviewed) ... ok
+test_wrong_status (test_security_runner.EvidenceTests.test_wrong_status) ... ok
+test_archive (test_toolkit.ToolkitTests.test_archive) ... ok
+test_inventory (test_toolkit.ToolkitTests.test_inventory) ... ok
+test_sqlite (test_toolkit.ToolkitTests.test_sqlite) ... ok
+test_unsafe_archive (test_toolkit.ToolkitTests.test_unsafe_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 1.639s
+
+OK

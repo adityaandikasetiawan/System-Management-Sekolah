@@ -1,0 +1,188 @@
+[
+  {
+    "method": "POST",
+    "path": "/setup",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "POST",
+    "path": "/admissions",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "GET",
+    "path": "/health",
+    "expected": 200,
+    "actual": 200
+  },
+  {
+    "method": "GET",
+    "path": "/public/units",
+    "expected": 200,
+    "actual": 200
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}",
+    "expected": 404,
+    "actual": 404
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/content",
+    "expected": 404,
+    "actual": 404
+  },
+  {
+    "method": "POST",
+    "path": "/auth/browser/login",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "POST",
+    "path": "/auth/browser/logout",
+    "expected": 200,
+    "actual": 200
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/pages",
+    "expected": 404,
+    "actual": 404
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/pages/{page_slug}",
+    "expected": 404,
+    "actual": 404
+  },
+  {
+    "method": "GET",
+    "path": "/public/cms-media/{unit_id}/{mid}",
+    "expected": 404,
+    "actual": 404
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/site-settings",
+    "expected": 404,
+    "actual": 404
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/articles",
+    "expected": 404,
+    "actual": 404
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/articles/{article_slug}",
+    "expected": 404,
+    "actual": 404
+  },
+  {
+    "method": "POST",
+    "path": "/public/units/{slug}/contact",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "GET",
+    "path": "/public/sitemap.xml",
+    "expected": 503,
+    "actual": 503
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "expected": 200,
+    "actual": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/webhook",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/public/periods",
+    "expected": 200,
+    "actual": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/status",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications/{aid}/documents",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/public/applications/{aid}/documents/{rid}",
+    "expected": 404,
+    "actual": 404
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications/{aid}/registration",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/public/applications/{aid}/registration-proof",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications/{aid}/registration-payments/{pid}/receipt.pdf",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/whatsapp-delivery/webhook",
+    "expected": 403,
+    "actual": 403
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/whatsapp-delivery/webhook",
+    "expected": 503,
+    "actual": 503
+  },
+  {
+    "method": "POST",
+    "path": "/auth/password-reset/request",
+    "expected": 422,
+    "actual": 422
+  },
+  {
+    "method": "POST",
+    "path": "/auth/password-reset/confirm",
+    "expected": 422,
+    "actual": 422
+  }
+]

@@ -1,0 +1,2 @@
+id,scope,description,status,evidence
+RV19-D01,Test harness,CMS partial source fixture omitted renderOperational after CP11,Fixed and targeted retest passed,RETEST.xml

@@ -1,0 +1,29 @@
+ID,Task,Priority,Status,Evidence
+SEC-001,SQL injection,P0,Partial: student search only,audit/v0381/FINAL-REGRESSION-BATCH2.xml
+SEC-002,XSS,P0,Partial: public CMS encoding and URL checks,audit/v0381/RELEASE-SECURITY.xml
+SEC-003,CSRF,P0,Partial: browser CSRF regression passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+SEC-004,Broken authentication,P0,Partial: strict Bearer and anonymous checks passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+SEC-005,Session protection,P0,Partial: logout revocation passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+SEC-006,Rate limiting,P0,Partial: rate limit regression passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+SEC-007,File upload security,P0,Partial: CMS media lifecycle,audit/v0381/FINAL-REGRESSION-BATCH7.xml
+SEC-008,Sensitive data exposure,P0,Partial: auth data and validation privacy,audit/v0381/FINAL-REGRESSION-BATCH2.xml
+RBAC-001,10 roles,P0,Partial: existing RBAC matrix passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+RBAC-002,Cross-unit isolation,P0,Partial: existing object policy passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+RBAC-003,Class scope,P0,Partial: exam and LMS scope,audit/v0381/FINAL-REGRESSION-BATCH9.xml
+RBAC-004,Guardian-student relationship,P0,Partial: guardian revocation and finance scope,audit/v0381/FINAL-REGRESSION-BATCH13.xml
+RBAC-005,Teacher assignment,P0,Partial: academic teaching and scope,audit/v0381/FINAL-REGRESSION-BATCH5.xml
+RBAC-006,Private documents,P0,Partial: HR documents and LMS scope,audit/v0381/FINAL-REGRESSION-BATCH12.xml
+RBAC-007,Administrative endpoints,P0,Partial: anonymous denial and RBAC passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+DB-001,SQLite integrity check,P0,Partial: initialized SQLite fixture passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+DB-002,Foreign keys,P0,Partial: fixture FK checks passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+DB-003,Orphan records,P0,Partial: attendance orphan rejected,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+DB-004,Duplicate records,P0,Partial: duplicate NIS rejected,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+DB-005,Transaction rollback,P0,Partial: connection rollback fixture passed,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+DB-006,Historical integrity,P0,Partial: historical academic and finance,audit/v0381/CP4-INTEGRITY.xml
+DB-007,Financial reconciliation,P0,Partial: financial reconciliation,audit/v0381/CP4-INTEGRITY.xml
+REL-001,Defect register,P1,Partial: format defect fixed and tested,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+REL-002,Critical and High remediation,P1,Partial: targeted fix only,audit/v0381/targeted.xml; audit/v0381/post-fix.xml
+REL-003,Regression testing,P1,Passed,audit/v0381/FINAL-REGRESSION-REGISTER.csv
+REL-004,Documentation and backlog,P1,Passed,audit/v0381/RELEASE-FR-TRACEABILITY.csv
+REL-005,Full source ZIP,P1,Not executed,
+REL-006,SHA-256 verification,P1,Passed,SHA256SUMS.txt

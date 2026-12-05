@@ -1,0 +1,8 @@
+ID,Check,Preparation,Application status
+DB-001,SQLite integrity,Existing checker,Not executed
+DB-002,Foreign keys,Existing checker,Not executed
+DB-003,Orphan records,Configurable rule,Not executed
+DB-004,Duplicate natural keys,Configurable rule,Not executed
+DB-005,Transaction rollback,Fixture only; app transaction tests required,Not executed
+DB-006,Historical date order,Configurable rule; overlap and lifecycle tests required,Not executed
+DB-007,Ledger debit credit balance,Configurable integer minor unit rule; billing and payment reconciliation required,Not executed

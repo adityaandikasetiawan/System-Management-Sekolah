@@ -1,0 +1,8 @@
+ID,Scope and remaining gaps
+FR-03,Create/update/inactive status verified; physical deletion or archive policy and historical preservation not fully verified.
+FR-06,Class creation and membership persisted and read back; full cross-unit acceptance still pending.
+FR-07,"Teaching test verifies assignment, timetable creation and conflict denial; class/teacher display not fully verified."
+FR-20,Unit description update and public unpublish verified; operational unit deactivation not equivalent to unpublish and remains open.
+FR-51,"Valid phone accepted, empty phone rejected on update; email requirement and validation remain open."
+FR-52,Four invalid phone inputs rejected with no new records; business-approved format pending.
+FR-80,Create and update student audit records verified with actor/time; login/delete and complete audit coverage remain open.

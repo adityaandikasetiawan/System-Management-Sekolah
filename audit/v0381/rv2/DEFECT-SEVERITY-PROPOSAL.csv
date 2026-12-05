@@ -1,0 +1,4 @@
+ID,Proposed severity,Rationale,Status
+SEC-FMT-001,Low,Accepted bare valid token; no demonstrated bypass without valid credential,Pending independent review
+SEC-002,Medium,Logout failed to revoke authenticated session for valid scheme casing; residual session could remain usable,Pending independent review
+SEC-003,Low,Admin password reset parsing inconsistency; no demonstrated privilege escalation,Pending independent review

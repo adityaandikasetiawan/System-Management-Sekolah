@@ -1,0 +1,4 @@
+..                                                                       [100%]
+2 passed in 5.83s
+
+Python compilation and node --check passed. Browser/UAT not run.

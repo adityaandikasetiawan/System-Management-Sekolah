@@ -1,0 +1,4 @@
+# Scoped audit: teacher assignment
+Evidence: TEST-RESULT-V249.txt (11 passed); Python compilation and JS syntax checks passed. Full pytest attempt timed out after 21 progress dots; not a completed suite.
+Covered: future plan persistence, early application rejection, cross-unit pending access denial, date simulation, independent grant retention, active timetable teacher transfer, old session rejection, archive and historical slot retention, removal of independent grants on transfer, FK integrity. Existing lifecycle test expanded; these assertions are not separate pytest cases.
+Open: automatic execution, pending plan cancellation UI, provenance review of overlapping old grants, historical teacher attribution in all reports, browser/UAT, complete object-level RBAC matrix. No claim of production readiness.

@@ -1,0 +1,19 @@
+.....................................F.                                  [100%]
+=================================== FAILURES ===================================
+___________________________ ToolkitTests.test_sqlite ___________________________
+
+self = <test_toolkit.ToolkitTests testMethod=test_sqlite>
+
+    def test_sqlite(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'x.db'
+            with sqlite3.connect(p) as c:c.executescript('CREATE TABLE p(id PRIMARY KEY); CREATE TABLE c(pid REFERENCES p(id)); INSERT INTO c VALUES(1);')
+            r=subprocess.run([sys.executable,'sqlite_audit.py',str(p)],capture_output=True,text=True)
+>           self.assertEqual(r.returncode,1);self.assertEqual(json.loads(r.stdout)['foreign_key_violation_count'],1)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: 2 != 1
+
+qa/v0381/test_toolkit.py:25: AssertionError
+=========================== short test summary info ============================
+FAILED qa/v0381/test_toolkit.py::ToolkitTests::test_sqlite - AssertionError: 2 != 1
+1 failed, 38 passed in 1.07s

@@ -1,0 +1,6917 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/openapi.json",
+      "result": "excluded",
+      "status": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/openapi.json",
+      "result": "excluded",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/setup",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/students",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/students/search",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/students",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/attendance",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/attendance/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/grades",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/grades/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/invoices",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/invoices",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/payments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/admissions",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "PATCH",
+      "path": "/admissions/{application_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/audit",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/auth/logout",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/admin/teacher-classes",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/public/units",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/public/units/{slug}",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/admin/units",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/admin/units/{unit_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/modules/{module}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/modules/{module}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/public/units/{slug}/content",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/admin/units/mine",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/modules/{module}/{record_id}/status",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/access/roles",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/access/permissions",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/admin/users",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/admin/users",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/admin/guardians/{user_id}/students",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/admin/guardians/{user_id}/students",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "DELETE",
+      "path": "/admin/guardians/{user_id}/students/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/auth/change-password",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/auth/logout-all",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/auth/browser/login",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/auth/browser/logout",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/academic/classes",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/academic/classes",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/academic/attendance-summary",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/academic/grade-summary/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/finance/summary",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/finance/payments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/admissions",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/dashboard/overview",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/cms/units/{unit_id}/pages",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/cms/units/{unit_id}/pages",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/cms/units/{unit_id}/pages/{page_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/cms/units/{unit_id}/pages/{page_id}/status",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/public/units/{slug}/pages",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/public/units/{slug}/pages/{page_slug}",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/cms/units/{unit_id}/pages/{page_id}/revisions",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/cms/units/{unit_id}/pages/{page_id}/revisions/{rid}/restore",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/cms/units/{unit_id}/media",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/cms/units/{unit_id}/media",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/cms/units/{unit_id}/media/{mid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/public/cms-media/{unit_id}/{mid}",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "DELETE",
+      "path": "/cms/units/{unit_id}/media/{mid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/cms/units/{uid}/site-settings",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/cms/units/{uid}/site-settings",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/public/units/{slug}/site-settings",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/cms/units/{uid}/articles",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/cms/units/{uid}/articles",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/cms/units/{uid}/articles/{aid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "DELETE",
+      "path": "/cms/units/{uid}/articles/{aid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/public/units/{slug}/articles",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/public/units/{slug}/articles/{article_slug}",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/cms/units/{uid}/articles/{aid}/unpublish",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/public/units/{slug}/contact",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/cms/units/{uid}/contacts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/cms/units/{uid}/contacts/{mid}/read",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/public/sitemap.xml",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/catalog",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/students/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/students/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/modules/{module}/{record_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/modules/{module}/{record_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/modules/{module}/{record_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admissions/{application_id}/enroll",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admissions/{application_id}/enrollment",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/invoices/bulk",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/students/{student_id}/overview",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/units/{unit_id}/operations-summary",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/years",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/years/{year_id}/activate",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/years",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/student-cycle",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/library/books",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library/books",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/library/loans",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/library/loans/{loan_id}/return",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library/loans",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/student-affairs/incidents",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/student-affairs/students/{student_id}/incidents",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/calendar/events",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/calendar/events",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/announcements",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/announcements",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/attendance/batch",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/grades/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/academic/grades/{grade_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/teachers",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/teachers",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/academic/teachers/{user_id}/status",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/academic/teachers/{user_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/subjects",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/academic/subjects/{subject_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/subjects",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/teachers/{user_id}/placements",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/teachers/{user_id}/transfer",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/curricula",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/curricula",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/academic/curricula/{curriculum_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/allocations",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/allocations",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/academic/allocations/{allocation_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/academic/allocations/{allocation_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/directory/{kind}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/directory/{kind}/template",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/directory/{kind}/export",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/directory/{kind}/template.xlsx",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/directory/{kind}/export.xlsx",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/directory/{kind}/import.xlsx",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/directory/{kind}/import",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/semester-periods/{year_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/academic/semester-periods/{year_id}/{semester}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/memberships",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/memberships/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/membership-history/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/memberships/{student_id}/move",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/sessions/{slot_id}/changes",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/sessions/{slot_id}/changes",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/session-roster/{slot_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/session-attendance",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/semester-grades/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/rooms",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/rooms",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/academic/rooms/{room_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/session-attendance/{slot_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/academic/teachers/{teacher_id}/workload-limit",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/assignments/{assignment_id}/history",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/academic/assignments/{assignment_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/assignments/{assignment_id}/pending",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/assignments/{assignment_id}/apply-pending",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/assignments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/assignments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/workload",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/timetable",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/calendar",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/timetable",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/academic/timetable/{slot_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/academic/timetable/{slot_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/linked-grades",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/academic/reports/weights/{assignment_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/reports/normalize/{grade_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/reports/generate/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/reports/student/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/reports/{id}/transition",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/reports/{id}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/memberships/{student_id}/transfer-unit",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/historical-records/{student_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic/class-grant-review",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic/class-grant-review",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/ledger",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/manual-payments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/receipts/{payment_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/receipts/{payment_id}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/tariffs",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/tariffs",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/finance/tariffs/{tariff_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/billing-runs",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/billing-run",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/finance/invoices/{invoice_id}/discount",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/aging",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/finance/invoices/{invoice_id}/installments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/invoices/{invoice_id}/installments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/invoices/{invoice_id}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/cash-report",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/cash-report.xlsx",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/arrears",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/reminders",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/cash-report.pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/gateway/sandbox/checkout",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/gateway/sandbox/orders",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/gateway/sandbox/orders/{order_id}/reconcile",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/gateway/sandbox/webhook",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/gateway/sandbox/orders/{order_id}/receipt.pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/periods",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/periods",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/ppdb/periods/{period_id}/quota",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/public/periods",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/public/applications",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/public/status",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/applications",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/applications/{application_id}/review",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/applications/{application_id}/enroll",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/fee-types",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/fee-types",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/finance/fee-types/{fee_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/tariff-versions",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/tariffs/{tid}/versions",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/schedules",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/finance/schedules/{tid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/billing-preview",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/billing-queue",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/billing-queue",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/billing-queue/{qid}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/payment-proofs",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/payment-proofs",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/payment-proofs/{proof_id}/image",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/payment-proofs/{proof_id}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/payments/{payment_id}/adjustments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/payments/{payment_id}/adjustments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/adjustments/{adjustment_id}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/aid-policies",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/aid-policies",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/finance/aid-policies/{id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/aid-requests",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/aid-requests",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/aid-requests/{id}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/aid-report",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/statement-lines",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/statement-lines",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/statement-lines/{id}/match",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/reconciliation",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/reconciliation.pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/periods/{pid}/selection-config",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/periods/{pid}/requirements",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/periods/{pid}/criteria",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/public/applications/{aid}/documents",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/ppdb/public/applications/{aid}/documents/{rid}",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/applications/{aid}/documents",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/documents/{did}/image",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/documents/{did}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/ppdb/applications/{aid}/score",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/periods/{pid}/ranking",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/ppdb/periods/{period_id}/registration-fee",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/applications/{aid}/registration",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/public/applications/{aid}/registration",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/ppdb/public/applications/{aid}/registration-proof",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/applications/{aid}/registration-payment",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/registration-payments/{pid}/image",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/registration-payments/{pid}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/registration-receipts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/registration-payments/{pid}/receipt.pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/public/applications/{aid}/registration-payments/{pid}/receipt.pdf",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/finance/accounts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/accounts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/finance/accounts/{id}/active",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/statement-import",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/statement-lines/{id}/unmatch",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/finance/statement-import.xlsx",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/applications/{aid}/accounts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/applications/{aid}/accounts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/applications/{aid}/guardian-link",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/ppdb/applications/{aid}/registration-deadline",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/ppdb/applications/{aid}/withdraw",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ppdb/applications/{aid}/lifecycle-events",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/assignments",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/courses",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/lms/courses",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/lms/courses/{cid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/courses/{cid}/materials",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/lms/courses/{cid}/materials",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/lms/courses/{cid}/materials/{mid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/lms/courses/{cid}/materials/{mid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/lms/courses/{cid}/materials/{mid}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/courses/{cid}/materials/{mid}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/lms/courses/{cid}/materials/{mid}/progress",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/courses/{cid}/tasks",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/lms/courses/{cid}/tasks",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/lms/courses/{cid}/tasks/{tid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions/{sid}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/roster",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/grades",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/grades",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/exam-management/reference",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/exam-management/periods",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/exam-management/periods",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/exam-management/schedules",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/exam-management/schedules",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/exam-management/schedules/{eid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/exam-management/schedules/{eid}/roster",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/exam-management/schedules/{eid}/rooms",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/exam-management/schedules/{eid}/rooms/{sid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/exam-management/schedules/{eid}/status",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/exam-management/proctor-reference",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/exam-management/schedules/{eid}/proctors",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/exam-management/schedules/{eid}/proctors",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/exam-management/schedules/{eid}/proctors/{rid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/exam-management/schedules/{eid}/room-roster",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/exam-management/schedules/{eid}/attendance/{sid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/exam-management/schedules/{eid}/attendance/{sid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/exam-management/schedules/{eid}/cards.pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library-catalog/categories",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/library-catalog/categories",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/library-catalog/categories/{cid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library-catalog/books",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/library-catalog/books",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/library-catalog/books/{bid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library-catalog/books/{bid}/copies",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/library-catalog/books/{bid}/copies",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/library-catalog/books/{bid}/copies/{cid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library-circulation/units/{uid}/legacy-check",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library-circulation/units/{uid}/policy",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/library-circulation/units/{uid}/policy",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library-circulation/loans",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/library-circulation/loans",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/library-circulation/loans/{lid}/renew",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/library-circulation/loans/{lid}/return",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library-circulation/units/{uid}/report",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/library-circulation/units/{uid}/report.xlsx",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/discipline/kinds",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/discipline/kinds",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/discipline/kinds/{kid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/discipline/records",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/discipline/records/{rid}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/discipline/students/{sid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/discipline/records/{rid}/history",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/student-development/sessions",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/student-development/sessions",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/student-development/sessions/{sid}/followups",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/student-development/sessions/{sid}/followups",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/student-development/achievements",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/student-development/achievements/{aid}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/student-development/students/{sid}/achievements",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/academic-calendar/entries",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic-calendar/entries",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/academic-calendar/entries/{eid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/academic-calendar/entries/{eid}/read",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-directory/masters",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hr-directory/masters",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-directory/employees",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hr-directory/employees",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/hr-directory/employees/{eid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-directory/employees/{eid}/history",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/hr-time/units/{uid}/policy",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-time/units/{uid}/policy",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/hr-time/attendance",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-time/attendance",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/hr-time/quotas",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-time/quotas",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hr-time/leaves",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-time/leaves",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hr-time/leaves/{lid}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-documents/employees/{eid}/contracts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hr-documents/employees/{eid}/contracts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-documents/employees/{eid}/documents",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hr-documents/employees/{eid}/documents",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-documents/employees/{eid}/documents/{did}/pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-operations/categories",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hr-operations/categories",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hr-operations/requests",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-operations/requests",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hr-operations/requests/{rid}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-operations/requests/{rid}/history",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-operations/units/{uid}/report",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hr-operations/units/{uid}/report.xlsx",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-directory/references",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/asset-directory/categories",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/asset-directory/categories/{cid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-directory/assets",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/asset-directory/assets",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/asset-directory/assets/{aid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-directory/assets/{aid}/history",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-operations/availability",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/asset-operations/requests",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-operations/requests",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/asset-operations/requests/{rid}/decision",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-operations/requests/{rid}/history",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-reporting/units/{uid}/report",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-reporting/units/{uid}/report.xlsx",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/asset-reporting/counts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-reporting/counts",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/asset-reporting/counts/{cid}/items",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/asset-reporting/counts/{cid}/items/{aid}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/asset-reporting/counts/{cid}/review",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/student-portal/students",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/student-portal/students/{sid}/overview",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/teacher-portal/overview",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/employee-portal/overview",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/management-portal/overview",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/notifications",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/notifications/read-all",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/notifications/{notification_id}/read",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/notifications/preferences",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/notifications/preferences",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/notification-delivery/preferences",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/notification-delivery/preferences",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/notification-delivery/summary",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/whatsapp-delivery/preferences",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/whatsapp-delivery/preferences",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/whatsapp-delivery/summary",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/whatsapp-delivery/webhook",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/whatsapp-delivery/webhook",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/whatsapp-delivery/log",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/integrated-reporting/overview",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/integrated-reporting/report.xlsx",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/integrated-reporting/report.pdf",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/auth/password-reset/request",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/auth/password-reset/confirm",
+      "result": "public-not-tested",
+      "status": null
+    },
+    {
+      "method": "POST",
+      "path": "/admin/users/{user_id}/password-reset",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/notification-templates/{unit_id}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/notification-templates/{unit_id}/{kind}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/notification-templates/{unit_id}/{kind}",
+      "result": "denied",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/integrations/dapodik/staging.xlsx",
+      "result": "denied",
+      "status": 401
+    }
+  ],
+  "permissions": [
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "parent",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "principal",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "read",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "announcements",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "parent",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "assignments",
+      "action": "read",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "assignments",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "assignments",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "counselor",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "read",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "counselor",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "counselor",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "behavior",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "librarian",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "parent",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "read",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "librarian",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "librarian",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "books",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "parent",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "principal",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "read",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "calendar",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "principal",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "classes",
+      "action": "read",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "classes",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "parent",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "principal",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "read",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "exams",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "principal",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "read",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "create",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "fees",
+      "action": "publish",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "librarian",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "read",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "librarian",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "librarian",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "loans",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "parent",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "materials",
+      "action": "read",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "materials",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "materials",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "read",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "create",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "notifications",
+      "action": "publish",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "principal",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "rooms",
+      "action": "read",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "rooms",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "parent",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "principal",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "read",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "schedules",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "parent",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "principal",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "school_years",
+      "action": "read",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "school_years",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "parent",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "principal",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "read",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "subjects",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "teacher",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "submissions",
+      "action": "read",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "student",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "submissions",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "read",
+      "role": "tu",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "create",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "admin",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "admin_unit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "counselor",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "librarian",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "parent",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "principal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "staff",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "student",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "teacher",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "resource": "transfers",
+      "action": "publish",
+      "role": "tu",
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "roles": [
+    "admin",
+    "admin_unit",
+    "counselor",
+    "librarian",
+    "parent",
+    "principal",
+    "staff",
+    "student",
+    "teacher",
+    "tu"
+  ],
+  "inventory_only": [],
+  "runtime_only": [
+    [
+      "DELETE",
+      "/api/v1/exam-management/schedules/{eid}/proctors/{rid}"
+    ],
+    [
+      "DELETE",
+      "/api/v1/exam-management/schedules/{eid}/rooms/{sid}"
+    ],
+    [
+      "DELETE",
+      "/api/v1/lms/courses/{cid}/materials/{mid}"
+    ],
+    [
+      "DELETE",
+      "/api/v1/notification-templates/{unit_id}/{kind}"
+    ],
+    [
+      "DELETE",
+      "/cms/units/{uid}/articles/{aid}"
+    ],
+    [
+      "DELETE",
+      "/cms/units/{unit_id}/media/{mid}"
+    ],
+    [
+      "GET",
+      "/api/v1/academic-calendar/entries"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-directory/assets"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-directory/assets/{aid}/history"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-directory/references"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-operations/availability"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-operations/requests"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-operations/requests/{rid}/history"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-reporting/counts"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-reporting/counts/{cid}/items"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-reporting/units/{uid}/report"
+    ],
+    [
+      "GET",
+      "/api/v1/asset-reporting/units/{uid}/report.xlsx"
+    ],
+    [
+      "GET",
+      "/api/v1/discipline/kinds"
+    ],
+    [
+      "GET",
+      "/api/v1/discipline/records/{rid}/history"
+    ],
+    [
+      "GET",
+      "/api/v1/discipline/students/{sid}"
+    ],
+    [
+      "GET",
+      "/api/v1/employee-portal/overview"
+    ],
+    [
+      "GET",
+      "/api/v1/exam-management/periods"
+    ],
+    [
+      "GET",
+      "/api/v1/exam-management/proctor-reference"
+    ],
+    [
+      "GET",
+      "/api/v1/exam-management/reference"
+    ],
+    [
+      "GET",
+      "/api/v1/exam-management/schedules"
+    ],
+    [
+      "GET",
+      "/api/v1/exam-management/schedules/{eid}/attendance/{sid}"
+    ],
+    [
+      "GET",
+      "/api/v1/exam-management/schedules/{eid}/cards.pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/exam-management/schedules/{eid}/proctors"
+    ],
+    [
+      "GET",
+      "/api/v1/exam-management/schedules/{eid}/room-roster"
+    ],
+    [
+      "GET",
+      "/api/v1/exam-management/schedules/{eid}/roster"
+    ],
+    [
+      "GET",
+      "/api/v1/finance/accounts"
+    ],
+    [
+      "GET",
+      "/api/v1/finance/adjustments/{adjustment_id}/pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/finance/cash-report.pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/finance/gateway/sandbox/orders/{order_id}/receipt.pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/finance/reconciliation.pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-directory/employees"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-directory/employees/{eid}/history"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-directory/masters"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-documents/employees/{eid}/contracts"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-documents/employees/{eid}/documents"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-documents/employees/{eid}/documents/{did}/pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-operations/categories"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-operations/requests"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-operations/requests/{rid}/history"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-operations/units/{uid}/report"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-operations/units/{uid}/report.xlsx"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-time/attendance"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-time/leaves"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-time/quotas"
+    ],
+    [
+      "GET",
+      "/api/v1/hr-time/units/{uid}/policy"
+    ],
+    [
+      "GET",
+      "/api/v1/integrated-reporting/overview"
+    ],
+    [
+      "GET",
+      "/api/v1/integrated-reporting/report.pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/integrated-reporting/report.xlsx"
+    ],
+    [
+      "GET",
+      "/api/v1/integrations/dapodik/staging.xlsx"
+    ],
+    [
+      "GET",
+      "/api/v1/library-catalog/books"
+    ],
+    [
+      "GET",
+      "/api/v1/library-catalog/books/{bid}/copies"
+    ],
+    [
+      "GET",
+      "/api/v1/library-catalog/categories"
+    ],
+    [
+      "GET",
+      "/api/v1/library-circulation/loans"
+    ],
+    [
+      "GET",
+      "/api/v1/library-circulation/units/{uid}/legacy-check"
+    ],
+    [
+      "GET",
+      "/api/v1/library-circulation/units/{uid}/policy"
+    ],
+    [
+      "GET",
+      "/api/v1/library-circulation/units/{uid}/report"
+    ],
+    [
+      "GET",
+      "/api/v1/library-circulation/units/{uid}/report.xlsx"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/assignments"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/courses"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/courses/{cid}/materials"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/courses/{cid}/materials/{mid}/pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/courses/{cid}/tasks"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/courses/{cid}/tasks/{tid}/grades"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/courses/{cid}/tasks/{tid}/pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/courses/{cid}/tasks/{tid}/roster"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions"
+    ],
+    [
+      "GET",
+      "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions/{sid}/pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/management-portal/overview"
+    ],
+    [
+      "GET",
+      "/api/v1/notification-delivery/preferences"
+    ],
+    [
+      "GET",
+      "/api/v1/notification-delivery/summary"
+    ],
+    [
+      "GET",
+      "/api/v1/notification-templates/{unit_id}"
+    ],
+    [
+      "GET",
+      "/api/v1/notifications"
+    ],
+    [
+      "GET",
+      "/api/v1/notifications/preferences"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/applications/{aid}/accounts"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/applications/{aid}/documents"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/applications/{aid}/lifecycle-events"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/applications/{aid}/registration"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/documents/{did}/image"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/periods/{pid}/ranking"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/periods/{pid}/selection-config"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/registration-payments/{pid}/image"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/registration-payments/{pid}/receipt.pdf"
+    ],
+    [
+      "GET",
+      "/api/v1/ppdb/registration-receipts"
+    ],
+    [
+      "GET",
+      "/api/v1/student-development/sessions"
+    ],
+    [
+      "GET",
+      "/api/v1/student-development/sessions/{sid}/followups"
+    ],
+    [
+      "GET",
+      "/api/v1/student-development/students/{sid}/achievements"
+    ],
+    [
+      "GET",
+      "/api/v1/student-portal/students"
+    ],
+    [
+      "GET",
+      "/api/v1/student-portal/students/{sid}/overview"
+    ],
+    [
+      "GET",
+      "/api/v1/teacher-portal/overview"
+    ],
+    [
+      "GET",
+      "/api/v1/whatsapp-delivery/log"
+    ],
+    [
+      "GET",
+      "/api/v1/whatsapp-delivery/preferences"
+    ],
+    [
+      "GET",
+      "/api/v1/whatsapp-delivery/summary"
+    ],
+    [
+      "GET",
+      "/api/v1/whatsapp-delivery/webhook"
+    ],
+    [
+      "GET",
+      "/cms/units/{uid}/articles"
+    ],
+    [
+      "GET",
+      "/cms/units/{uid}/contacts"
+    ],
+    [
+      "GET",
+      "/cms/units/{uid}/site-settings"
+    ],
+    [
+      "GET",
+      "/cms/units/{unit_id}/media"
+    ],
+    [
+      "GET",
+      "/cms/units/{unit_id}/media/{mid}"
+    ],
+    [
+      "GET",
+      "/cms/units/{unit_id}/pages/{page_id}/revisions"
+    ],
+    [
+      "GET",
+      "/public/cms-media/{unit_id}/{mid}"
+    ],
+    [
+      "GET",
+      "/public/sitemap.xml"
+    ],
+    [
+      "GET",
+      "/public/units/{slug}/articles"
+    ],
+    [
+      "GET",
+      "/public/units/{slug}/articles/{article_slug}"
+    ],
+    [
+      "GET",
+      "/public/units/{slug}/site-settings"
+    ],
+    [
+      "PATCH",
+      "/api/v1/exam-management/schedules/{eid}/status"
+    ],
+    [
+      "POST",
+      "/admin/users/{user_id}/password-reset"
+    ],
+    [
+      "POST",
+      "/api/v1/academic-calendar/entries"
+    ],
+    [
+      "POST",
+      "/api/v1/academic-calendar/entries/{eid}/read"
+    ],
+    [
+      "POST",
+      "/api/v1/asset-directory/assets"
+    ],
+    [
+      "POST",
+      "/api/v1/asset-directory/categories"
+    ],
+    [
+      "POST",
+      "/api/v1/asset-operations/requests"
+    ],
+    [
+      "POST",
+      "/api/v1/asset-operations/requests/{rid}/decision"
+    ],
+    [
+      "POST",
+      "/api/v1/asset-reporting/counts"
+    ],
+    [
+      "POST",
+      "/api/v1/asset-reporting/counts/{cid}/review"
+    ],
+    [
+      "POST",
+      "/api/v1/discipline/kinds"
+    ],
+    [
+      "POST",
+      "/api/v1/discipline/records"
+    ],
+    [
+      "POST",
+      "/api/v1/discipline/records/{rid}/decision"
+    ],
+    [
+      "POST",
+      "/api/v1/exam-management/periods"
+    ],
+    [
+      "POST",
+      "/api/v1/exam-management/schedules"
+    ],
+    [
+      "POST",
+      "/api/v1/finance/accounts"
+    ],
+    [
+      "POST",
+      "/api/v1/finance/statement-import"
+    ],
+    [
+      "POST",
+      "/api/v1/finance/statement-import.xlsx"
+    ],
+    [
+      "POST",
+      "/api/v1/finance/statement-lines/{id}/unmatch"
+    ],
+    [
+      "POST",
+      "/api/v1/hr-directory/employees"
+    ],
+    [
+      "POST",
+      "/api/v1/hr-directory/masters"
+    ],
+    [
+      "POST",
+      "/api/v1/hr-documents/employees/{eid}/contracts"
+    ],
+    [
+      "POST",
+      "/api/v1/hr-documents/employees/{eid}/documents"
+    ],
+    [
+      "POST",
+      "/api/v1/hr-operations/categories"
+    ],
+    [
+      "POST",
+      "/api/v1/hr-operations/requests"
+    ],
+    [
+      "POST",
+      "/api/v1/hr-operations/requests/{rid}/decision"
+    ],
+    [
+      "POST",
+      "/api/v1/hr-time/leaves"
+    ],
+    [
+      "POST",
+      "/api/v1/hr-time/leaves/{lid}/decision"
+    ],
+    [
+      "POST",
+      "/api/v1/library-catalog/books"
+    ],
+    [
+      "POST",
+      "/api/v1/library-catalog/books/{bid}/copies"
+    ],
+    [
+      "POST",
+      "/api/v1/library-catalog/categories"
+    ],
+    [
+      "POST",
+      "/api/v1/library-circulation/loans"
+    ],
+    [
+      "POST",
+      "/api/v1/library-circulation/loans/{lid}/renew"
+    ],
+    [
+      "POST",
+      "/api/v1/library-circulation/loans/{lid}/return"
+    ],
+    [
+      "POST",
+      "/api/v1/lms/courses"
+    ],
+    [
+      "POST",
+      "/api/v1/lms/courses/{cid}/materials"
+    ],
+    [
+      "POST",
+      "/api/v1/lms/courses/{cid}/tasks"
+    ],
+    [
+      "POST",
+      "/api/v1/lms/courses/{cid}/tasks/{tid}/grades"
+    ],
+    [
+      "POST",
+      "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions"
+    ],
+    [
+      "POST",
+      "/api/v1/notifications/read-all"
+    ],
+    [
+      "POST",
+      "/api/v1/notifications/{notification_id}/read"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/applications/{aid}/accounts"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/applications/{aid}/guardian-link"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/applications/{aid}/registration-payment"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/applications/{aid}/withdraw"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/documents/{did}/decision"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/periods/{pid}/criteria"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/periods/{pid}/requirements"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/public/applications/{aid}/documents"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/public/applications/{aid}/registration"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/public/applications/{aid}/registration-payments/{pid}/receipt.pdf"
+    ],
+    [
+      "POST",
+      "/api/v1/ppdb/registration-payments/{pid}/decision"
+    ],
+    [
+      "POST",
+      "/api/v1/student-development/achievements"
+    ],
+    [
+      "POST",
+      "/api/v1/student-development/achievements/{aid}/decision"
+    ],
+    [
+      "POST",
+      "/api/v1/student-development/sessions"
+    ],
+    [
+      "POST",
+      "/api/v1/student-development/sessions/{sid}/followups"
+    ],
+    [
+      "POST",
+      "/api/v1/whatsapp-delivery/webhook"
+    ],
+    [
+      "POST",
+      "/auth/password-reset/confirm"
+    ],
+    [
+      "POST",
+      "/auth/password-reset/request"
+    ],
+    [
+      "POST",
+      "/cms/units/{uid}/articles"
+    ],
+    [
+      "POST",
+      "/cms/units/{uid}/articles/{aid}/unpublish"
+    ],
+    [
+      "POST",
+      "/cms/units/{uid}/contacts/{mid}/read"
+    ],
+    [
+      "POST",
+      "/cms/units/{unit_id}/media"
+    ],
+    [
+      "POST",
+      "/cms/units/{unit_id}/pages/{page_id}/revisions/{rid}/restore"
+    ],
+    [
+      "POST",
+      "/public/units/{slug}/contact"
+    ],
+    [
+      "PUT",
+      "/api/v1/academic-calendar/entries/{eid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/asset-directory/assets/{aid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/asset-directory/categories/{cid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/asset-reporting/counts/{cid}/items/{aid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/discipline/kinds/{kid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/exam-management/schedules/{eid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/exam-management/schedules/{eid}/attendance/{sid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/exam-management/schedules/{eid}/proctors"
+    ],
+    [
+      "PUT",
+      "/api/v1/exam-management/schedules/{eid}/rooms"
+    ],
+    [
+      "PUT",
+      "/api/v1/finance/accounts/{id}/active"
+    ],
+    [
+      "PUT",
+      "/api/v1/hr-directory/employees/{eid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/hr-time/attendance"
+    ],
+    [
+      "PUT",
+      "/api/v1/hr-time/quotas"
+    ],
+    [
+      "PUT",
+      "/api/v1/hr-time/units/{uid}/policy"
+    ],
+    [
+      "PUT",
+      "/api/v1/library-catalog/books/{bid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/library-catalog/books/{bid}/copies/{cid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/library-catalog/categories/{cid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/library-circulation/units/{uid}/policy"
+    ],
+    [
+      "PUT",
+      "/api/v1/lms/courses/{cid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/lms/courses/{cid}/materials/{mid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/lms/courses/{cid}/materials/{mid}/pdf"
+    ],
+    [
+      "PUT",
+      "/api/v1/lms/courses/{cid}/materials/{mid}/progress"
+    ],
+    [
+      "PUT",
+      "/api/v1/lms/courses/{cid}/tasks/{tid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/lms/courses/{cid}/tasks/{tid}/pdf"
+    ],
+    [
+      "PUT",
+      "/api/v1/notification-delivery/preferences"
+    ],
+    [
+      "PUT",
+      "/api/v1/notification-templates/{unit_id}/{kind}"
+    ],
+    [
+      "PUT",
+      "/api/v1/notifications/preferences"
+    ],
+    [
+      "PUT",
+      "/api/v1/ppdb/applications/{aid}/registration-deadline"
+    ],
+    [
+      "PUT",
+      "/api/v1/ppdb/applications/{aid}/score"
+    ],
+    [
+      "PUT",
+      "/api/v1/ppdb/periods/{period_id}/registration-fee"
+    ],
+    [
+      "PUT",
+      "/api/v1/ppdb/public/applications/{aid}/documents/{rid}"
+    ],
+    [
+      "PUT",
+      "/api/v1/ppdb/public/applications/{aid}/registration-proof"
+    ],
+    [
+      "PUT",
+      "/api/v1/whatsapp-delivery/preferences"
+    ],
+    [
+      "PUT",
+      "/cms/units/{uid}/articles/{aid}"
+    ],
+    [
+      "PUT",
+      "/cms/units/{uid}/site-settings"
+    ]
+  ]
+}

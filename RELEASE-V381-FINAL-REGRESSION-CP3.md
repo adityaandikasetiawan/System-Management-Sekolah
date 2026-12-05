@@ -1,0 +1,3 @@
+# v0.38.1 Final Regression Checkpoint 3 — application regression complete, release approval pending
+
+Baseline CP2: 747 files; archive SHA-256 and all 746 manifest entries verified. Batches 10–17: 46/46 remaining application tests passed. Cumulative CP1–CP3: 105/105 application test IDs passed in separate batches. CP3 pytest-reported durations total 129.77 seconds. No runtime changes or new defects in executed scenarios. QA Toolkit not rerun. Evidence: audit/v0381/FINAL-REGRESSION-BATCH10–17 XML/TXT, updated FINAL-REGRESSION-REGISTER.csv. Synthetic data. Comprehensive API/RBAC, XSS, FR acceptance, browser/UAT, PostgreSQL and final release quality gate remain open. Not production ready.

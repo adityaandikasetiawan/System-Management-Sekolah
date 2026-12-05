@@ -1,0 +1,4 @@
+# v0.30.2-dev — Academic Calendar & Announcements
+New calendar_entries and calendar_entry_reads tables; scoped event, holiday and announcement creation and editing, archive status, role targeting, active date windows for announcements, per-user read receipts. Global entries are writable only by central admin. Parent access is based on linked active students. The workspace provides date-range list and forms, not a monthly grid. Edits reset read receipts. Legacy routes and data are retained separately; no migration or deduplication performed. Semester, exam calendar, class targeting, notification delivery, publication snapshots and browser testing remain pending. SQLite development only. Targeted tests: 2 passed in 5.22s; no full UAT.
+
+Use Kalender & Pengumuman Terintegrasi in workspace. For global entries use unit 0 in UI (null in API). Enter dates YYYY-MM-DD and role all or a supported role. Archive via edit status.

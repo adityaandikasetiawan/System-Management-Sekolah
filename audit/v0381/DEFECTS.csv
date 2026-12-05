@@ -1,0 +1,4 @@
+ID,Finding,Status,Evidence
+SEC-FMT-001,Authorization accepted bare valid tokens,Fixed and targeted retest passed,audit/v0381/targeted.xml
+SEC-002,Case-insensitive Bearer logout failed to revoke token,Fixed and tested,audit/v0381/cp2/tests.xml
+SEC-003,Case-insensitive Bearer admin reset transaction mismatch,Fixed and tested,audit/v0381/cp2/tests.xml

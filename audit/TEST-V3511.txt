@@ -1,0 +1,4 @@
+....                                                                     [100%]
+4 passed in 10.80s
+
+Python compilation and JS syntax: passed.

@@ -1,0 +1,1666 @@
+[
+  {
+    "method": "POST",
+    "path": "/setup"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login"
+  },
+  {
+    "method": "GET",
+    "path": "/students"
+  },
+  {
+    "method": "POST",
+    "path": "/students"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/students/search"
+  },
+  {
+    "method": "POST",
+    "path": "/attendance"
+  },
+  {
+    "method": "GET",
+    "path": "/attendance/{student_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/grades"
+  },
+  {
+    "method": "GET",
+    "path": "/grades/{student_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/invoices"
+  },
+  {
+    "method": "GET",
+    "path": "/invoices"
+  },
+  {
+    "method": "POST",
+    "path": "/payments"
+  },
+  {
+    "method": "POST",
+    "path": "/admissions"
+  },
+  {
+    "method": "GET",
+    "path": "/admissions"
+  },
+  {
+    "method": "PATCH",
+    "path": "/admissions/{application_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/audit"
+  },
+  {
+    "method": "GET",
+    "path": "/health"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/teacher-classes"
+  },
+  {
+    "method": "PATCH",
+    "path": "/admin/units/{unit_id}/operational-status"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/units"
+  },
+  {
+    "method": "PATCH",
+    "path": "/admin/units/{unit_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/modules/{module}"
+  },
+  {
+    "method": "POST",
+    "path": "/modules/{module}"
+  },
+  {
+    "method": "GET",
+    "path": "/auth/me"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/content"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/units/mine"
+  },
+  {
+    "method": "PATCH",
+    "path": "/modules/{module}/{record_id}/status"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/access/roles"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/access/permissions"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/users"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/guardians/{user_id}/students"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/guardians/{user_id}/students"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/guardians/{user_id}/students/{student_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/change-password"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout-all"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/browser/login"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/browser/logout"
+  },
+  {
+    "method": "GET",
+    "path": "/academic/classes"
+  },
+  {
+    "method": "POST",
+    "path": "/academic/classes"
+  },
+  {
+    "method": "GET",
+    "path": "/academic/attendance-summary"
+  },
+  {
+    "method": "GET",
+    "path": "/academic/grade-summary/{student_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/finance/summary"
+  },
+  {
+    "method": "GET",
+    "path": "/finance/payments"
+  },
+  {
+    "method": "GET",
+    "path": "/dashboard/overview"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{unit_id}/pages"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{unit_id}/pages"
+  },
+  {
+    "method": "PUT",
+    "path": "/cms/units/{unit_id}/pages/{page_id}"
+  },
+  {
+    "method": "PATCH",
+    "path": "/cms/units/{unit_id}/pages/{page_id}/status"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/pages"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/pages/{page_slug}"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{unit_id}/pages/{page_id}/revisions"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{unit_id}/pages/{page_id}/revisions/{rid}/restore"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{unit_id}/media"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{unit_id}/media"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{unit_id}/media/{mid}"
+  },
+  {
+    "method": "DELETE",
+    "path": "/cms/units/{unit_id}/media/{mid}"
+  },
+  {
+    "method": "GET",
+    "path": "/public/cms-media/{unit_id}/{mid}"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{uid}/site-settings"
+  },
+  {
+    "method": "PUT",
+    "path": "/cms/units/{uid}/site-settings"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/site-settings"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{uid}/articles"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{uid}/articles"
+  },
+  {
+    "method": "PUT",
+    "path": "/cms/units/{uid}/articles/{aid}"
+  },
+  {
+    "method": "DELETE",
+    "path": "/cms/units/{uid}/articles/{aid}"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/articles"
+  },
+  {
+    "method": "GET",
+    "path": "/public/units/{slug}/articles/{article_slug}"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{uid}/articles/{aid}/unpublish"
+  },
+  {
+    "method": "POST",
+    "path": "/public/units/{slug}/contact"
+  },
+  {
+    "method": "GET",
+    "path": "/cms/units/{uid}/contacts"
+  },
+  {
+    "method": "POST",
+    "path": "/cms/units/{uid}/contacts/{mid}/read"
+  },
+  {
+    "method": "GET",
+    "path": "/public/sitemap.xml"
+  },
+  {
+    "method": "GET",
+    "path": "/"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/catalog"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/students/{student_id}"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/students/{student_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/students/{student_id}/archive"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/students/{student_id}/restore"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/modules/{module}/{record_id}"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/modules/{module}/{record_id}"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/modules/{module}/{record_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/admissions/{application_id}/enroll"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/admissions/{application_id}/enrollment"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/invoices/bulk"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/students/{student_id}/overview"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/units/{unit_id}/operations-summary"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/years"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/years"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/years/{year_id}/activate"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/student-cycle"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library/books"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library/books"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library/loans"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library/loans"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library/loans/{loan_id}/return"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-affairs/incidents"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-affairs/students/{student_id}/incidents"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/calendar/events"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/calendar/events"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/announcements"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/announcements"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/attendance/batch"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/grades/{student_id}"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/grades/{grade_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/teachers"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/teachers"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/teachers/{user_id}/status"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/teachers/{user_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/subjects"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/subjects"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/subjects/{subject_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/teachers/{user_id}/placements"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/teachers/{user_id}/transfer"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/curricula"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/curricula"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/curricula/{curriculum_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/allocations"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/allocations"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/allocations/{allocation_id}"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/academic/allocations/{allocation_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/template"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/export"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/template.xlsx"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/directory/{kind}/export.xlsx"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/directory/{kind}/import.xlsx"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/directory/{kind}/import"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/semester-periods/{year_id}"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/semester-periods/{year_id}/{semester}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/memberships"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/memberships/{student_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/membership-history/{student_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/memberships/{student_id}/move"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/sessions/{slot_id}/changes"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/sessions/{slot_id}/changes"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/session-roster/{slot_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/session-attendance"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/semester-grades/{student_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/rooms"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/rooms"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/rooms/{room_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/session-attendance/{slot_id}"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/teachers/{teacher_id}/workload-limit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/assignments/{assignment_id}/history"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/assignments/{assignment_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/assignments/{assignment_id}/pending"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/assignments/{assignment_id}/apply-pending"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/assignments"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/assignments"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/workload"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/timetable"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/timetable"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/calendar"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/academic/timetable/{slot_id}"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/academic/timetable/{slot_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/linked-grades"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic/reports/weights/{assignment_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/reports/normalize/{grade_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/reports/generate/{student_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/reports/student/{student_id}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/reports/{id}/transition"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/reports/{id}/pdf"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/memberships/{student_id}/transfer-unit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/historical-records/{student_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic/class-grant-review"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic/class-grant-review"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/ledger"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/manual-payments"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/receipts/{payment_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/receipts/{payment_id}/pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/tariffs"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/tariffs"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/finance/tariffs/{tariff_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/billing-runs"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-run"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/finance/invoices/{invoice_id}/discount"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aging"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/invoices/{invoice_id}/installments"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/invoices/{invoice_id}/installments"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/invoices/{invoice_id}/pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/cash-report"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/cash-report.xlsx"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/arrears"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/reminders"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/cash-report.pdf"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/checkout"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/gateway/sandbox/orders"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/orders/{order_id}/reconcile"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/gateway/sandbox/webhook"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/gateway/sandbox/orders/{order_id}/receipt.pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/periods"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/periods"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/periods/{period_id}/quota"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/public/periods"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/status"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{application_id}/review"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{application_id}/enroll"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/fee-types"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/fee-types"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/fee-types/{fee_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/tariff-versions"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/tariffs/{tid}/versions"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/schedules"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/schedules/{tid}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-preview"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-queue"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/billing-queue"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/billing-queue/{qid}/decision"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/payment-proofs"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/payment-proofs"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/payment-proofs/{proof_id}/image"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/payment-proofs/{proof_id}/decision"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/payments/{payment_id}/adjustments"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/payments/{payment_id}/adjustments"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/adjustments/{adjustment_id}/pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aid-policies"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/aid-policies"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/aid-policies/{id}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aid-requests"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/aid-requests"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/aid-requests/{id}/decision"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/aid-report"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-lines"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/statement-lines"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-lines/{id}/match"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/reconciliation"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/reconciliation.pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/periods/{pid}/selection-config"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/periods/{pid}/requirements"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/periods/{pid}/criteria"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications/{aid}/documents"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/public/applications/{aid}/documents/{rid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications/{aid}/documents"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/documents/{did}/image"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/documents/{did}/decision"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/applications/{aid}/score"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/periods/{pid}/ranking"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/periods/{period_id}/registration-fee"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications/{aid}/registration"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications/{aid}/registration"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/public/applications/{aid}/registration-proof"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{aid}/registration-payment"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/registration-payments/{pid}/image"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/registration-payments/{pid}/decision"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/registration-receipts"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/registration-payments/{pid}/receipt.pdf"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/public/applications/{aid}/registration-payments/{pid}/receipt.pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/finance/accounts"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/accounts"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/finance/accounts/{id}/active"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-import"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-lines/{id}/unmatch"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/finance/statement-import.xlsx"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications/{aid}/accounts"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{aid}/accounts"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{aid}/guardian-link"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/ppdb/applications/{aid}/registration-deadline"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/ppdb/applications/{aid}/withdraw"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ppdb/applications/{aid}/lifecycle-events"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/assignments"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/materials"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses/{cid}/materials"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}/pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}/pdf"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/materials/{mid}/progress"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses/{cid}/tasks"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/pdf"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/submissions/{sid}/pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/roster"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/grades"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/lms/courses/{cid}/tasks/{tid}/grades"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/reference"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/periods"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/exam-management/periods"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/exam-management/schedules"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/exam-management/schedules/{eid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/roster"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/exam-management/schedules/{eid}/rooms"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/exam-management/schedules/{eid}/rooms/{sid}"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/exam-management/schedules/{eid}/status"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/proctor-reference"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/proctors"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/exam-management/schedules/{eid}/proctors"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/exam-management/schedules/{eid}/proctors/{rid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/room-roster"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/exam-management/schedules/{eid}/attendance/{sid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/attendance/{sid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/exam-management/schedules/{eid}/cards.pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-catalog/categories"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-catalog/categories"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/library-catalog/categories/{cid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-catalog/books"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-catalog/books"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/library-catalog/books/{bid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-catalog/books/{bid}/copies"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-catalog/books/{bid}/copies"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/library-catalog/books/{bid}/copies/{cid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/units/{uid}/legacy-check"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/units/{uid}/policy"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/library-circulation/units/{uid}/policy"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/loans"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-circulation/loans"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-circulation/loans/{lid}/renew"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/library-circulation/loans/{lid}/return"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/units/{uid}/report"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/library-circulation/units/{uid}/report.xlsx"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/discipline/kinds"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/discipline/kinds"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/discipline/kinds/{kid}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/discipline/records"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/discipline/records/{rid}/decision"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/discipline/students/{sid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/discipline/records/{rid}/history"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-development/sessions"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-development/sessions"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-development/sessions/{sid}/followups"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-development/sessions/{sid}/followups"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-development/achievements"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/student-development/achievements/{aid}/decision"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-development/students/{sid}/achievements"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/academic-calendar/entries"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic-calendar/entries"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/academic-calendar/entries/{eid}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/academic-calendar/entries/{eid}/read"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-directory/masters"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-directory/masters"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-directory/employees"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-directory/employees"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/hr-directory/employees/{eid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-directory/employees/{eid}/history"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/hr-time/units/{uid}/policy"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-time/units/{uid}/policy"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/hr-time/attendance"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-time/attendance"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/hr-time/quotas"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-time/quotas"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-time/leaves"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-time/leaves"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-time/leaves/{lid}/decision"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-documents/employees/{eid}/contracts"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-documents/employees/{eid}/contracts"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-documents/employees/{eid}/documents"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-documents/employees/{eid}/documents"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-documents/employees/{eid}/documents/{did}/pdf"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/categories"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-operations/categories"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-operations/requests"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/requests"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/hr-operations/requests/{rid}/decision"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/requests/{rid}/history"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/units/{uid}/report"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/hr-operations/units/{uid}/report.xlsx"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-directory/references"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-directory/categories"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/asset-directory/categories/{cid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-directory/assets"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-directory/assets"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/asset-directory/assets/{aid}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-directory/assets/{aid}/history"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-operations/availability"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-operations/requests"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-operations/requests"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-operations/requests/{rid}/decision"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-operations/requests/{rid}/history"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-reporting/units/{uid}/report"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-reporting/units/{uid}/report.xlsx"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-reporting/counts"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-reporting/counts"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/asset-reporting/counts/{cid}/items"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/asset-reporting/counts/{cid}/items/{aid}"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/asset-reporting/counts/{cid}/review"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-portal/students"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/student-portal/students/{sid}/overview"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/teacher-portal/overview"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/employee-portal/overview"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/management-portal/overview"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notifications"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/notifications/read-all"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/notifications/{notification_id}/read"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notifications/preferences"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/notifications/preferences"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notification-delivery/preferences"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/notification-delivery/preferences"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notification-delivery/summary"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/whatsapp-delivery/preferences"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/whatsapp-delivery/preferences"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/whatsapp-delivery/summary"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/whatsapp-delivery/webhook"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/whatsapp-delivery/webhook"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/whatsapp-delivery/log"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/integrated-reporting/overview"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/integrated-reporting/report.xlsx"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/integrated-reporting/report.pdf"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/password-reset/request"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/password-reset/confirm"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users/{user_id}/password-reset"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/notification-templates/{unit_id}"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/notification-templates/{unit_id}/{kind}"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/notification-templates/{unit_id}/{kind}"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/integrations/dapodik/staging.xlsx"
+  }
+]

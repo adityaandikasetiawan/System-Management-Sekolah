@@ -1,0 +1,3 @@
+worker,entrypoint,status,evidence,remaining
+academic replacement,backend/replacement_worker.py,Targeted tested,TARGETED.xml,Production scheduling and concurrency
+finance billing,backend/billing_worker.py,Regression passed,TARGETED.xml,Production scheduling and concurrency

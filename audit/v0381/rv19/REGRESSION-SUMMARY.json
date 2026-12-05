@@ -1,0 +1,38 @@
+{
+  "batches": [
+    {
+      "batch": 1,
+      "tests": 33,
+      "passed": 33,
+      "failed": 0
+    },
+    {
+      "batch": 2,
+      "tests": 32,
+      "passed": 32,
+      "failed": 0
+    },
+    {
+      "batch": 3,
+      "tests": 32,
+      "passed": 31,
+      "failed": 1
+    },
+    {
+      "batch": 4,
+      "tests": 31,
+      "passed": 31,
+      "failed": 0
+    }
+  ],
+  "initial_passed": 127,
+  "initial_failed": 1,
+  "retest": {
+    "tests": 3,
+    "passed": 3
+  },
+  "unique_final_passed": 128,
+  "full_suite_rerun_after_fixture_change": false,
+  "runtime_changes": false,
+  "gate": "BLOCKED"
+}

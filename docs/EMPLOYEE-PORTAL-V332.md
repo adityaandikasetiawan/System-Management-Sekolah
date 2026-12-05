@@ -1,0 +1,7 @@
+# Employee Self-Service v0.33.2-dev
+
+GET /api/v1/employee-portal/overview requires a currently active employee linked to the authenticated user and current unit. Allowed roles: admin_unit, teacher, staff, tu, principal, librarian, counselor. No arbitrary employee identifier is accepted. Response is no-store. Read profile, position, department, unit, attendance over 30 days, annual quota and approved usage, leave status, contract dates, own/assigned operations and assets, and role/unit-scoped calendar. Lists are capped at 100 with truncation labels. Quota usage follows existing HR time service across units; detailed history is current-unit only. No sensitive leave reasons or private document contents returned. No schema changes.
+
+Workspace menu Layanan Mandiri Pegawai provides actual data tables, summary and leave form using existing POST /api/v1/hr-time/leaves; approval rules unchanged. Other transactions use existing module links. Attendance summary is recorded days, not attendance rate. Contract remaining days may be negative for expired contracts.
+
+Test: tests/test_employee_portal_v332.py plus teacher portal regression. Private document self-access, attendance correction request, historical employee snapshots, populated asset/operations tests, browser/mobile/UAT, legacy endpoint review and PostgreSQL migration remain pending. Admin pusat is excluded because portal requires unit-linked employee. No production readiness claim.

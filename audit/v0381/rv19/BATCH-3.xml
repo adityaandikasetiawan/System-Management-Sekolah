@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="32" time="99.464" timestamp="2026-12-04T11:34:51.639520+00:00" hostname="e7f08649e425"><testcase classname="tests.test_academic_directory" name="test_directory" time="3.953" /><testcase classname="tests.test_academic_reports" name="test_report_workflow" time="4.507" /><testcase classname="tests.test_academic_v24" name="test_academic_records_workflow" time="3.483" /><testcase classname="tests.test_all_routes_security_v18" name="test_all_private_routes_reject_anonymous" time="4.911" /><testcase classname="tests.test_asset_directory_v320" name="test_asset_directory" time="3.498" /><testcase classname="tests.test_browser_v08" name="test_cookie_login_csrf_and_logout" time="2.323" /><testcase classname="tests.test_cms_site_v272" name="test_site_settings_articles" time="1.716" /><testcase classname="tests.test_discipline_v300" name="test_discipline" time="3.282" /><testcase classname="tests.test_exam_operations_v284" name="test_exam_operations" time="3.723" /><testcase classname="tests.test_finance_finalize_v268" name="test_finalize_reconciliation" time="3.655" /><testcase classname="tests.test_finance_notification_v3783" name="test_finance_notification_gaps" time="3.390" /><testcase classname="tests.test_finance_schedule_v262" name="test_schedule_and_approval" time="3.349" /><testcase classname="tests.test_hardening_v381" name="test_cms_editor_attribute_encoding" time="0.034"><failure message="subprocess.CalledProcessError: Command '['node', '-e', '\nconst vm=require(\'node:vm\'),fs=require(\'node:fs\'),assert=require(\'node:assert/strict\');\nconst nodes={};const document={querySelector:s=&gt;nodes[s]??=( {innerHTML:\'\',value:\'1\'} ),querySelectorAll:()=&gt;[]};\nconst ctx={document};vm.createContext(ctx);\nvm.runInContext(fs.readFileSync(\'cms.js\',\'utf8\').split(\'function selectPage\')[0],ctx);\nconst payload=\'1&quot; onfocus=&quot;alert(1)\';ctx.payload=payload;\nvm.runInContext(`api=async path=&gt;path===\'/auth/me\'?{role:\'admin\'}:path===\'/admin/units/mine\'?[{id:payload,name:\'&lt;unit&gt;\'}]:[{id:payload,title:\'&lt;page&gt;\',status:\'draft\'}]`,ctx);\n(async()=&gt;{await vm.runInContext(\'init()\',ctx);for(const k of [\'#unit\',\'#pages\']){assert(nodes[k].innerHTML.includes(\'&amp;quot;\'));assert(!nodes[k].innerHTML.includes(\' onfocus=&quot;\'));assert(nodes[k].innerHTML.includes(\'&amp;lt;\'));}vm.runInContext(`api=async path=&gt;path===\'/auth/me\'?{role:\'admin\'}:path===\'/admin/units/mine\'?[{id:12,name:\'Unit\'}]:[{id:34,title:\'Page\',status:\'draft\'}]`,ctx);await vm.runInContext(\'init()\',ctx);assert(nodes[\'#unit\'].innerHTML.includes(\'value=&quot;12&quot;\'));assert(nodes[\'#pages\'].innerHTML.includes(\'data-id=&quot;34&quot;\'));})().catch(e=&gt;{console.error(e);process.exitCode=1});\n']' returned non-zero exit status 1.">def test_cms_editor_attribute_encoding():
+        script=r'''
+    const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
+    const nodes={};const document={querySelector:s=&gt;nodes[s]??=( {innerHTML:'',value:'1'} ),querySelectorAll:()=&gt;[]};
+    const ctx={document};vm.createContext(ctx);
+    vm.runInContext(fs.readFileSync('cms.js','utf8').split('function selectPage')[0],ctx);
+    const payload='1" onfocus="alert(1)';ctx.payload=payload;
+    vm.runInContext(`api=async path=&gt;path==='/auth/me'?{role:'admin'}:path==='/admin/units/mine'?[{id:payload,name:'&lt;unit&gt;'}]:[{id:payload,title:'&lt;page&gt;',status:'draft'}]`,ctx);
+    (async()=&gt;{await vm.runInContext('init()',ctx);for(const k of ['#unit','#pages']){assert(nodes[k].innerHTML.includes('&amp;quot;'));assert(!nodes[k].innerHTML.includes(' onfocus="'));assert(nodes[k].innerHTML.includes('&amp;lt;'));}vm.runInContext(`api=async path=&gt;path==='/auth/me'?{role:'admin'}:path==='/admin/units/mine'?[{id:12,name:'Unit'}]:[{id:34,title:'Page',status:'draft'}]`,ctx);await vm.runInContext('init()',ctx);assert(nodes['#unit'].innerHTML.includes('value="12"'));assert(nodes['#pages'].innerHTML.includes('data-id="34"'));})().catch(e=&gt;{console.error(e);process.exitCode=1});
+    '''
+&gt;       subprocess.run(['node','-e',script],cwd=ROOT,check=True,capture_output=True,text=True)
+
+tests/test_hardening_v381.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = True, timeout = None, check = True
+popenargs = (['node', '-e', '\nconst vm=require(\'node:vm\'),fs=require(\'node:fs\'),assert=require(\'node:assert/strict\');\ncons...ert(nodes[\'#pages\'].innerHTML.includes(\'data-id="34"\'));})().catch(e=&gt;{console.error(e);process.exitCode=1});\n'],)
+kwargs = {'cwd': PosixPath('/tmp/bj19/baituljannah-v0381-release-validation-cp18'), 'stderr': -1, 'stdout': -1, 'text': True}
+process = &lt;Popen: returncode: 1 args: ['node', '-e', '\nconst vm=require(\'node:vm\'),...&gt;
+stdout = ''
+stderr = "TypeError: Cannot read properties of undefined (reading 'innerHTML')\n    at [eval]:8:99\n"
+retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output &amp; stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+&gt;               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['node', '-e', '\nconst vm=require(\'node:vm\'),fs=require(\'node:fs\'),assert=require(\'node:assert/strict\');\nconst nodes={};const document={querySelector:s=&gt;nodes[s]??=( {innerHTML:\'\',value:\'1\'} ),querySelectorAll:()=&gt;[]};\nconst ctx={document};vm.createContext(ctx);\nvm.runInContext(fs.readFileSync(\'cms.js\',\'utf8\').split(\'function selectPage\')[0],ctx);\nconst payload=\'1" onfocus="alert(1)\';ctx.payload=payload;\nvm.runInContext(`api=async path=&gt;path===\'/auth/me\'?{role:\'admin\'}:path===\'/admin/units/mine\'?[{id:payload,name:\'&lt;unit&gt;\'}]:[{id:payload,title:\'&lt;page&gt;\',status:\'draft\'}]`,ctx);\n(async()=&gt;{await vm.runInContext(\'init()\',ctx);for(const k of [\'#unit\',\'#pages\']){assert(nodes[k].innerHTML.includes(\'&amp;quot;\'));assert(!nodes[k].innerHTML.includes(\' onfocus="\'));assert(nodes[k].innerHTML.includes(\'&amp;lt;\'));}vm.runInContext(`api=async path=&gt;path===\'/auth/me\'?{role:\'admin\'}:path===\'/admin/units/mine\'?[{id:12,name:\'Unit\'}]:[{id:34,title:\'Page\',status:\'draft\'}]`,ctx);await vm.runInContext(\'init()\',ctx);assert(nodes[\'#unit\'].innerHTML.includes(\'value="12"\'));assert(nodes[\'#pages\'].innerHTML.includes(\'data-id="34"\'));})().catch(e=&gt;{console.error(e);process.exitCode=1});\n']' returned non-zero exit status 1.
+
+/usr/lib/python3.13/subprocess.py:577: CalledProcessError</failure></testcase><testcase classname="tests.test_hardening_v381" name="test_parallel_sessions_and_logout_all" time="2.665" /><testcase classname="tests.test_hardening_v381" name="test_password_change_revokes_multiple_sessions" time="2.877" /><testcase classname="tests.test_hr_operations_v313" name="test_hr_operations" time="3.559" /><testcase classname="tests.test_inactive_gateway_v381" name="test_inactive_unit_gateway" time="3.176" /><testcase classname="tests.test_integrated_v09" name="test_end_to_end_school_workflow_and_unit_isolation" time="2.797" /><testcase classname="tests.test_library_reporting_v292" name="test_reporting" time="4.242" /><testcase classname="tests.test_lms_scope_v374" name="test_lms_grade_integrity" time="3.712" /><testcase classname="tests.test_management_portal_v333" name="test_management_portal" time="3.637" /><testcase classname="tests.test_notification_templates_v3781" name="test_notification_templates" time="3.593" /><testcase classname="tests.test_payment_notification_v3511" name="test_payment_rejection_notification" time="3.337" /><testcase classname="tests.test_ppdb_public_receipt_v269" name="test_public_receipt_v269" time="3.767" /><testcase classname="tests.test_ppdb_v26" name="test_managed_ppdb" time="3.210" /><testcase classname="tests.test_rbac_v12" name="test_rbac_multi_child_teacher_unit_and_cms" time="3.475" /><testcase classname="tests.test_school_services_v16" name="test_school_services_integrity_and_access" time="1.120" /><testcase classname="tests.test_student_notifications_v351" name="test_student_notifications" time="2.923" /><testcase classname="tests.test_support_counseling_v375" name="test_inactive_counseling_schedule" time="3.711" /><testcase classname="tests.test_traceability_v378" name="test_release_traceability_and_inventory" time="2.142" /><testcase classname="tests.test_traceability_v378" name="test_recovery_ui_source_wiring" time="0.027" /><testcase classname="tests.test_whatsapp_delivery_v3531" name="test_whatsapp_delivery" time="3.019" /></testsuite></testsuites>

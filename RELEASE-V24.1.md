@@ -1,0 +1,2 @@
+# Academic completion checkpoint v0.24.1
+Implemented batch attendance (atomic transaction, active roster, class/unit scope), grade correction with reason and audit history, and workspace forms for these and existing student cycle API. Existing grade records remain unperiodized. No browser UAT performed. AKD-005 and AKD-006 implemented for tested scope; AKD-010/011 forms wired but not browser verified. AKD-001–004, 007–009, 012–013 remain open. All items require final UAT before closure. SQLite retained; offline migration deferred. Finance v0.25 not started.

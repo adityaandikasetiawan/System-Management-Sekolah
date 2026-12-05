@@ -1,0 +1,35 @@
+File,Call helper,Literal,Matching operations,Status
+cms.js,api,/auth/me,GET /auth/me,Exact path candidate
+cms.js,api,/admin/units/mine,GET /admin/units/mine,Exact path candidate
+cms.js,api,/auth/browser/login,POST /auth/browser/login,Exact path candidate
+cms.js,api,/auth/browser/logout,POST /auth/browser/logout,Exact path candidate
+workspace-v09.js,request,api/v1/teacher-portal/overview,GET /api/v1/teacher-portal/overview,Exact path candidate
+workspace-v09.js,request,api/v1/employee-portal/overview,GET /api/v1/employee-portal/overview,Exact path candidate
+workspace-v09.js,request,api/v1/hr-time/leaves,GET /api/v1/hr-time/leaves | POST /api/v1/hr-time/leaves,Exact path candidate
+workspace-v09.js,request,api/v1/notifications?limit=1,GET /api/v1/notifications,Exact path candidate
+workspace-v09.js,request,api/v1/notification-delivery/preferences,GET /api/v1/notification-delivery/preferences | PUT /api/v1/notification-delivery/preferences,Exact path candidate
+workspace-v09.js,request,api/v1/notification-delivery/preferences,GET /api/v1/notification-delivery/preferences | PUT /api/v1/notification-delivery/preferences,Exact path candidate
+workspace-v09.js,request,api/v1/whatsapp-delivery/preferences,GET /api/v1/whatsapp-delivery/preferences | PUT /api/v1/whatsapp-delivery/preferences,Exact path candidate
+workspace-v09.js,request,api/v1/whatsapp-delivery/preferences,GET /api/v1/whatsapp-delivery/preferences | PUT /api/v1/whatsapp-delivery/preferences,Exact path candidate
+workspace-v09.js,request,finance/payments,GET /finance/payments,Exact path candidate
+workspace-v09.js,request,academic/classes,GET /academic/classes | POST /academic/classes,Exact path candidate
+workspace-v09.js,request,students,GET /students | POST /students,Exact path candidate
+workspace-v09.js,request,students,GET /students | POST /students,Exact path candidate
+workspace-v09.js,request,api/v1/academic/attendance/batch,POST /api/v1/academic/attendance/batch,Exact path candidate
+workspace-v09.js,request,api/v1/academic/student-cycle,POST /api/v1/academic/student-cycle,Exact path candidate
+workspace-v09.js,request,students,GET /students | POST /students,Exact path candidate
+workspace-v09.js,request,attendance,POST /attendance,Exact path candidate
+workspace-v09.js,request,grades,POST /grades,Exact path candidate
+workspace-v09.js,request,dashboard/overview,GET /dashboard/overview,Exact path candidate
+workspace-v09.js,request,students,GET /students | POST /students,Exact path candidate
+workspace-v09.js,request,api/v1/ppdb/periods,GET /api/v1/ppdb/periods | POST /api/v1/ppdb/periods,Exact path candidate
+workspace-v09.js,request,api/v1/ppdb/applications,GET /api/v1/ppdb/applications,Exact path candidate
+workspace-v09.js,request,api/v1/ppdb/periods,GET /api/v1/ppdb/periods | POST /api/v1/ppdb/periods,Exact path candidate
+workspace-v09.js,request,auth/change-password,POST /auth/change-password,Exact path candidate
+workspace-v09.js,request,auth/browser/login,POST /auth/browser/login,Exact path candidate
+workspace-v09.js,request,auth/me,GET /auth/me,Exact path candidate
+workspace-v09.js,request,auth/browser/logout,POST /auth/browser/logout,Exact path candidate
+workspace-v09.js,request,auth/me,GET /auth/me,Exact path candidate
+workspace.js,req,/auth/browser/login,POST /auth/browser/login,Exact path candidate
+workspace.js,req,/auth/me,GET /auth/me,Exact path candidate
+workspace.js,req,/auth/browser/logout,POST /auth/browser/logout,Exact path candidate

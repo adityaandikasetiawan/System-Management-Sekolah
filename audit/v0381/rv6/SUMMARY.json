@@ -1,0 +1,13 @@
+{
+  "application_tests_collected": 115,
+  "application_tests_executed": 2,
+  "application_tests_passed": 2,
+  "toolkit_tests_passed_after_fix": 39,
+  "fr_evidence_mapping_counts": {
+    "Fresh linked evidence (partial)": 19,
+    "Historical linked evidence (partial)": 85
+  },
+  "formal_acceptance_approved": 0,
+  "gate_issues": 132,
+  "gate_inputs": "Existing rv4 backlog, rv3 defect, original release FR and baseline regression registers; approvals remain unchanged."
+}

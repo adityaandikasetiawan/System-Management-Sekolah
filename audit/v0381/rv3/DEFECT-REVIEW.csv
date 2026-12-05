@@ -1,0 +1,5 @@
+ID,Severity,Status,Evidence
+SEC-FMT-001,Unclassified,Retest passed; severity review pending,audit/v0381/targeted.xml
+SEC-002,Unclassified,Retest passed; severity review pending,audit/v0381/cp2/tests.xml
+SEC-003,Unclassified,Retest passed; severity review pending,audit/v0381/cp2/tests.xml
+SEC-BOOT-001,Unclassified,Retest passed; severity review pending,audit/v0381/rv3/BOOTSTRAP-BEFORE.xml; audit/v0381/rv3/SECURITY-RETEST.xml

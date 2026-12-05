@@ -1,0 +1,6 @@
+# v0.26.10-dev — PPDB account and lifecycle continuation
+Baseline: v0.26.9-dev. Feature-first partial release.
+
+Admin-initiated provisioning after active enrollment, with unique student account check, password hashing and mandatory password rotation. Explicit verified guardian linkage supports multiple children; no automatic identity matching by phone. Admin-supplied initial passwords must be delivered securely outside the system. Existing accounts are not overwritten. Deadline extension before approved payment and withdrawal of accepted applicants with no pending/approved payment are audited; withdrawal releases accepted quota. Existing payment review now requires accepted applicant status.
+
+Six API operations and workspace forms added. Three targeted integration tests passed (see audit/TEST-V2610.txt). Browser, full regression and UAT not run. Future-year activation, automatic provisioning at enrollment, paid withdrawal/refund, pre-enrollment reconciliation, notifications, scholarship revocation, legacy account reconciliation and exhaustive RBAC remain open. Legacy user creation/linking endpoints remain separate; no global uniqueness guarantee for student accounts created by legacy paths. No production readiness claim.
