@@ -896,7 +896,7 @@ register_cms_site(app,conn,require,audit,now)
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import RedirectResponse
 from pathlib import Path as _Path
-ROOT=_Path(__file__).resolve().parent.parent
+ROOT=_Path(__file__).resolve().parent.parent/'frontend'
 @app.get('/')
 def home():return RedirectResponse('/site/portal')
 import api_extensions as _api_extensions
