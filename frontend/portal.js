@@ -1,7 +1,652 @@
-/* Public-facing DEMO portal. Never collects or stores real student information. */
-const units=[{id:'tk',name:'TK Baituljannah',level:'Taman Kanak-kanak',emoji:'🧸',desc:'Belajar melalui bermain, eksplorasi, dan pembentukan karakter.',program:['Kelas Kreatif','Literasi Awal','Eksplorasi Alam'],facilities:['Ruang bermain','Perpustakaan mini','Area seni']},{id:'sd',name:'SD Baituljannah',level:'Sekolah Dasar',emoji:'🎒',desc:'Membangun dasar akademik, karakter, dan kreativitas anak.',program:['Literasi & Numerasi','Klub Sains','Bahasa Inggris'],facilities:['Laboratorium komputer','Perpustakaan','Lapangan olahraga']},{id:'smp',name:'SMP Baituljannah',level:'Sekolah Menengah Pertama',emoji:'🔬',desc:'Pembelajaran kolaboratif dan eksplorasi minat siswa.',program:['STEM Club','Bahasa & Seni','Kepemimpinan'],facilities:['Lab sains','Studio seni','Ruang multimedia']}];
-const articles=[{title:'Pekan Literasi Sekolah',date:'12 November 2026',unit:'sd',summary:'Rangkaian aktivitas membaca, diskusi buku, dan karya kreatif.'},{title:'Festival Karya dan Seni',date:'9 November 2026',unit:'tk',summary:'Pameran hasil karya dan aktivitas kreatif anak.'},{title:'Kompetisi Sains Internal',date:'4 November 2026',unit:'smp',summary:'Ajang eksplorasi eksperimen dan pemecahan masalah.'},{title:'Pertemuan Orang Tua',date:'20 November 2026',unit:'sd',summary:'Agenda komunikasi dan kolaborasi sekolah dengan keluarga.'}];
-const $=s=>document.querySelector(s),app=$('#app');function safe(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function toast(s){const t=$('#toast');t.textContent=s;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2800)}function card(u){return `<article class="card"><div class="emoji">${u.emoji}</div><span class="tag" style="margin-top:18px">${u.level}</span><h3>${u.name}</h3><p>${u.desc}</p><a href="#/unit/${u.id}">Jelajahi unit →</a></article>`}function news(a){return `<article class="card"><span class="tag">${units.find(u=>u.id===a.unit).level}</span><h3>${a.title}</h3><p>${a.summary}</p><small>${a.date}</small></article>`}function home(){app.innerHTML=`<section class="hero" id="beranda"><div class="container hero-grid"><div><span class="pill">✨ Welcome to Baituljannah School Network</span><h1>Tempat tumbuh, <span>belajar, dan bermimpi.</span></h1><p>Temukan program sekolah, kegiatan, pengumuman, dan informasi pendaftaran dari setiap unit pendidikan dalam satu portal yang ramah keluarga.</p><div class="actions"><a class="btn" href="#unit">Jelajahi Sekolah →</a><a class="btn alt" href="#layanan">Lihat Layanan</a></div></div><div class="visual" aria-label="Ilustrasi sekolah"><div class="blob" aria-hidden="true">🏫</div><div class="float one">🌟 Belajar menyenangkan</div><div class="float two">📚 Komunitas inspiratif</div><div class="float three">💜 Bertumbuh bersama</div></div></div></section><div class="container"><div class="strip"><div><strong>3</strong><span>Unit pendidikan contoh</span></div><div><strong>1</strong><span>Portal terintegrasi</span></div><div><strong>24/7</strong><span>Akses informasi publik</span></div><div><strong>100%</strong><span>Konten demo</span></div></div></div><section class="block" id="unit"><div class="container"><div class="section-head"><div><div class="kicker">Our schools</div><h2>Pilih unit pendidikan</h2><p class="section-intro">Setiap unit memiliki halaman profil, program, fasilitas, berita, dan informasi PPDB sendiri.</p></div><input class="search" id="unitSearch" placeholder="Cari unit pendidikan..." aria-label="Cari unit pendidikan"></div><div class="cards" id="unitCards">${units.map(card).join('')}</div></div></section><section class="block soft" id="layanan"><div class="container"><div class="kicker">School services</div><h2>Layanan untuk semua</h2><div class="cards"><article class="card"><div class="emoji">📝</div><h3>PPDB Online</h3><p>Informasi pendaftaran dan persyaratan berdasarkan unit.</p><a href="#/ppdb">Lihat alur pendaftaran →</a></article><article class="card"><div class="emoji">👨‍👩‍👧</div><h3>Portal Orang Tua</h3><p>Nilai, absensi, dan tagihan hanya tersedia setelah autentikasi.</p><a href="workspace-v09">Masuk workspace →</a></article><article class="card"><div class="emoji">📆</div><h3>Kalender & Pengumuman</h3><p>Agenda dan informasi terbaru dari masing-masing unit.</p><a href="#berita">Lihat kegiatan →</a></article></div></div></section><section class="block" id="berita"><div class="container"><div class="section-head"><div><div class="kicker">School stories</div><h2>Berita & kegiatan terbaru</h2></div><select id="newsFilter" class="search" aria-label="Filter berita"><option value="all">Semua unit</option>${units.map(u=>`<option value="${u.id}">${u.name}</option>`).join('')}</select></div><div class="cards" id="newsCards">${articles.map(news).join('')}</div></div></section><section class="block"><div class="container"><div class="banner"><h2>Siap mengenal sekolah lebih dekat?</h2><p>Jelajahi profil unit dan alur pendaftaran calon siswa.</p><a href="#/ppdb" class="btn alt">Informasi PPDB →</a></div></div></section>`;$('#unitSearch').oninput=e=>{const q=e.target.value.toLowerCase();$('#unitCards').innerHTML=units.filter(u=>(u.name+u.level+u.desc).toLowerCase().includes(q)).map(card).join('')||'<p class="empty">Tidak ada unit yang cocok.</p>'};$('#newsFilter').onchange=e=>{$('#newsCards').innerHTML=articles.filter(a=>e.target.value==='all'||a.unit===e.target.value).map(news).join('')}}
-function unitPage(id){const u=units.find(x=>x.id===id);if(!u){app.innerHTML='<section class="block container"><h2>Unit tidak ditemukan</h2><a class="btn" href="portal">Kembali</a></section>';return}app.innerHTML=`<section class="detail-hero"><div class="container detail-grid"><div><a href="portal" class="kicker">← Semua unit</a><h1 style="font:800 clamp(34px,4vw,54px) 'Plus Jakarta Sans'">${u.name}</h1><span class="tag">${u.level}</span><p class="section-intro">${u.desc}</p><div class="actions"><a href="#/ppdb?unit=${u.id}" class="btn">Informasi PPDB →</a><a href="#unit-content" class="btn alt">Lihat profil</a></div></div><div class="illustration" aria-hidden="true">${u.emoji}</div></div></section><section class="block"><div class="container" id="unit-content"><div class="kicker">Explore this unit</div><h2>Kenali ${u.name}</h2><div class="tabs" role="tablist" aria-label="Informasi unit"><button class="active" data-tab="profil">Profil</button><button data-tab="program">Program</button><button data-tab="fasilitas">Fasilitas</button><button data-tab="berita">Berita & Agenda</button></div><div id="tabContent" class="card" aria-live="polite"></div></div></section>`;const panels={profil:`<h3>Profil Sekolah</h3><p>${u.desc}</p><p>Visi, misi, alamat, nomor telepon, dan profil resmi dapat diatur oleh Admin Unit.</p>`,program:`<h3>Program Unggulan</h3>${u.program.map(x=>`<div class="item">✨ ${x}</div>`).join('')}`,fasilitas:`<h3>Fasilitas</h3>${u.facilities.map(x=>`<div class="item">🏫 ${x}</div>`).join('')}`,berita:`<h3>Berita & Agenda</h3>${articles.filter(a=>a.unit===id).map(a=>`<div class="item"><b>${a.title}</b><small>${a.date} · ${a.summary}</small></div>`).join('')||'<p>Belum ada berita.</p>'}`};const render=t=>{$('#tabContent').innerHTML=panels[t];document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.tab===t);b.setAttribute('aria-selected',String(b.dataset.tab===t))})};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>render(b.dataset.tab));render('profil');fetch('/public/units/'+encodeURIComponent(id)+'/pages').then(r=>r.ok?r.json():[]).then(pages=>{if(!pages.length)return;const container=document.querySelector('#unit-content');const section=document.createElement('div');section.className='card';section.innerHTML='<h3>Halaman resmi unit</h3>'+pages.map(p=>'<div class="item"><a href="unit-page?unit='+encodeURIComponent(id)+'&page='+encodeURIComponent(p.slug)+'">'+safe(p.title)+'</a></div>').join('');container.appendChild(section)}).catch(()=>{})}
-function ppdb(){app.innerHTML=`<section class="detail-hero"><div class="container"><div class="kicker">Admissions</div><h1>Penerimaan Peserta Didik Baru</h1><p>Formulir terhubung ke backend development. Jangan gunakan data pribadi nyata sebelum persetujuan operasional.</p></div></section><section class="block"><div class="container feature"><form id="managedApply" class="form"><h2>Pendaftaran</h2><label>Periode PPDB<select name="period_id" required><option value="">Memuat periode...</option></select></label><label>Nama calon siswa<input name="name" required maxlength="120"></label><label>Nomor HP orang tua<input name="parent_phone" type="tel" required maxlength="16"></label><label><input type="checkbox" name="consent" required> Saya setuju data uji digunakan untuk proses pendaftaran development.</label><button class="btn" type="submit" disabled>Daftar</button><p id="applyResult" role="status"></p></form><form id="managedTrack" class="form"><h2>Cek status</h2><label>Kode pelacakan<input name="tracking_code" required autocomplete="off"></label><button class="btn" type="submit">Periksa status</button><p id="trackResult" role="status"></p></form><form id="docApply" class="form"><h2>Dokumen pendaftaran</h2><label>ID pendaftaran<input name="aid" type="number" required></label><label>Kode pelacakan<input name="code" type="password" required autocomplete="off"></label><button type="submit">Lihat persyaratan</button><div id="docResult" role="status"></div></form><form id="regApply" class="form"><h2>Registrasi ulang</h2><label>ID pendaftaran<input name="aid" type="number" required></label><label>Kode pelacakan<input name="code" type="password" required autocomplete="off"></label><button type="submit">Lihat tagihan registrasi</button><div id="regResult" role="status"></div></form></div></section>`;const f=$('#managedApply'),select=f.elements.period_id,result=$('#applyResult'),track=$('#managedTrack');async function call(path,body){const r=await fetch('/api/v1/ppdb/public/'+path,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const d=await r.json();if(!r.ok)throw Error(typeof d.detail==='string'?d.detail:'Permintaan tidak valid');return d}call('periods').then(rows=>{if(!f.isConnected)return;select.replaceChildren();const placeholder=document.createElement('option');placeholder.value='';placeholder.textContent=rows.length?'Pilih periode':'Belum ada periode terbuka';select.append(placeholder);for(const r of rows){const o=document.createElement('option');o.value=r.id;o.textContent=r.unit_name+' · '+r.name+' · '+r.school_year;select.append(o)}f.querySelector('button').disabled=!rows.length}).catch(e=>result.textContent=e.message);f.onsubmit=async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;try{const r=await call('applications',{period_id:Number(select.value),name:f.elements.name.value,parent_phone:f.elements.parent_phone.value,consent:f.elements.consent.checked});result.textContent='Pendaftaran diterima. ID pendaftaran: '+r.application_id+' · Simpan kode pelacakan secara pribadi: '+r.tracking_code;f.elements.name.value='';f.elements.parent_phone.value='';f.elements.consent.checked=false}catch(e){result.textContent=e.message}finally{b.disabled=false}};const docs=$('#docApply');docs.onsubmit=async e=>{e.preventDefault();const out=$('#docResult'),aid=Number(docs.elements.aid.value),code=docs.elements.code.value;try{const rows=await call('applications/'+aid+'/documents',{tracking_code:code});out.replaceChildren();for(const r of rows){const p=document.createElement('p');p.textContent=r.name+' · '+(r.required?'Wajib':'Opsional')+' · '+r.status+(r.reason?' · '+r.reason:'');out.append(p);if(['missing','rejected'].includes(r.status)){const input=document.createElement('input');input.type='file';input.accept='image/jpeg,image/png';const b=document.createElement('button');b.type='button';b.textContent='Upload';b.onclick=async()=>{const file=input.files[0];if(!file||file.size>2097152){p.textContent='Pilih JPEG/PNG maksimal 2 MiB';return}b.disabled=true;try{const res=await fetch('/api/v1/ppdb/public/applications/'+aid+'/documents/'+r.requirement_id,{method:'PUT',headers:{'X-Tracking-Code':code,'Content-Type':'application/octet-stream'},body:file});const data=await res.json();if(!res.ok)throw Error(typeof data.detail==='string'?data.detail:'Upload gagal');p.textContent=r.name+' · pending';input.remove();b.remove()}catch(err){p.textContent=err.message;b.disabled=false}};out.append(input,b)}}if(!rows.length)out.textContent='Belum ada persyaratan dokumen'}catch(err){out.textContent=err.message}};const reg=$('#regApply');reg.onsubmit=async e=>{e.preventDefault();const out=$('#regResult'),aid=Number(reg.elements.aid.value),code=reg.elements.code.value;try{const r=await call('applications/'+aid+'/registration',{tracking_code:code});out.replaceChildren();const p=document.createElement('p');p.textContent=r.bill?'Biaya Rp '+r.bill.amount.toLocaleString('id-ID')+' · Batas '+r.bill.due:'Belum ada tagihan registrasi';out.append(p);for(const x of r.payments){const q=document.createElement('p');q.textContent=x.status+(x.receipt_no?' · Kuitansi '+x.receipt_no:'')+(x.reason?' · '+x.reason:'');out.append(q);if(x.status==='approved'&&x.receipt_no){const b=document.createElement('button');b.type='button';b.textContent='Unduh kuitansi PDF';b.onclick=async()=>{try{const res=await fetch('/api/v1/ppdb/public/applications/'+aid+'/registration-payments/'+x.id+'/receipt.pdf',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':decodeURIComponent((document.cookie.match(/(?:^|; )sms_csrf=([^;]+)/)||[])[1]||'')},body:JSON.stringify({tracking_code:code})});if(!res.ok)throw Error('Kuitansi tidak tersedia');const url=URL.createObjectURL(await res.blob());const a=document.createElement('a');a.href=url;a.download='ppdb-'+x.id+'.pdf';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}catch(err){q.textContent=err.message}};out.append(b)}}if(r.bill&&r.status==='accepted'&&!r.payments.some(x=>['pending','approved'].includes(x.status))){const file=document.createElement('input');file.type='file';file.accept='image/jpeg,image/png';const ref=document.createElement('input');ref.placeholder='Referensi transfer';const b=document.createElement('button');b.type='button';b.textContent='Kirim bukti transfer penuh';b.onclick=async()=>{if(!file.files[0]||file.files[0].size>2097152||ref.value.trim().length<3)return;b.disabled=true;try{const res=await fetch('/api/v1/ppdb/public/applications/'+aid+'/registration-proof',{method:'PUT',headers:{'X-Tracking-Code':code,'X-Payment-Reference':ref.value},body:file.files[0]});const d=await res.json();if(!res.ok)throw Error(typeof d.detail==='string'?d.detail:'Upload gagal');p.textContent='Bukti terkirim, menunggu verifikasi';b.remove();file.remove();ref.remove()}catch(err){p.textContent=err.message;b.disabled=false}};out.append(ref,file,b)}}catch(err){out.textContent=err.message}};track.onsubmit=async e=>{e.preventDefault();try{const r=await call('status',{tracking_code:track.elements.tracking_code.value});$('#trackResult').textContent='Status: '+r.status}catch(e){$('#trackResult').textContent=e.message}}}
-function route(){const hash=decodeURIComponent(location.hash);if(hash.startsWith('#/unit/'))unitPage(hash.split('/')[2].split('?')[0]);else if(hash.startsWith('#/ppdb'))ppdb();else home();if(hash.startsWith('#/'))window.scrollTo(0,0)}$('#hamb').onclick=()=>{const n=$('#links');n.classList.toggle('open');$('#hamb').setAttribute('aria-expanded',String(n.classList.contains('open')))};$('#links').onclick=()=>{$('#links').classList.remove('open');$('#hamb').setAttribute('aria-expanded','false')};window.addEventListener('hashchange',route);route();
+/**
+ * portal.js — Public school portal SPA
+ * Pattern: Module IIFE, DOM-first rendering (createElement), hash router
+ * No string HTML injection — all DOM nodes built programmatically
+ */
+
+'use strict';
+
+// ─── Data ────────────────────────────────────────────────────────────────────
+
+const UNITS = [
+  {
+    id: 'tk',
+    name: 'TK Baituljannah',
+    level: 'Taman Kanak-kanak',
+    emoji: '🧸',
+    desc: 'Belajar melalui bermain, eksplorasi, dan pembentukan karakter.',
+    program: ['Kelas Kreatif', 'Literasi Awal', 'Eksplorasi Alam'],
+    facilities: ['Ruang bermain', 'Perpustakaan mini', 'Area seni'],
+  },
+  {
+    id: 'sd',
+    name: 'SD Baituljannah',
+    level: 'Sekolah Dasar',
+    emoji: '🎒',
+    desc: 'Membangun dasar akademik, karakter, dan kreativitas anak.',
+    program: ['Literasi & Numerasi', 'Klub Sains', 'Bahasa Inggris'],
+    facilities: ['Laboratorium komputer', 'Perpustakaan', 'Lapangan olahraga'],
+  },
+  {
+    id: 'smp',
+    name: 'SMP Baituljannah',
+    level: 'Sekolah Menengah Pertama',
+    emoji: '🔬',
+    desc: 'Pembelajaran kolaboratif dan eksplorasi minat siswa.',
+    program: ['STEM Club', 'Bahasa & Seni', 'Kepemimpinan'],
+    facilities: ['Lab sains', 'Studio seni', 'Ruang multimedia'],
+  },
+];
+
+const ARTICLES = [
+  { title: 'Pekan Literasi Sekolah', date: '12 November 2026', unit: 'sd', summary: 'Rangkaian aktivitas membaca, diskusi buku, dan karya kreatif.' },
+  { title: 'Festival Karya dan Seni', date: '9 November 2026', unit: 'tk', summary: 'Pameran hasil karya dan aktivitas kreatif anak.' },
+  { title: 'Kompetisi Sains Internal', date: '4 November 2026', unit: 'smp', summary: 'Ajang eksplorasi eksperimen dan pemecahan masalah.' },
+  { title: 'Pertemuan Orang Tua', date: '20 November 2026', unit: 'sd', summary: 'Agenda komunikasi dan kolaborasi sekolah dengan keluarga.' },
+];
+
+// ─── Utilities ────────────────────────────────────────────────────────────────
+
+/**
+ * Create a DOM element with optional properties.
+ * @param {string} tag
+ * @param {Record<string,any>} [props]
+ * @param {...(Node|string)} children
+ */
+function el(tag, props = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [key, val] of Object.entries(props)) {
+    if (key === 'class') node.className = val;
+    else if (key === 'style') Object.assign(node.style, val);
+    else if (key.startsWith('on') && typeof val === 'function') node.addEventListener(key.slice(2), val);
+    else if (key === 'text') node.textContent = val;
+    else node.setAttribute(key, val);
+  }
+  for (const child of children) {
+    if (child == null) continue;
+    node.append(typeof child === 'string' ? document.createTextNode(child) : child);
+  }
+  return node;
+}
+
+/** Show a toast notification */
+function toast(message) {
+  const t = document.getElementById('toast');
+  if (!t) return;
+  t.textContent = message;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+// ─── API ──────────────────────────────────────────────────────────────────────
+
+async function fetchJson(path) {
+  const res = await fetch(path);
+  if (!res.ok) {
+    const data = await res.json().catch(() => ({}));
+    throw new Error(typeof data.detail === 'string' ? data.detail : `HTTP ${res.status}`);
+  }
+  return res.json();
+}
+
+// ─── Component builders ───────────────────────────────────────────────────────
+
+function buildUnitCard(unit) {
+  const article = el('article', { class: 'card' });
+  article.append(
+    el('div', { class: 'emoji', 'aria-hidden': 'true' }, unit.emoji),
+    el('span', { class: 'tag', style: { marginTop: '18px' } }, unit.level),
+    el('h3', { text: unit.name }),
+    el('p', { text: unit.desc }),
+    el('a', { href: `#/unit/${unit.id}` }, 'Jelajahi unit →'),
+  );
+  return article;
+}
+
+function buildArticleCard(article) {
+  const unit = UNITS.find(u => u.id === article.unit);
+  const node = el('article', { class: 'card' });
+  node.append(
+    el('span', { class: 'tag' }, unit?.level ?? ''),
+    el('h3', { text: article.title }),
+    el('p', { text: article.summary }),
+    el('small', { text: article.date }),
+  );
+  return node;
+}
+
+// ─── Pages ────────────────────────────────────────────────────────────────────
+
+function renderHome(app) {
+  app.replaceChildren();
+
+  // Hero
+  const hero = el('section', { class: 'hero', id: 'beranda' });
+  const heroInner = el('div', { class: 'container hero-grid' });
+  const heroText = el('div');
+  heroText.append(
+    el('span', { class: 'pill' }, '✨ Welcome to Baituljannah School Network'),
+    el('h1', {},
+      document.createTextNode('Tempat tumbuh, '),
+      el('span', { text: 'belajar, dan bermimpi.' }),
+    ),
+    el('p', { text: 'Temukan program sekolah, kegiatan, pengumuman, dan informasi pendaftaran dari setiap unit pendidikan dalam satu portal yang ramah keluarga.' }),
+    el('div', { class: 'actions' },
+      el('a', { class: 'btn', href: '#unit' }, 'Jelajahi Sekolah →'),
+      el('a', { class: 'btn alt', href: '#layanan' }, 'Lihat Layanan'),
+    ),
+  );
+  const heroVisual = el('div', { class: 'visual', 'aria-label': 'Ilustrasi sekolah' });
+  heroVisual.append(
+    el('div', { class: 'blob', 'aria-hidden': 'true' }, '🏫'),
+    el('div', { class: 'float one' }, '🌟 Belajar menyenangkan'),
+    el('div', { class: 'float two' }, '📚 Komunitas inspiratif'),
+    el('div', { class: 'float three' }, '💜 Bertumbuh bersama'),
+  );
+  heroInner.append(heroText, heroVisual);
+  hero.append(heroInner);
+
+  // Stats strip
+  const statsWrap = el('div', { class: 'container' });
+  const strip = el('div', { class: 'strip', role: 'list' });
+  for (const [val, label] of [['3','Unit pendidikan contoh'],['1','Portal terintegrasi'],['24/7','Akses informasi publik'],['100%','Konten demo']]) {
+    const item = el('div', { role: 'listitem' });
+    item.append(el('strong', { text: val }), el('span', { text: label }));
+    strip.append(item);
+  }
+  statsWrap.append(strip);
+
+  // Unit section
+  const unitSection = el('section', { class: 'block', id: 'unit' });
+  const unitContainer = el('div', { class: 'container' });
+  const unitHead = el('div', { class: 'section-head' });
+  const unitHeadLeft = el('div');
+  unitHeadLeft.append(
+    el('div', { class: 'kicker' }, 'Our schools'),
+    el('h2', { text: 'Pilih unit pendidikan' }),
+    el('p', { class: 'section-intro', text: 'Setiap unit memiliki halaman profil, program, fasilitas, berita, dan informasi PPDB sendiri.' }),
+  );
+  const unitSearch = el('input', {
+    class: 'search',
+    id: 'unitSearch',
+    placeholder: 'Cari unit pendidikan...',
+    'aria-label': 'Cari unit pendidikan',
+    type: 'search',
+  });
+  unitHead.append(unitHeadLeft, unitSearch);
+
+  const unitCards = el('div', { class: 'cards', id: 'unitCards', role: 'list' });
+  for (const u of UNITS) unitCards.append(buildUnitCard(u));
+
+  unitSearch.addEventListener('input', () => {
+    const q = unitSearch.value.toLowerCase();
+    unitCards.replaceChildren(
+      ...UNITS
+        .filter(u => `${u.name}${u.level}${u.desc}`.toLowerCase().includes(q))
+        .map(buildUnitCard),
+    );
+    if (!unitCards.children.length) {
+      unitCards.append(el('p', { class: 'empty', text: 'Tidak ada unit yang cocok.' }));
+    }
+  });
+
+  unitContainer.append(unitHead, unitCards);
+  unitSection.append(unitContainer);
+
+  // Services section
+  const servicesSection = el('section', { class: 'block soft', id: 'layanan' });
+  const servicesContainer = el('div', { class: 'container' });
+  servicesContainer.append(
+    el('div', { class: 'kicker' }, 'School services'),
+    el('h2', { text: 'Layanan untuk semua' }),
+  );
+  const servicesCards = el('div', { class: 'cards' });
+  for (const [emoji, title, desc, href, linkText] of [
+    ['📝', 'PPDB Online', 'Informasi pendaftaran dan persyaratan berdasarkan unit.', '#/ppdb', 'Lihat alur pendaftaran →'],
+    ['👨‍👩‍👧', 'Portal Orang Tua', 'Nilai, absensi, dan tagihan hanya tersedia setelah autentikasi.', 'workspace-v09', 'Masuk workspace →'],
+    ['📆', 'Kalender & Pengumuman', 'Agenda dan informasi terbaru dari masing-masing unit.', '#berita', 'Lihat kegiatan →'],
+  ]) {
+    const card = el('article', { class: 'card' });
+    card.append(
+      el('div', { class: 'emoji' }, emoji),
+      el('h3', { text: title }),
+      el('p', { text: desc }),
+      el('a', { href }, linkText),
+    );
+    servicesCards.append(card);
+  }
+  servicesContainer.append(servicesCards);
+  servicesSection.append(servicesContainer);
+
+  // News section
+  const newsSection = el('section', { class: 'block', id: 'berita' });
+  const newsContainer = el('div', { class: 'container' });
+  const newsHead = el('div', { class: 'section-head' });
+  const newsHeadLeft = el('div');
+  newsHeadLeft.append(
+    el('div', { class: 'kicker' }, 'School stories'),
+    el('h2', { text: 'Berita & kegiatan terbaru' }),
+  );
+  const newsFilter = el('select', { class: 'search', id: 'newsFilter', 'aria-label': 'Filter berita' });
+  newsFilter.append(el('option', { value: 'all', text: 'Semua unit' }));
+  for (const u of UNITS) newsFilter.append(el('option', { value: u.id, text: u.name }));
+  newsHead.append(newsHeadLeft, newsFilter);
+
+  const newsCards = el('div', { class: 'cards', id: 'newsCards', role: 'list' });
+  for (const a of ARTICLES) newsCards.append(buildArticleCard(a));
+
+  newsFilter.addEventListener('change', () => {
+    const val = newsFilter.value;
+    newsCards.replaceChildren(
+      ...ARTICLES.filter(a => val === 'all' || a.unit === val).map(buildArticleCard),
+    );
+  });
+
+  newsContainer.append(newsHead, newsCards);
+  newsSection.append(newsContainer);
+
+  // CTA banner
+  const ctaSection = el('section', { class: 'block' });
+  const ctaContainer = el('div', { class: 'container' });
+  const banner = el('div', { class: 'banner' });
+  banner.append(
+    el('h2', { text: 'Siap mengenal sekolah lebih dekat?' }),
+    el('p', { text: 'Jelajahi profil unit dan alur pendaftaran calon siswa.' }),
+    el('a', { class: 'btn alt', href: '#/ppdb' }, 'Informasi PPDB →'),
+  );
+  ctaContainer.append(banner);
+  ctaSection.append(ctaContainer);
+
+  app.append(hero, statsWrap, unitSection, servicesSection, newsSection, ctaSection);
+}
+
+function renderUnitPage(app, unitId) {
+  const unit = UNITS.find(u => u.id === unitId);
+  if (!unit) {
+    app.replaceChildren(
+      el('section', { class: 'block container' },
+        el('h2', { text: 'Unit tidak ditemukan' }),
+        el('a', { class: 'btn', href: 'portal' }, 'Kembali'),
+      ),
+    );
+    return;
+  }
+
+  app.replaceChildren();
+
+  // Detail hero
+  const detailHero = el('section', { class: 'detail-hero' });
+  const detailInner = el('div', { class: 'container detail-grid' });
+  const detailText = el('div');
+  detailText.append(
+    el('a', { href: 'portal', class: 'kicker' }, '← Semua unit'),
+    el('h1', { style: { font: "800 clamp(34px,4vw,54px)/1.1 'Plus Jakarta Sans'" }, text: unit.name }),
+    el('span', { class: 'tag' }, unit.level),
+    el('p', { class: 'section-intro', text: unit.desc }),
+    el('div', { class: 'actions' },
+      el('a', { href: `#/ppdb?unit=${unit.id}`, class: 'btn' }, 'Informasi PPDB →'),
+      el('a', { href: '#unit-content', class: 'btn alt' }, 'Lihat profil'),
+    ),
+  );
+  detailInner.append(detailText, el('div', { class: 'illustration', 'aria-hidden': 'true' }, unit.emoji));
+  detailHero.append(detailInner);
+
+  // Content with tabs
+  const contentSection = el('section', { class: 'block' });
+  const contentContainer = el('div', { class: 'container', id: 'unit-content' });
+  contentContainer.append(
+    el('div', { class: 'kicker' }, 'Explore this unit'),
+    el('h2', { text: `Kenali ${unit.name}` }),
+  );
+
+  const TABS = ['profil', 'program', 'fasilitas', 'berita'];
+  const TAB_LABELS = { profil: 'Profil', program: 'Program', fasilitas: 'Fasilitas', berita: 'Berita & Agenda' };
+
+  const tabList = el('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Informasi unit' });
+  const tabContent = el('div', { id: 'tabContent', class: 'card', 'aria-live': 'polite' });
+
+  const PANELS = {
+    profil: () => {
+      tabContent.replaceChildren(
+        el('h3', { text: 'Profil Sekolah' }),
+        el('p', { text: unit.desc }),
+        el('p', { text: 'Visi, misi, alamat, nomor telepon, dan profil resmi dapat diatur oleh Admin Unit.' }),
+      );
+    },
+    program: () => {
+      const list = el('div');
+      list.append(el('h3', { text: 'Program Unggulan' }));
+      for (const p of unit.program) list.append(el('div', { class: 'item' }, `✨ ${p}`));
+      tabContent.replaceChildren(list);
+    },
+    fasilitas: () => {
+      const list = el('div');
+      list.append(el('h3', { text: 'Fasilitas' }));
+      for (const f of unit.facilities) list.append(el('div', { class: 'item' }, `🏫 ${f}`));
+      tabContent.replaceChildren(list);
+    },
+    berita: () => {
+      const list = el('div');
+      list.append(el('h3', { text: 'Berita & Agenda' }));
+      const unitArticles = ARTICLES.filter(a => a.unit === unitId);
+      if (unitArticles.length === 0) {
+        list.append(el('p', { text: 'Belum ada berita.' }));
+      } else {
+        for (const a of unitArticles) {
+          const item = el('div', { class: 'item' });
+          item.append(el('b', { text: a.title }), el('small', { text: `${a.date} · ${a.summary}` }));
+          list.append(item);
+        }
+      }
+      tabContent.replaceChildren(list);
+    },
+  };
+
+  let activeTab = 'profil';
+  const tabButtons = {};
+
+  for (const id of TABS) {
+    const btn = el('button', {
+      'data-tab': id,
+      role: 'tab',
+      'aria-selected': id === activeTab ? 'true' : 'false',
+      class: id === activeTab ? 'active' : '',
+    }, TAB_LABELS[id]);
+    btn.addEventListener('click', () => {
+      activeTab = id;
+      for (const [tid, tb] of Object.entries(tabButtons)) {
+        const isActive = tid === id;
+        tb.classList.toggle('active', isActive);
+        tb.setAttribute('aria-selected', String(isActive));
+      }
+      PANELS[id]();
+    });
+    tabButtons[id] = btn;
+    tabList.append(btn);
+  }
+
+  PANELS[activeTab]();
+
+  contentContainer.append(tabList, tabContent);
+
+  // Load published pages from API
+  fetchJson(`/public/units/${encodeURIComponent(unitId)}/pages`)
+    .then(pages => {
+      if (!pages.length) return;
+      const section = el('div', { class: 'card' });
+      section.append(el('h3', { text: 'Halaman resmi unit' }));
+      for (const p of pages) {
+        const item = el('div', { class: 'item' });
+        item.append(el('a', {
+          href: `unit-page?unit=${encodeURIComponent(unitId)}&page=${encodeURIComponent(p.slug)}`,
+          text: p.title,
+        }));
+        section.append(item);
+      }
+      contentContainer.append(section);
+    })
+    .catch(() => { /* silently ignore — public endpoint, offline ok */ });
+
+  contentSection.append(contentContainer);
+  app.append(detailHero, contentSection);
+}
+
+function renderPPDB(app) {
+  app.replaceChildren();
+
+  const detailHero = el('section', { class: 'detail-hero' });
+  const heroInner = el('div', { class: 'container' });
+  heroInner.append(
+    el('div', { class: 'kicker' }, 'Admissions'),
+    el('h1', { text: 'Penerimaan Peserta Didik Baru' }),
+    el('p', { text: 'Formulir terhubung ke backend development. Jangan gunakan data pribadi nyata sebelum persetujuan operasional.' }),
+  );
+  detailHero.append(heroInner);
+
+  const contentSection = el('section', { class: 'block' });
+  const contentContainer = el('div', { class: 'container feature' });
+
+  // Registration form
+  const applyForm = buildPPDBForm();
+
+  // Tracking form
+  const trackForm = buildTrackingForm();
+
+  // Document & registration forms
+  const docForm = buildDocumentForm();
+  const regForm = buildRegistrationForm();
+
+  contentContainer.append(applyForm, trackForm, docForm, regForm);
+  contentSection.append(contentContainer);
+  app.append(detailHero, contentSection);
+}
+
+function buildPPDBForm() {
+  const result = el('p', { id: 'applyResult', role: 'status', 'aria-live': 'polite' });
+  const periodSelect = el('select', { name: 'period_id', required: true });
+  periodSelect.append(el('option', { value: '', text: 'Memuat periode...' }));
+  const nameInput = el('input', { name: 'name', required: true, maxlength: '120', type: 'text' });
+  const phoneInput = el('input', { name: 'parent_phone', type: 'tel', required: true, maxlength: '16' });
+  const consent = el('input', { type: 'checkbox', name: 'consent', required: true });
+  const submit = el('button', { class: 'btn', type: 'submit', disabled: true, text: 'Daftar' });
+
+  const form = el('form', { class: 'form', id: 'managedApply' });
+  form.append(el('h2', { text: 'Pendaftaran' }));
+
+  const periodLabel = el('label');
+  periodLabel.append(document.createTextNode('Periode PPDB'), periodSelect);
+  const nameLabel = el('label');
+  nameLabel.append(document.createTextNode('Nama calon siswa'), nameInput);
+  const phoneLabel = el('label');
+  phoneLabel.append(document.createTextNode('Nomor HP orang tua'), phoneInput);
+  const consentLabel = el('label');
+  consentLabel.append(consent, document.createTextNode(' Saya setuju data uji digunakan untuk proses pendaftaran development.'));
+
+  form.append(periodLabel, nameLabel, phoneLabel, consentLabel, submit, result);
+
+  // Load periods
+  fetchJson('/api/v1/ppdb/public/periods')
+    .then(rows => {
+      periodSelect.replaceChildren();
+      const placeholder = el('option', { value: '', text: rows.length ? 'Pilih periode' : 'Belum ada periode terbuka' });
+      periodSelect.append(placeholder);
+      for (const r of rows) {
+        periodSelect.append(el('option', { value: r.id, text: `${r.unit_name} · ${r.name} · ${r.school_year}` }));
+      }
+      submit.disabled = !rows.length;
+    })
+    .catch(e => { result.textContent = e.message; });
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    submit.disabled = true;
+    result.textContent = '';
+    try {
+      const data = await postJson('/api/v1/ppdb/public/applications', {
+        period_id: Number(periodSelect.value),
+        name: nameInput.value,
+        parent_phone: phoneInput.value,
+        consent: consent.checked,
+      });
+      result.textContent = `Pendaftaran diterima. ID: ${data.application_id} · Kode pelacakan: ${data.tracking_code}`;
+      nameInput.value = '';
+      phoneInput.value = '';
+      consent.checked = false;
+    } catch (err) {
+      result.textContent = err.message;
+    } finally {
+      submit.disabled = false;
+    }
+  });
+
+  return form;
+}
+
+function buildTrackingForm() {
+  const result = el('p', { id: 'trackResult', role: 'status', 'aria-live': 'polite' });
+  const codeInput = el('input', { name: 'tracking_code', required: true, autocomplete: 'off', type: 'text' });
+  const form = el('form', { class: 'form', id: 'managedTrack' });
+  const label = el('label');
+  label.append(document.createTextNode('Kode pelacakan'), codeInput);
+  form.append(el('h2', { text: 'Cek status' }), label, el('button', { class: 'btn', type: 'submit', text: 'Periksa status' }), result);
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    result.textContent = '';
+    try {
+      const r = await postJson('/api/v1/ppdb/public/status', { tracking_code: codeInput.value });
+      result.textContent = `Status: ${r.status}`;
+    } catch (err) {
+      result.textContent = err.message;
+    }
+  });
+
+  return form;
+}
+
+function buildDocumentForm() {
+  const out = el('div', { id: 'docResult', role: 'status', 'aria-live': 'polite' });
+  const aidInput = el('input', { name: 'aid', type: 'number', required: true });
+  const codeInput = el('input', { name: 'code', type: 'password', required: true, autocomplete: 'off' });
+  const form = el('form', { class: 'form', id: 'docApply' });
+  const aidLabel = el('label');
+  aidLabel.append(document.createTextNode('ID pendaftaran'), aidInput);
+  const codeLabel = el('label');
+  codeLabel.append(document.createTextNode('Kode pelacakan'), codeInput);
+  form.append(el('h2', { text: 'Dokumen pendaftaran' }), aidLabel, codeLabel, el('button', { type: 'submit', text: 'Lihat persyaratan' }), out);
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    out.replaceChildren();
+    const aid = Number(aidInput.value);
+    const code = codeInput.value;
+    try {
+      const rows = await postJson(`/api/v1/ppdb/public/applications/${aid}/documents`, { tracking_code: code });
+      if (!rows.length) { out.textContent = 'Belum ada persyaratan dokumen'; return; }
+      for (const r of rows) {
+        const p = el('p', { text: `${r.name} · ${r.required ? 'Wajib' : 'Opsional'} · ${r.status}${r.reason ? ' · ' + r.reason : ''}` });
+        out.append(p);
+        if (['missing', 'rejected'].includes(r.status)) {
+          const fileInput = el('input', { type: 'file', accept: 'image/jpeg,image/png' });
+          const uploadBtn = el('button', { type: 'button', text: 'Upload' });
+          uploadBtn.addEventListener('click', async () => {
+            const file = fileInput.files[0];
+            if (!file || file.size > 2097152) { p.textContent = 'Pilih JPEG/PNG maksimal 2 MiB'; return; }
+            uploadBtn.disabled = true;
+            try {
+              await fetchWithBody(`/api/v1/ppdb/public/applications/${aid}/documents/${r.requirement_id}`, 'PUT', file, { 'X-Tracking-Code': code, 'Content-Type': 'application/octet-stream' });
+              p.textContent = `${r.name} · pending`;
+              fileInput.remove();
+              uploadBtn.remove();
+            } catch (err) {
+              p.textContent = err.message;
+              uploadBtn.disabled = false;
+            }
+          });
+          out.append(fileInput, uploadBtn);
+        }
+      }
+    } catch (err) {
+      out.textContent = err.message;
+    }
+  });
+
+  return form;
+}
+
+function buildRegistrationForm() {
+  const out = el('div', { id: 'regResult', role: 'status', 'aria-live': 'polite' });
+  const aidInput = el('input', { name: 'aid', type: 'number', required: true });
+  const codeInput = el('input', { name: 'code', type: 'password', required: true, autocomplete: 'off' });
+  const form = el('form', { class: 'form', id: 'regApply' });
+  const aidLabel = el('label');
+  aidLabel.append(document.createTextNode('ID pendaftaran'), aidInput);
+  const codeLabel = el('label');
+  codeLabel.append(document.createTextNode('Kode pelacakan'), codeInput);
+  form.append(el('h2', { text: 'Registrasi ulang' }), aidLabel, codeLabel, el('button', { type: 'submit', text: 'Lihat tagihan registrasi' }), out);
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    out.replaceChildren();
+    const aid = Number(aidInput.value);
+    const code = codeInput.value;
+    try {
+      const r = await fetchJson(`/api/v1/ppdb/public/applications/${aid}/registration`);
+      const p = el('p', { text: r.bill ? `Biaya Rp ${r.bill.amount.toLocaleString('id-ID')} · Batas ${r.bill.due}` : 'Belum ada tagihan registrasi' });
+      out.append(p);
+      for (const x of r.payments) {
+        const q = el('p', { text: `${x.status}${x.receipt_no ? ' · Kuitansi ' + x.receipt_no : ''}${x.reason ? ' · ' + x.reason : ''}` });
+        out.append(q);
+      }
+    } catch (err) {
+      out.textContent = err.message;
+    }
+  });
+
+  return form;
+}
+
+// ─── HTTP helpers ─────────────────────────────────────────────────────────────
+
+async function postJson(path, body) {
+  const res = await fetch(path, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(typeof data.detail === 'string' ? data.detail : `HTTP ${res.status}`);
+  return data;
+}
+
+async function fetchWithBody(path, method, body, headers = {}) {
+  const res = await fetch(path, { method, headers, body });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(typeof data.detail === 'string' ? data.detail : `HTTP ${res.status}`);
+  return data;
+}
+
+// ─── Router ───────────────────────────────────────────────────────────────────
+
+function route() {
+  const app = document.getElementById('app');
+  if (!app) return;
+
+  const hash = decodeURIComponent(location.hash);
+
+  if (hash.startsWith('#/unit/')) {
+    const unitId = hash.split('/')[2]?.split('?')[0] ?? '';
+    renderUnitPage(app, unitId);
+  } else if (hash.startsWith('#/ppdb')) {
+    renderPPDB(app);
+  } else {
+    renderHome(app);
+  }
+
+  // Scroll to top on hash navigation
+  if (hash.startsWith('#/')) window.scrollTo(0, 0);
+}
+
+// ─── Navigation ───────────────────────────────────────────────────────────────
+
+function initNav() {
+  const hamb = document.getElementById('hamb');
+  const links = document.getElementById('links');
+  if (!hamb || !links) return;
+
+  hamb.addEventListener('click', () => {
+    const isOpen = links.classList.toggle('open');
+    hamb.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  links.addEventListener('click', () => {
+    links.classList.remove('open');
+    hamb.setAttribute('aria-expanded', 'false');
+  });
+}
+
+// ─── Boot ─────────────────────────────────────────────────────────────────────
+
+initNav();
+window.addEventListener('hashchange', route);
+route();

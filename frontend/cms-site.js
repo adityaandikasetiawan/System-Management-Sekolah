@@ -1,1 +1,204 @@
-(()=>{const el=id=>document.getElementById(id);let rows=[],loadedUnit=null;const path=()=>`/cms/units/${el('unit').value}`;const run=fn=>async()=>{try{await fn()}catch(e){msg(e.message)}};function options(id,media){const s=el(id);s.replaceChildren(new Option('Tidak ada',''),...media.map(m=>new Option(m.name,m.id)))}function article(){const a=rows.find(x=>String(x.id)===el('articleSelect').value)||{};for(const [id,key] of [['articleTitle','title'],['articleSlug','slug'],['articleCategory','category'],['articleDesc','description'],['articleBody','body'],['articleThumbnail','thumbnail_id'],['articleStatus','status']])el(id).value=a[key]??(key==='status'?'draft':'')}async function refresh(){const u=el('unit').value,p=path();const [s,m,a]=await Promise.all([api(p+'/site-settings'),api(p+'/media'),api(p+'/articles')]);if(el('unit').value!==u)return;loadedUnit=u;rows=a;for(const id of ['siteLogo','siteFavicon','articleThumbnail'])options(id,m);for(const [id,k] of [['siteName','name'],['sitePrimary','primary'],['siteSecondary','secondary'],['siteLogo','logo_id'],['siteFavicon','favicon_id'],['siteContact','contact']])el(id).value=s[k]??'';el('siteMenu').value=s.menu.map(x=>x.label+' | '+x.page_slug).join('\n');el('articleSelect').replaceChildren(new Option('Artikel baru',''),...rows.map(a=>new Option(a.title+' · '+a.status,a.id)));article();el('sitePanel').hidden=false}function check(){if(loadedUnit!==el('unit').value)throw Error('Muat ulang pengaturan unit')}el('siteOpen').onclick=run(refresh);el('siteClose').onclick=()=>el('sitePanel').hidden=true;el('unit').addEventListener('change',()=>{loadedUnit=null;el('sitePanel').hidden=true});el('articleSelect').onchange=article;el('siteSave').onclick=run(async()=>{check();const menu=el('siteMenu').value.split('\n').filter(x=>x.trim()).map(x=>{const p=x.split('|').map(y=>y.trim());if(p.length!==2)throw Error('Gunakan label | slug');return{label:p[0],page_slug:p[1]}});await api(path()+'/site-settings','PUT',{name:el('siteName').value,primary:el('sitePrimary').value,secondary:el('siteSecondary').value,logo_id:Number(el('siteLogo').value)||null,favicon_id:Number(el('siteFavicon').value)||null,contact:el('siteContact').value,menu});msg('Pengaturan publik tersimpan')});el('articleSave').onclick=run(async()=>{check();const id=el('articleSelect').value;await api(path()+'/articles'+(id?'/'+id:''),id?'PUT':'POST',{title:el('articleTitle').value,slug:el('articleSlug').value,category:el('articleCategory').value,description:el('articleDesc').value,body:el('articleBody').value,thumbnail_id:Number(el('articleThumbnail').value)||null,status:el('articleStatus').value});await refresh();msg('Artikel tersimpan')});el('articleStatus').insertAdjacentElement('afterend',Object.assign(document.createElement('button'),{textContent:'Tarik publikasi',type:'button',onclick:run(async()=>{check();const id=el('articleSelect').value;if(!id)return;await api(path()+'/articles/'+id+'/unpublish','POST');await refresh();msg('Publikasi ditarik')})}));el('articleDelete').onclick=run(async()=>{check();const id=el('articleSelect').value;if(!id||!confirm('Hapus artikel?'))return;await api(path()+'/articles/'+id,'DELETE');await refresh();msg('Artikel dihapus')})})();
+/**
+ * cms-site.js — CMS site settings panel: branding, nav, articles
+ * Depends on: cms.js (api(), msg() in scope)
+ * Pattern: IIFE, explicit loaded-unit guard to prevent stale saves
+ */
+
+'use strict';
+
+(function initCmsSite() {
+
+  const $ = id => document.getElementById(id);
+
+  // Track which unit's settings are currently loaded
+  let loadedUnit = null;
+  let articleRows = [];
+
+  function getUnitId() {
+    return $('unit')?.value ?? '';
+  }
+
+  function unitPath() {
+    return `/cms/units/${getUnitId()}`;
+  }
+
+  function guardLoaded() {
+    if (loadedUnit !== getUnitId()) {
+      throw new Error('Muat ulang pengaturan unit terlebih dahulu');
+    }
+  }
+
+  /** Populate a <select> with media options */
+  function fillMediaSelect(selectId, mediaItems) {
+    const sel = $(selectId);
+    if (!sel) return;
+    sel.replaceChildren(new Option('Tidak ada', ''));
+    for (const m of mediaItems) {
+      sel.append(new Option(m.name, m.id));
+    }
+  }
+
+  /** Sync article form fields from selected article row */
+  function syncArticleForm() {
+    const selectedId = $('articleSelect')?.value;
+    const article = articleRows.find(r => String(r.id) === selectedId) ?? {};
+    for (const [fieldId, key] of [
+      ['articleTitle', 'title'],
+      ['articleSlug', 'slug'],
+      ['articleCategory', 'category'],
+      ['articleDesc', 'description'],
+      ['articleBody', 'body'],
+      ['articleThumbnail', 'thumbnail_id'],
+      ['articleStatus', 'status'],
+    ]) {
+      const el = $(fieldId);
+      if (el) el.value = article[key] ?? (key === 'status' ? 'draft' : '');
+    }
+  }
+
+  /** Load all site settings + media + articles for current unit */
+  async function loadSettings() {
+    const uid = getUnitId();
+    const path = `/cms/units/${uid}`;
+
+    const [settings, media, articles] = await Promise.all([
+      api(`${path}/site-settings`),
+      api(`${path}/media`),
+      api(`${path}/articles`),
+    ]);
+
+    // Guard: unit may have changed during async load
+    if (getUnitId() !== uid) return;
+
+    loadedUnit = uid;
+    articleRows = articles;
+
+    // Populate media selects
+    for (const id of ['siteLogo', 'siteFavicon', 'articleThumbnail']) {
+      fillMediaSelect(id, media);
+    }
+
+    // Populate settings fields
+    for (const [fieldId, key] of [
+      ['siteName', 'name'],
+      ['sitePrimary', 'primary'],
+      ['siteSecondary', 'secondary'],
+      ['siteLogo', 'logo_id'],
+      ['siteFavicon', 'favicon_id'],
+      ['siteContact', 'contact'],
+    ]) {
+      const el = $(fieldId);
+      if (el) el.value = settings[key] ?? '';
+    }
+
+    const menuEl = $('siteMenu');
+    if (menuEl) menuEl.value = (settings.menu ?? []).map(m => `${m.label} | ${m.page_slug}`).join('\n');
+
+    // Populate article selector
+    const articleSelect = $('articleSelect');
+    if (articleSelect) {
+      articleSelect.replaceChildren(new Option('Artikel baru', ''));
+      for (const a of articles) {
+        articleSelect.append(new Option(`${a.title} · ${a.status}`, a.id));
+      }
+    }
+
+    syncArticleForm();
+    $('sitePanel').hidden = false;
+  }
+
+  /** Parse menu textarea into array of {label, page_slug} */
+  function parseMenu() {
+    const raw = $('siteMenu')?.value ?? '';
+    return raw.split('\n').filter(line => line.trim()).map(line => {
+      const parts = line.split('|').map(s => s.trim());
+      if (parts.length !== 2) throw new Error('Gunakan format: label | slug');
+      return { label: parts[0], page_slug: parts[1] };
+    });
+  }
+
+  /** Wrap async action with error message display */
+  function run(fn) {
+    return async () => {
+      try {
+        await fn();
+      } catch (err) {
+        msg(err.message);
+      }
+    };
+  }
+
+  // ── Event bindings ─────────────────────────────────────────────────────
+
+  $('siteOpen')?.addEventListener('click', run(loadSettings));
+
+  $('siteClose')?.addEventListener('click', () => {
+    $('sitePanel').hidden = true;
+  });
+
+  $('unit')?.addEventListener('change', () => {
+    loadedUnit = null;
+    $('sitePanel').hidden = true;
+  });
+
+  $('articleSelect')?.addEventListener('change', syncArticleForm);
+
+  $('siteSave')?.addEventListener('click', run(async () => {
+    guardLoaded();
+    const menu = parseMenu();
+    await api(`${unitPath()}/site-settings`, 'PUT', {
+      name:        $('siteName')?.value ?? '',
+      primary:     $('sitePrimary')?.value ?? '',
+      secondary:   $('siteSecondary')?.value ?? '',
+      logo_id:     Number($('siteLogo')?.value) || null,
+      favicon_id:  Number($('siteFavicon')?.value) || null,
+      contact:     $('siteContact')?.value ?? '',
+      menu,
+    });
+    msg('Pengaturan publik tersimpan');
+  }));
+
+  $('articleSave')?.addEventListener('click', run(async () => {
+    guardLoaded();
+    const id = $('articleSelect')?.value;
+    const payload = {
+      title:        $('articleTitle')?.value ?? '',
+      slug:         $('articleSlug')?.value ?? '',
+      category:     $('articleCategory')?.value ?? '',
+      description:  $('articleDesc')?.value ?? '',
+      body:         $('articleBody')?.value ?? '',
+      thumbnail_id: Number($('articleThumbnail')?.value) || null,
+      status:       $('articleStatus')?.value ?? 'draft',
+    };
+    await api(`${unitPath()}/articles${id ? '/' + id : ''}`, id ? 'PUT' : 'POST', payload);
+    await loadSettings();
+    msg('Artikel tersimpan');
+  }));
+
+  $('articleDelete')?.addEventListener('click', run(async () => {
+    guardLoaded();
+    const id = $('articleSelect')?.value;
+    if (!id || !confirm('Hapus artikel ini?')) return;
+    await api(`${unitPath()}/articles/${id}`, 'DELETE');
+    await loadSettings();
+    msg('Artikel dihapus');
+  }));
+
+  // Unpublish button — inserted next to status select
+  const statusSel = $('articleStatus');
+  if (statusSel) {
+    const unpublishBtn = document.createElement('button');
+    unpublishBtn.textContent = 'Tarik publikasi';
+    unpublishBtn.type = 'button';
+    unpublishBtn.addEventListener('click', run(async () => {
+      guardLoaded();
+      const id = $('articleSelect')?.value;
+      if (!id) return;
+      await api(`${unitPath()}/articles/${id}/unpublish`, 'POST');
+      await loadSettings();
+      msg('Publikasi ditarik');
+    }));
+    statusSel.insertAdjacentElement('afterend', unpublishBtn);
+  }
+
+})();

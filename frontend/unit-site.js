@@ -1,1 +1,153 @@
-(async()=>{const slug=new URLSearchParams(location.search).get('unit');if(!slug||!/^[a-z0-9-]+$/.test(slug))return;const base='/public/units/'+encodeURIComponent(slug),el=id=>document.getElementById(id);async function get(url){const r=await fetch(url);if(!r.ok)throw Error('Konten tidak tersedia');return r.json()}try{const [s,u]=await Promise.all([get(base+'/site-settings'),get(base)]);const media=id=>`/public/cms-media/${u.id}/${id}`;const header=document.querySelector('header');if(s.name){const name=document.createElement('strong');name.textContent=s.name;header.prepend(name)}if(s.logo_id){const i=document.createElement('img');i.src=media(s.logo_id);i.alt=s.name||u.name;i.width=48;i.height=48;header.prepend(i)}if(s.favicon_id){const f=document.createElement('link');f.rel='icon';f.href=media(s.favicon_id);document.head.append(f)}if(/^#[a-f0-9]{6}$/i.test(s.primary))document.documentElement.style.setProperty('--theme',s.primary);if(/^#[a-f0-9]{6}$/i.test(s.secondary))document.body.style.backgroundColor=s.secondary;const nav=el('unitMenu')||document.createElement('nav');if(!el('unitMenu'))header.append(nav);for(const m of s.menu){const a=document.createElement('a');a.textContent=m.label;a.href='unit-page?'+new URLSearchParams({unit:slug,page:m.page_slug});nav.append(a,document.createTextNode(' · '))}if(el('unitContact'))el('unitContact').textContent=s.contact;if(!el('unitArticles'))return;async function news(){try{const rows=await get(base+'/articles?'+new URLSearchParams({q:el('articleSearch').value}));const root=el('unitArticles');root.replaceChildren();for(const r of rows){const a=document.createElement('a');a.className='card';a.href=base+'/articles/'+encodeURIComponent(r.slug);if(r.thumbnail_id){const i=document.createElement('img');i.src=media(r.thumbnail_id);i.alt=r.title;i.width=160;a.append(i)}const h=document.createElement('h3');h.textContent=r.title;const p=document.createElement('p');p.textContent=r.description;a.append(h,p);root.append(a)}if(!rows.length)root.textContent='Tidak ada artikel.'}catch(e){el('unitArticles').textContent=e.message}}el('articleSearchButton').onclick=news;await news()}catch(e){if(el('unitArticles'))el('unitArticles').textContent=e.message}})();
+/**
+ * unit-site.js — Applies unit branding (logo, favicon, theme colour, nav, articles)
+ * Loaded on unit-live.html and unit-page.html after the page's own scripts
+ * Pattern: async IIFE, graceful degradation (never crashes visible page)
+ */
+
+'use strict';
+
+(async function initUnitSite() {
+
+  const params = new URLSearchParams(location.search);
+  const slug = params.get('unit');
+  if (!slug || !/^[a-z0-9-]+$/.test(slug)) return;
+
+  const base = `/public/units/${encodeURIComponent(slug)}`;
+
+  async function getJson(url) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error('Konten tidak tersedia');
+    return res.json();
+  }
+
+  function mediaUrl(unitId, mediaId) {
+    return `/public/cms-media/${unitId}/${mediaId}`;
+  }
+
+  function applyBranding(settings, unit) {
+    const header = document.querySelector('header');
+    if (!header) return;
+
+    // Logo image
+    if (settings.logo_id) {
+      const img = document.createElement('img');
+      img.src = mediaUrl(unit.id, settings.logo_id);
+      img.alt = settings.name || unit.name;
+      img.width = 48;
+      img.height = 48;
+      header.prepend(img);
+    }
+
+    // Unit display name
+    if (settings.name) {
+      const name = document.createElement('strong');
+      name.textContent = settings.name;
+      header.prepend(name);
+    }
+
+    // Favicon
+    if (settings.favicon_id) {
+      const link = document.createElement('link');
+      link.rel = 'icon';
+      link.href = mediaUrl(unit.id, settings.favicon_id);
+      document.head.append(link);
+    }
+
+    // Theme colour
+    if (/^#[a-f0-9]{6}$/i.test(settings.primary)) {
+      document.documentElement.style.setProperty('--theme', settings.primary);
+    }
+    if (/^#[a-f0-9]{6}$/i.test(settings.secondary)) {
+      document.body.style.backgroundColor = settings.secondary;
+    }
+  }
+
+  function applyNav(settings) {
+    const nav = document.getElementById('unitMenu') ?? (() => {
+      const n = document.createElement('nav');
+      document.querySelector('header')?.append(n);
+      return n;
+    })();
+    nav.replaceChildren();
+    for (const [i, item] of settings.menu.entries()) {
+      if (i > 0) nav.append(document.createTextNode(' · '));
+      const a = document.createElement('a');
+      a.textContent = item.label;
+      a.href = `unit-page?${new URLSearchParams({ unit: slug, page: item.page_slug })}`;
+      nav.append(a);
+    }
+  }
+
+  function applyContact(settings) {
+    const el = document.getElementById('unitContact');
+    if (el) el.textContent = settings.contact ?? '';
+  }
+
+  async function loadArticles(unit) {
+    const articlesEl = document.getElementById('unitArticles');
+    const searchInput = document.getElementById('articleSearch');
+    const searchBtn = document.getElementById('articleSearchButton');
+    if (!articlesEl) return;
+
+    async function fetchArticles(query = '') {
+      const url = `${base}/articles?${new URLSearchParams({ q: query })}`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error('Konten tidak tersedia');
+      return res.json();
+    }
+
+    function renderArticles(rows) {
+      articlesEl.replaceChildren();
+      if (!rows.length) { articlesEl.textContent = 'Tidak ada artikel.'; return; }
+      for (const r of rows) {
+        const link = document.createElement('a');
+        link.className = 'card';
+        link.href = `${base}/articles/${encodeURIComponent(r.slug)}`;
+
+        if (r.thumbnail_id) {
+          const img = document.createElement('img');
+          img.src = mediaUrl(unit.id, r.thumbnail_id);
+          img.alt = r.title;
+          img.width = 160;
+          link.append(img);
+        }
+
+        const h = document.createElement('h3');
+        h.textContent = r.title;
+        const p = document.createElement('p');
+        p.textContent = r.description;
+        link.append(h, p);
+        articlesEl.append(link);
+      }
+    }
+
+    try {
+      const articles = await fetchArticles();
+      renderArticles(articles);
+    } catch (err) {
+      articlesEl.textContent = err.message;
+    }
+
+    if (searchBtn) {
+      searchBtn.addEventListener('click', async () => {
+        try {
+          const articles = await fetchArticles(searchInput?.value ?? '');
+          renderArticles(articles);
+        } catch (err) {
+          articlesEl.textContent = err.message;
+        }
+      });
+    }
+  }
+
+  try {
+    const [settings, unit] = await Promise.all([getJson(`${base}/site-settings`), getJson(base)]);
+    applyBranding(settings, unit);
+    applyNav(settings);
+    applyContact(settings);
+    await loadArticles(unit);
+  } catch {
+    // Branding is optional — page works without it
+  }
+
+})();
