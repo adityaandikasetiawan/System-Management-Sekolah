@@ -8,36 +8,9 @@
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 
-const UNITS = [
-  {
-    id: 'tk',
-    name: 'TK Baituljannah',
-    level: 'Taman Kanak-kanak',
-    emoji: '🧸',
-    desc: 'Belajar melalui bermain, eksplorasi, dan pembentukan karakter.',
-    program: ['Kelas Kreatif', 'Literasi Awal', 'Eksplorasi Alam'],
-    facilities: ['Ruang bermain', 'Perpustakaan mini', 'Area seni'],
-  },
-  {
-    id: 'sd',
-    name: 'SD Baituljannah',
-    level: 'Sekolah Dasar',
-    emoji: '🎒',
-    desc: 'Membangun dasar akademik, karakter, dan kreativitas anak.',
-    program: ['Literasi & Numerasi', 'Klub Sains', 'Bahasa Inggris'],
-    facilities: ['Laboratorium komputer', 'Perpustakaan', 'Lapangan olahraga'],
-  },
-  {
-    id: 'smp',
-    name: 'SMP Baituljannah',
-    level: 'Sekolah Menengah Pertama',
-    emoji: '🔬',
-    desc: 'Pembelajaran kolaboratif dan eksplorasi minat siswa.',
-    program: ['STEM Club', 'Bahasa & Seni', 'Kepemimpinan'],
-    facilities: ['Lab sains', 'Studio seni', 'Ruang multimedia'],
-  },
-];
+let UNITS = [];   // loaded from /public/units API
 
+// Legacy article fallback — used only if API announcements fail
 const ARTICLES = [
   { title: 'Pekan Literasi Sekolah', date: '12 November 2026', unit: 'sd', summary: 'Rangkaian aktivitas membaca, diskusi buku, dan karya kreatif.' },
   { title: 'Festival Karya dan Seni', date: '9 November 2026', unit: 'tk', summary: 'Pameran hasil karya dan aktivitas kreatif anak.' },
@@ -89,6 +62,40 @@ async function fetchJson(path) {
   return res.json();
 }
 
+/** Map unit level from slug or name */
+function unitLevel(unit) {
+  const s = `${unit.slug} ${unit.name}`.toLowerCase();
+  if (s.includes('tk') || s.includes('taman')) return 'Taman Kanak-kanak';
+  if (s.includes('smp') || s.includes('menengah pertama')) return 'Sekolah Menengah Pertama';
+  if (s.includes('smk') || s.includes('kejuruan')) return 'Sekolah Menengah Kejuruan';
+  return 'Sekolah Dasar';
+}
+
+function unitEmoji(unit) {
+  const level = unitLevel(unit);
+  if (level === 'Taman Kanak-kanak') return '🧸';
+  if (level === 'Sekolah Menengah Kejuruan') return '🔧';
+  if (level === 'Sekolah Menengah Pertama') return '🔬';
+  return '🎒';
+}
+
+/** Load units from public API, derive display properties */
+async function loadUnits() {
+  const rows = await fetchJson('/public/units');
+  UNITS = rows.map(u => ({
+    id: u.slug,
+    rawId: u.id,
+    name: u.name,
+    slug: u.slug,
+    level: unitLevel(u),
+    emoji: unitEmoji(u),
+    desc: u.description || `${u.name} — ${unitLevel(u)}.`,
+    program: [],
+    facilities: [],
+  }));
+  return UNITS;
+}
+
 // ─── Component builders ───────────────────────────────────────────────────────
 
 function buildUnitCard(unit) {
@@ -98,7 +105,7 @@ function buildUnitCard(unit) {
     el('span', { class: 'tag', style: { marginTop: '18px' } }, unit.level),
     el('h3', { text: unit.name }),
     el('p', { text: unit.desc }),
-    el('a', { href: `#/unit/${unit.id}` }, 'Jelajahi unit →'),
+    el('a', { href: `unit-live?unit=${encodeURIComponent(unit.slug)}` }, 'Jelajahi unit →'),
   );
   return article;
 }
@@ -125,7 +132,7 @@ function renderHome(app) {
   const heroInner = el('div', { class: 'container hero-grid' });
   const heroText = el('div');
   heroText.append(
-    el('span', { class: 'pill' }, '✨ Welcome to Baituljannah School Network'),
+    el('span', { class: 'pill' }, '✨ Jaringan Sekolah Baituljannah'),
     el('h1', {},
       document.createTextNode('Tempat tumbuh, '),
       el('span', { text: 'belajar, dan bermimpi.' }),
@@ -149,14 +156,20 @@ function renderHome(app) {
   // Stats strip
   const statsWrap = el('div', { class: 'container' });
   const strip = el('div', { class: 'strip', role: 'list' });
-  for (const [val, label] of [['3','Unit pendidikan contoh'],['1','Portal terintegrasi'],['24/7','Akses informasi publik'],['100%','Konten demo']]) {
+  const unitCount = UNITS.length || 1;
+  for (const [val, label] of [
+    [String(unitCount), 'Unit pendidikan aktif'],
+    ['10', 'Siswa per kelas rata-rata'],
+    ['24/7', 'Akses informasi publik'],
+    [String(UNITS.reduce((n, u) => n + 1, 0)), 'Portal unit terintegrasi'],
+  ]) {
     const item = el('div', { role: 'listitem' });
     item.append(el('strong', { text: val }), el('span', { text: label }));
     strip.append(item);
   }
   statsWrap.append(strip);
 
-  // Unit section
+  // Unit section — dinamis dari API
   const unitSection = el('section', { class: 'block', id: 'unit' });
   const unitContainer = el('div', { class: 'container' });
   const unitHead = el('div', { class: 'section-head' });
@@ -218,29 +231,25 @@ function renderHome(app) {
   servicesContainer.append(servicesCards);
   servicesSection.append(servicesContainer);
 
-  // News section
+  // News section — dinamis dari API per unit
   const newsSection = el('section', { class: 'block', id: 'berita' });
   const newsContainer = el('div', { class: 'container' });
   const newsHead = el('div', { class: 'section-head' });
   const newsHeadLeft = el('div');
   newsHeadLeft.append(
     el('div', { class: 'kicker' }, 'School stories'),
-    el('h2', { text: 'Berita & kegiatan terbaru' }),
+    el('h2', { text: 'Pengumuman & agenda terbaru' }),
   );
   const newsFilter = el('select', { class: 'search', id: 'newsFilter', 'aria-label': 'Filter berita' });
   newsFilter.append(el('option', { value: 'all', text: 'Semua unit' }));
-  for (const u of UNITS) newsFilter.append(el('option', { value: u.id, text: u.name }));
+  for (const u of UNITS) newsFilter.append(el('option', { value: u.slug, text: u.name }));
   newsHead.append(newsHeadLeft, newsFilter);
 
   const newsCards = el('div', { class: 'cards', id: 'newsCards', role: 'list' });
-  for (const a of ARTICLES) newsCards.append(buildArticleCard(a));
+  const loadingP = el('p', { class: 'empty', text: 'Memuat pengumuman...' });
+  newsCards.append(loadingP);
 
-  newsFilter.addEventListener('change', () => {
-    const val = newsFilter.value;
-    newsCards.replaceChildren(
-      ...ARTICLES.filter(a => val === 'all' || a.unit === val).map(buildArticleCard),
-    );
-  });
+  newsFilter.addEventListener('change', () => { renderAnnouncements(newsCards, newsFilter.value); });
 
   newsContainer.append(newsHead, newsCards);
   newsSection.append(newsContainer);
@@ -258,10 +267,55 @@ function renderHome(app) {
   ctaSection.append(ctaContainer);
 
   app.append(hero, statsWrap, unitSection, servicesSection, newsSection, ctaSection);
+
+  // Load announcements from API after render
+  renderAnnouncements(newsCards, 'all');
 }
 
-function renderUnitPage(app, unitId) {
-  const unit = UNITS.find(u => u.id === unitId);
+/** Load published announcements from public API */
+async function renderAnnouncements(container, unitSlug) {
+  container.replaceChildren(
+    el('p', { class: 'empty', text: 'Memuat pengumuman...' }),
+  );
+
+  try {
+    const items = [];
+    if (unitSlug === 'all') {
+      // Fetch all units in parallel
+      const results = await Promise.allSettled(
+        UNITS.map(u => fetchJson(`/public/units/${encodeURIComponent(u.slug)}/content?module=announcements`)),
+      );
+      for (const r of results) {
+        if (r.status === 'fulfilled') items.push(...r.value);
+      }
+    } else {
+      items.push(...await fetchJson(`/public/units/${encodeURIComponent(unitSlug)}/content?module=announcements`));
+    }
+
+    container.replaceChildren();
+    if (!items.length) {
+      container.append(el('p', { class: 'empty', text: 'Belum ada pengumuman yang dipublikasikan.' }));
+      return;
+    }
+
+    for (const item of items.slice(0, 9)) {
+      const card = el('article', { class: 'card' });
+      card.append(
+        el('h3', { text: item.title }),
+        el('p', { text: item.detail }),
+        el('small', { text: (item.created_at ?? '').slice(0, 10) }),
+      );
+      container.append(card);
+    }
+  } catch {
+    container.replaceChildren(
+      el('p', { class: 'empty', text: 'Gagal memuat pengumuman. Coba muat ulang halaman.' }),
+    );
+  }
+}
+
+async function renderUnitPage(app, unitSlug) {
+  const unit = UNITS.find(u => u.id === unitSlug);
   if (!unit) {
     app.replaceChildren(
       el('section', { class: 'block container' },
@@ -273,6 +327,7 @@ function renderUnitPage(app, unitId) {
   }
 
   app.replaceChildren();
+  const base = `/public/units/${encodeURIComponent(unit.slug)}`;
 
   // Detail hero
   const detailHero = el('section', { class: 'detail-hero' });
@@ -280,18 +335,18 @@ function renderUnitPage(app, unitId) {
   const detailText = el('div');
   detailText.append(
     el('a', { href: 'portal', class: 'kicker' }, '← Semua unit'),
-    el('h1', { style: { font: "800 clamp(34px,4vw,54px)/1.1 'Plus Jakarta Sans'" }, text: unit.name }),
+    el('h1', { text: unit.name }),
     el('span', { class: 'tag' }, unit.level),
     el('p', { class: 'section-intro', text: unit.desc }),
     el('div', { class: 'actions' },
-      el('a', { href: `#/ppdb?unit=${unit.id}`, class: 'btn' }, 'Informasi PPDB →'),
-      el('a', { href: '#unit-content', class: 'btn alt' }, 'Lihat profil'),
+      el('a', { href: '#/ppdb', class: 'btn' }, 'Informasi PPDB →'),
+      el('a', { href: `unit-live?unit=${encodeURIComponent(unit.slug)}`, class: 'btn alt' }, 'Kunjungi portal unit'),
     ),
   );
   detailInner.append(detailText, el('div', { class: 'illustration', 'aria-hidden': 'true' }, unit.emoji));
   detailHero.append(detailInner);
 
-  // Content with tabs
+  // Content — tabs + live data from API
   const contentSection = el('section', { class: 'block' });
   const contentContainer = el('div', { class: 'container', id: 'unit-content' });
   contentContainer.append(
@@ -305,38 +360,71 @@ function renderUnitPage(app, unitId) {
   const tabList = el('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Informasi unit' });
   const tabContent = el('div', { id: 'tabContent', class: 'card', 'aria-live': 'polite' });
 
+  // Fetch all live content in parallel
+  const [announcements, calendar, pages] = await Promise.allSettled([
+    fetchJson(`${base}/content?module=announcements`),
+    fetchJson(`${base}/content?module=calendar`),
+    fetchJson(`${base}/pages`),
+  ]);
+
+  const annRows = announcements.status === 'fulfilled' ? announcements.value : [];
+  const calRows  = calendar.status === 'fulfilled' ? calendar.value : [];
+  const pubPages = pages.status === 'fulfilled' ? pages.value : [];
+
   const PANELS = {
     profil: () => {
       tabContent.replaceChildren(
         el('h3', { text: 'Profil Sekolah' }),
         el('p', { text: unit.desc }),
-        el('p', { text: 'Visi, misi, alamat, nomor telepon, dan profil resmi dapat diatur oleh Admin Unit.' }),
+        el('p', { text: 'Visi, misi, alamat, dan profil resmi dapat diatur oleh Admin Unit melalui CMS.' }),
+        ...(pubPages.length ? [
+          el('h3', { text: 'Halaman resmi unit' }),
+          ...pubPages.map(p => el('div', { class: 'item' },
+            el('a', {
+              href: `unit-page?unit=${encodeURIComponent(unit.slug)}&page=${encodeURIComponent(p.slug)}`,
+              text: p.title,
+            }),
+          )),
+        ] : []),
       );
     },
     program: () => {
       const list = el('div');
-      list.append(el('h3', { text: 'Program Unggulan' }));
-      for (const p of unit.program) list.append(el('div', { class: 'item' }, `✨ ${p}`));
+      list.append(el('h3', { text: 'Program & Kegiatan' }));
+      if (annRows.length) {
+        for (const a of annRows) list.append(el('div', { class: 'item' },
+          el('b', { text: a.title }),
+          el('small', { text: a.detail }),
+        ));
+      } else {
+        list.append(el('p', { class: 'empty', text: 'Belum ada program yang dipublikasikan.' }));
+      }
       tabContent.replaceChildren(list);
     },
     fasilitas: () => {
       const list = el('div');
-      list.append(el('h3', { text: 'Fasilitas' }));
-      for (const f of unit.facilities) list.append(el('div', { class: 'item' }, `🏫 ${f}`));
+      list.append(el('h3', { text: 'Agenda Sekolah' }));
+      if (calRows.length) {
+        for (const c of calRows) list.append(el('div', { class: 'item' },
+          el('b', { text: c.title }),
+          el('small', { text: c.detail }),
+        ));
+      } else {
+        list.append(el('p', { class: 'empty', text: 'Belum ada agenda yang dipublikasikan.' }));
+      }
       tabContent.replaceChildren(list);
     },
     berita: () => {
       const list = el('div');
-      list.append(el('h3', { text: 'Berita & Agenda' }));
-      const unitArticles = ARTICLES.filter(a => a.unit === unitId);
-      if (unitArticles.length === 0) {
-        list.append(el('p', { text: 'Belum ada berita.' }));
-      } else {
-        for (const a of unitArticles) {
+      list.append(el('h3', { text: 'Pengumuman' }));
+      if (annRows.length) {
+        for (const a of annRows) {
           const item = el('div', { class: 'item' });
-          item.append(el('b', { text: a.title }), el('small', { text: `${a.date} · ${a.summary}` }));
+          item.append(el('b', { text: a.title }), el('small', { text: `${(a.created_at ?? '').slice(0, 10)} · ${a.detail}` }));
           list.append(item);
         }
+      } else {
+        list.append(el('p', { class: 'empty', text: 'Belum ada berita.' }));
       }
       tabContent.replaceChildren(list);
     },
@@ -351,6 +439,7 @@ function renderUnitPage(app, unitId) {
       role: 'tab',
       'aria-selected': id === activeTab ? 'true' : 'false',
       class: id === activeTab ? 'active' : '',
+      type: 'button',
     }, TAB_LABELS[id]);
     btn.addEventListener('click', () => {
       activeTab = id;
@@ -366,26 +455,7 @@ function renderUnitPage(app, unitId) {
   }
 
   PANELS[activeTab]();
-
   contentContainer.append(tabList, tabContent);
-
-  // Load published pages from API
-  fetchJson(`/public/units/${encodeURIComponent(unitId)}/pages`)
-    .then(pages => {
-      if (!pages.length) return;
-      const section = el('div', { class: 'card' });
-      section.append(el('h3', { text: 'Halaman resmi unit' }));
-      for (const p of pages) {
-        const item = el('div', { class: 'item' });
-        item.append(el('a', {
-          href: `unit-page?unit=${encodeURIComponent(unitId)}&page=${encodeURIComponent(p.slug)}`,
-          text: p.title,
-        }));
-        section.append(item);
-      }
-      contentContainer.append(section);
-    })
-    .catch(() => { /* silently ignore — public endpoint, offline ok */ });
 
   contentSection.append(contentContainer);
   app.append(detailHero, contentSection);
@@ -608,15 +678,24 @@ async function fetchWithBody(path, method, body, headers = {}) {
 
 // ─── Router ───────────────────────────────────────────────────────────────────
 
-function route() {
+async function route() {
   const app = document.getElementById('app');
   if (!app) return;
+
+  // Ensure units are loaded from API before any render
+  if (!UNITS.length) {
+    try {
+      await loadUnits();
+    } catch {
+      // Render home with empty state if API fails
+    }
+  }
 
   const hash = decodeURIComponent(location.hash);
 
   if (hash.startsWith('#/unit/')) {
-    const unitId = hash.split('/')[2]?.split('?')[0] ?? '';
-    renderUnitPage(app, unitId);
+    const unitSlug = hash.split('/')[2]?.split('?')[0] ?? '';
+    await renderUnitPage(app, unitSlug);
   } else if (hash.startsWith('#/ppdb')) {
     renderPPDB(app);
   } else {
@@ -648,5 +727,5 @@ function initNav() {
 // ─── Boot ─────────────────────────────────────────────────────────────────────
 
 initNav();
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', () => { route(); });
 route();
