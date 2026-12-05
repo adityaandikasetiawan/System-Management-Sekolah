@@ -1,3 +1,0 @@
-Finance targeted: 3 passed in 4.56s
-Academic targeted: 3 passed in 5.53s
-Full suite: timed out before summary.

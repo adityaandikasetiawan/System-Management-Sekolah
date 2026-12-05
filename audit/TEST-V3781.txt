@@ -1,6 +1,0 @@
-....                                                                     [100%]
-4 passed in 11.36s
-
-Node --check workspace-v09.js: passed
-Live API inventory: 412, all 409 previous operations retained
-RTM: 104 unique FR, 103 with existing evidence paths

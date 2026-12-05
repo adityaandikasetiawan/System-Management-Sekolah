@@ -1,4 +1,0 @@
-....                                                                     [100%]
-4 passed in 10.71s
-
-Initial failures: missing provider ID persistence and JWT boundary on webhook; fixed and retested.

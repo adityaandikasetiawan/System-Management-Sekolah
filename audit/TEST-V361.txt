@@ -1,4 +1,0 @@
-...                                                                      [100%]
-3 passed in 10.33s
-
-Python compilation and node --check passed.

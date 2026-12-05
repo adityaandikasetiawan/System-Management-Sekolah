@@ -1,7 +1,0 @@
-Final code: 24 tests passed across two disjoint batches.
-...............                                                          [100%]
-15 passed in 21.79s
-.........                                                                [100%]
-9 passed in 12.74s
-JavaScript syntax: PASS
-Python compilation: PASS

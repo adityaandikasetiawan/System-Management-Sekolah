@@ -1,5 +1,0 @@
-.......................                                                  [100%]
-23 passed in 32.19s
-
-JavaScript syntax: PASS
-Python compilation: PASS

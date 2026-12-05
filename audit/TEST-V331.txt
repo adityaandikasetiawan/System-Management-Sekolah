@@ -1,4 +1,0 @@
-..                                                                       [100%]
-2 passed in 5.32s
-
-Python compile and node --check passed. Initial test fixture failed Room ID required; fixed fixture, retained constraint.

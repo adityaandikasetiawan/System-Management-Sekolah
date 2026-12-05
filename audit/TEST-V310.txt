@@ -1,5 +1,0 @@
-..                                                                       [100%]
-2 passed in 5.18s
-
-node --check workspace-v09.js: passed
-python -m py_compile backend/hr_directory.py backend/main.py: passed

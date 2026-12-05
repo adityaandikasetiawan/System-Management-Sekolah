@@ -933,7 +933,6 @@ register_finance_operations(app,conn,require,audit,now)
 # Serve only explicit public web assets, never the database, source or backups.
 class PublicWebFiles(StaticFiles):
  PUBLIC=frozenset({'index.html','redirect.js','portal.html','portal.js','portal.css','cms.html','cms.js','cms.css','page-preview.html','page-view.js','page-view.css','unit-page.html','unit-live.html','unit-live.js','cms-site.js','unit-site.js','cms-contact.js','unit-contact.js','workspace-v09.html','workspace-v09.js','workspace-v09.css','dashboard-v340.css','design-system.css','styles.css'})
- # HTML_PAGES: names without .html extension that resolve to their .html counterpart.
  HTML_PAGES=frozenset({'index','portal','cms','workspace-v09','unit-live','page-preview','unit-page'})
  async def get_response(self,path,scope):
   # Resolve extensionless requests to their .html counterpart.

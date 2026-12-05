@@ -1,5 +1,0 @@
-..                                                                       [100%]
-2 passed in 5.68s
-
-node --check workspace-v09.js: passed
-py_compile backend/discipline.py: passed
