@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Semua unit pendidikan Baituljannah — TK, SD, SMP, dan SMK.">
+<title>Unit Sekolah — Baituljannah</title>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="skip" href="#app">Lewati ke konten utama</a>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="portal"><span class="mark" aria-hidden="true">✦</span>Baituljannah</a>
+  <nav class="nav__links" id="links" aria-label="Navigasi utama">
+    <a href="portal">Beranda</a>
+    <a href="unit" class="active">Unit Sekolah</a>
+    <a href="berita">Berita</a>
+    <a href="ppdb">PPDB</a>
+    <a href="unit-live?unit=sd-baituljannah">Portal SD</a>
+  </nav>
+  <a class="nav__cta" href="workspace-v09">Masuk Workspace <span aria-hidden="true">→</span></a>
+  <button class="hamb" id="hamb" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+</header>
+
+<main id="app">
+  <div class="page-enter">
+    <section class="hero" style="padding-bottom:24px">
+      <div class="container">
+        <span class="hero__pill"><span class="dot" aria-hidden="true"></span> 4 unit pendidikan aktif</span>
+        <h1>Unit <em>Sekolah</em></h1>
+        <p class="hero__sub">Empat jenjang pendidikan dalam satu jaringan. Pilih unit untuk melihat program, fasilitas, dan portal publiknya.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <div class="tabs" id="levelTabs" role="tablist" aria-label="Filter jenjang">
+          <button class="tab active" data-level="all" role="tab" aria-selected="true">Semua</button>
+          <button class="tab" data-level="tk" role="tab" aria-selected="false">TK</button>
+          <button class="tab" data-level="sd" role="tab" aria-selected="false">SD</button>
+          <button class="tab" data-level="smp" role="tab" aria-selected="false">SMP</button>
+          <button class="tab" data-level="smk" role="tab" aria-selected="false">SMK</button>
+        </div>
+        <div class="units-grid" id="unitGrid"></div>
+        <p class="lead" id="emptyMsg" style="display:none;text-align:center;padding:48px 0;color:var(--muted)">Tidak ada unit pada jenjang ini.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <div class="footer__logo"><span class="mark" aria-hidden="true">✦</span>Baituljannah</div>
+      <p style="font-size:14px">Jaringan pendidikan Islam — TK, SD, SMP, dan SMK.</p>
+    </div>
+    <div>
+      <h4>Portal</h4>
+      <a href="portal">Beranda</a><a href="unit">Unit Sekolah</a><a href="berita">Berita</a><a href="ppdb">PPDB</a>
+    </div>
+    <div>
+      <h4>Unit</h4>
+      <a href="unit-live?unit=tk-baituljannah">TK</a><a href="unit-live?unit=sd-baituljannah">SD</a><a href="unit-live?unit=smp-baituljannah">SMP</a><a href="unit-live?unit=smk-baituljannah">SMK</a>
+    </div>
+  </div>
+  <div class="container"><small>© 2026 Baituljannah School Network</small></div>
+</footer>
+
+<script src="unit-list.js"></script>
+</body>
+</html>

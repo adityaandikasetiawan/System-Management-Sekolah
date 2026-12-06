@@ -1,1 +1,163 @@
-<!doctype html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Portal informasi dan layanan sekolah Baituljannah"><title>Baituljannah | Portal Sekolah</title><link rel="stylesheet" href="portal.css"><link rel="stylesheet" href="design-system.css"></head><body><a class="bj-skip" href="#app">Lewati ke konten utama</a><header class="top"><a class="brand" href="portal"><span class="mark">✦</span> Baituljannah <small>School Network</small></a><button class="hamb" id="hamb" aria-label="Buka navigasi" aria-expanded="false">☰</button><nav id="links"><a href="#beranda">Beranda</a><a href="#unit">Unit Sekolah</a><a href="#berita">Berita & Kegiatan</a><a href="#layanan">Layanan</a><a href="#kontak">Kontak</a><a class="navbtn" href="workspace-v09">Workspace ↗</a></nav></header><main id="app"></main><footer id="kontak"><div><strong>✦ Baituljannah School Network</strong><p>Platform informasi sekolah dan unit pendidikan.</p></div><div><b>Hubungi sekolah</b><p>Kontak dan alamat resmi diisi oleh pengelola sekolah.</p></div><small>© 2026 Baituljannah · Data yang ditampilkan adalah contoh demonstrasi.</small></footer><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="portal.js"></script></body></html>
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Jaringan sekolah Baituljannah — TK, SD, SMP, dan SMK dalam satu portal. Informasi program, berita, dan PPDB online.">
+<title>Baituljannah — Jaringan Sekolah</title>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="skip" href="#app">Lewati ke konten utama</a>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="portal"><span class="mark" aria-hidden="true">✦</span>Baituljannah</a>
+  <nav class="nav__links" id="links" aria-label="Navigasi utama">
+    <a href="portal" class="active">Beranda</a>
+    <a href="unit">Unit Sekolah</a>
+    <a href="berita">Berita</a>
+    <a href="ppdb">PPDB</a>
+    <a href="unit-live?unit=sd-baituljannah">Portal SD</a>
+  </nav>
+  <a class="nav__cta" href="workspace-v09">Masuk Workspace <span aria-hidden="true">→</span></a>
+  <button class="hamb" id="hamb" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+</header>
+
+<main id="app">
+  <div class="page-enter">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <span class="hero__pill"><span class="dot" aria-hidden="true"></span> PPDB 2027/2028 sudah dibuka</span>
+          <h1>Tempat anak <em>tumbuh</em> dan bermimpi.</h4></h1>
+          <p class="hero__sub">Empat unit pendidikan — TK, SD, SMP, dan SMK — dalam satu jaringan Baituljannah. Program, berita, dan pendaftaran semuanya di sini.</p>
+          <div class="hero__actions">
+            <a class="btn btn--fill" href="ppdb">Daftar Sekarang <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="unit">Lihat Unit Kami</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="ring"></div>
+          <div class="photo">🏫</div>
+          <div class="chip chip--a">🎯 Pendidikan Karakter<small>Kurikulum merdeka</small></div>
+          <div class="chip chip--b">📚 Perpustakaan<small>Setiap unit</small></div>
+          <div class="chip chip--c">🔬 Lab &amp; Studio<small>Fasilitas lengkap</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="container">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" id="marqueeTrack">
+          <span>✦ <b>TK</b> Baituljannah</span>
+          <span>✦ <b>SD</b> Baituljannah</span>
+          <span>✦ <b>SMP</b> Baituljannah</span>
+          <span>✦ <b>SMK</b> Baituljannah</span>
+          <span>✦ <b>4 Unit</b> Pendidikan</span>
+          <span>✦ <b>2027/2028</b> PPDB Dibuka</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- UNITS -->
+    <section class="section" id="unit">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <h2>Pilih unit pendidikan</h2>
+            <p class="lead">Setiap unit punya program, fasilitas, dan jadwal PPDB sendiri. Klik untuk melihat portal unit.</p>
+          </div>
+          <a class="btn btn--ghost" href="unit">Semua Unit <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+        <div class="units-grid" id="unitGrid"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" style="background:var(--surface)">
+      <div class="container">
+        <div class="sec-head reveal"><div><h2>Layanan untuk keluarga</h2></div></div>
+        <div class="units-grid">
+          <div class="unit-card reveal" style="--unit-color:var(--accent)">
+            <div class="unit-card__emoji">📝</div>
+            <span class="unit-card__tag">Admisi</span>
+            <h3>PPDB Online</h3>
+            <p>Formulir pendaftaran, upload dokumen, dan cek status — semua dari rumah.</p>
+            <a class="unit-card__link" href="ppdb">Lihat alur <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+          <div class="unit-card reveal" style="--unit-color:var(--accent2)">
+            <div class="unit-card__emoji">👨‍👩‍👧</div>
+            <span class="unit-card__tag">Portal</span>
+            <h3>Portal Orang Tua</h3>
+            <p>Nilai, absensi, tagihan SPP, dan rapor anak — setelah login aman.</p>
+            <a class="unit-card__link" href="workspace-v09">Masuk <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+          <div class="unit-card reveal" style="--unit-color:#7c3aed">
+            <div class="unit-card__emoji">📆</div>
+            <span class="unit-card__tag">Informasi</span>
+            <h3>Berita &amp; Agenda</h3>
+            <p>Pengumuman dan agenda terbaru dari seluruh unit, selalu terbaru.</p>
+            <a class="unit-card__link" href="berita">Baca berita <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LATEST NEWS -->
+    <section class="section" id="berita-terbaru">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div><h2>Berita terbaru</h2></div>
+          <a class="btn btn--ghost" href="berita">Semua Berita <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+        <div class="news-grid" id="newsGrid"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Siap bergabung dengan keluarga Baituljannah?</h2>
+            <p>Pendaftaran siswa baru 2027/2028 untuk semua unit sudah dibuka.</p>
+          </div>
+          <a class="btn btn--fill" href="ppdb">Daftar Sekarang <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <div class="footer__logo"><span class="mark" aria-hidden="true">✦</span>Baituljannah</div>
+      <p style="font-size:14px">Jaringan pendidikan Islam — TK, SD, SMP, dan SMK di satu naungan.</p>
+    </div>
+    <div>
+      <h4>Portal</h4>
+      <a href="portal">Beranda</a>
+      <a href="unit">Unit Sekolah</a>
+      <a href="berita">Berita</a>
+      <a href="ppdb">PPDB</a>
+    </div>
+    <div>
+      <h4>Unit</h4>
+      <a href="unit-live?unit=tk-baituljannah">TK Baituljannah</a>
+      <a href="unit-live?unit=sd-baituljannah">SD Baituljannah</a>
+      <a href="unit-live?unit=smp-baituljannah">SMP Baituljannah</a>
+      <a href="unit-live?unit=smk-baituljannah">SMK Baituljannah</a>
+    </div>
+  </div>
+  <div class="container"><small>© 2026 Baituljannah School Network · Dibangun dengan ❤️ untuk pendidikan</small></div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="portal.js"></script>
+</body>
+</html>

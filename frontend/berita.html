@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Berita, pengumuman, dan agenda terbaru dari seluruh unit Baituljannah.">
+<title>Berita & Agenda — Baituljannah</title>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="skip" href="#app">Lewati ke konten utama</a>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="portal"><span class="mark" aria-hidden="true">✦</span>Baituljannah</a>
+  <nav class="nav__links" id="links" aria-label="Navigasi utama">
+    <a href="portal">Beranda</a>
+    <a href="unit">Unit Sekolah</a>
+    <a href="berita" class="active">Berita</a>
+    <a href="ppdb">PPDB</a>
+    <a href="unit-live?unit=sd-baituljannah">Portal SD</a>
+  </nav>
+  <a class="nav__cta" href="workspace-v09">Masuk Workspace <span aria-hidden="true">→</span></a>
+  <button class="hamb" id="hamb" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+</header>
+
+<main id="app">
+  <div class="page-enter">
+    <section class="hero" style="padding-bottom:24px">
+      <div class="container">
+        <span class="hero__pill"><span class="dot" aria-hidden="true"></span> Pengumuman &amp; agenda live</span>
+        <h1>Berita &amp; <em>Agenda</em></h1>
+        <p class="hero__sub">Kabar terbaru dari seluruh unit. Filter per unit untuk melihat yang relevan untuk Anda.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <div class="tabs" id="unitTabs" role="tablist" aria-label="Filter unit">
+          <button class="tab active" data-unit="all" role="tab" aria-selected="true">Semua Unit</button>
+        </div>
+        <div class="news-grid" id="newsGrid"></div>
+        <p class="lead" id="emptyMsg" style="display:none;text-align:center;padding:48px 0;color:var(--muted)">Belum ada berita untuk unit ini.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <div class="footer__logo"><span class="mark" aria-hidden="true">✦</span>Baituljannah</div>
+      <p style="font-size:14px">Jaringan pendidikan Islam — TK, SD, SMP, dan SMK.</p>
+    </div>
+    <div>
+      <h4>Portal</h4>
+      <a href="portal">Beranda</a><a href="unit">Unit</a><a href="berita">Berita</a><a href="ppdb">PPDB</a>
+    </div>
+    <div>
+      <h4>Unit</h4>
+      <a href="unit-live?unit=tk-baituljannah">TK</a><a href="unit-live?unit=sd-baituljannah">SD</a><a href="unit-live?unit=smp-baituljannah">SMP</a><a href="unit-live?unit=smk-baituljannah">SMK</a>
+    </div>
+  </div>
+  <div class="container"><small>© 2026 Baituljannah School Network</small></div>
+</footer>
+
+<script src="news-list.js"></script>
+</body>
+</html>

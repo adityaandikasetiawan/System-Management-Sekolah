@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pendaftaran Peserta Didik Baru (PPDB) online Baituljannah 2027/2028.">
+<title>PPDB 2027/2028 — Baituljannah</title>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="skip" href="#app">Lewati ke konten utama</a>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="portal"><span class="mark" aria-hidden="true">✦</span>Baituljannah</a>
+  <nav class="nav__links" id="links" aria-label="Navigasi utama">
+    <a href="portal">Beranda</a>
+    <a href="unit">Unit Sekolah</a>
+    <a href="berita">Berita</a>
+    <a href="ppdb" class="active">PPDB</a>
+    <a href="unit-live?unit=sd-baituljannah">Portal SD</a>
+  </nav>
+  <a class="nav__cta" href="workspace-v09">Masuk Workspace <span aria-hidden="true">→</span></a>
+  <button class="hamb" id="hamb" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+</header>
+
+<main id="app">
+  <div class="page-enter">
+    <section class="hero" style="padding-bottom:24px">
+      <div class="container">
+        <span class="hero__pill"><span class="dot" aria-hidden="true"></span> Dibuka s.d. 30 Juni 2027</span>
+        <h1>Pendaftaran <em>Siswa Baru</em></h1>
+        <p class="hero__sub">Empat langkah dari formulir hingga siswa aktif. Semua online, tanpa antre.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <div class="sec-head"><div><h2>Alur pendaftaran</h2></div></div>
+        <div class="ppdb-steps">
+          <div class="ppdb-step reveal"><div class="ppdb-step__num"></div><h3>Isi formulir</h3><p>Pilih periode dan unit, isi data calon siswa.</p></div>
+          <div class="ppdb-step reveal"><div class="ppdb-step__num"></div><h3>Upload dokumen</h3><p>Akte, KK, dan foto — langsung dari HP.</p></div>
+          <div class="ppdb-step reveal"><div class="ppdb-step__num"></div><h3>Verifikasi</h3><p>Panitia review dan kirim pengumuman.</p></div>
+          <div class="ppdb-step reveal"><div class="ppdb-step__num"></div><h3>Siswa aktif</h3><p>Bayar registrasi, akun langsung aktif.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--surface)">
+      <div class="container" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:32px;align-items:start">
+        <div>
+          <div class="sec-head"><div><h2>Formulir pendaftaran</h2></div></div>
+          <form class="ppdb-form" id="applyForm">
+            <label>Periode PPDB
+              <select name="period_id" required><option value="">Memuat periode…</option></select>
+            </label>
+            <label>Nama calon siswa
+              <input name="name" required maxlength="120" placeholder="Nama lengkap">
+            </label>
+            <label>Nomor HP orang tua
+              <input name="parent_phone" type="tel" required maxlength="16" placeholder="08xxxxxxxxxx">
+            </label>
+            <label style="display:flex;gap:10px;align-items:flex-start;font-size:14px">
+              <input type="checkbox" name="consent" required style="width:auto;height:auto">
+              <span>Saya setuju data uji digunakan untuk proses pendaftaran development.</span>
+            </label>
+            <button class="btn btn--fill" type="submit" disabled style="width:100%">Daftar <span class="arr" aria-hidden="true">→</span></button>
+            <p class="form-msg" id="applyResult" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div>
+          <div class="sec-head"><div><h2>Cek status pendaftaran</h2></div></div>
+          <form class="ppdb-form" id="trackForm">
+            <label>Kode pelacakan
+              <input name="tracking_code" required placeholder="Kode dari pendaftaran">
+            </label>
+            <button class="btn btn--ghost" type="submit" style="width:100%">Periksa Status</button>
+            <p class="form-msg" id="trackResult" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="sec-head" style="margin-top:40px"><div><h2>Dokumen &amp; registrasi</h2></div></div>
+          <form class="ppdb-form" id="docForm">
+            <label>ID pendaftaran
+              <input name="aid" type="number" required placeholder="Contoh: 3">
+            </label>
+            <label>Kode pelacakan
+              <input name="code" type="password" required>
+            </label>
+            <button class="btn btn--ghost" type="submit" style="width:100%">Lihat Persyaratan</button>
+            <div id="docResult" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <div class="footer__logo"><span class="mark" aria-hidden="true">✦</span>Baituljannah</div>
+      <p style="font-size:14px">Jaringan pendidikan Islam — TK, SD, SMP, dan SMK.</p>
+    </div>
+    <div>
+      <h4>Portal</h4>
+      <a href="portal">Beranda</a><a href="unit">Unit</a><a href="berita">Berita</a><a href="ppdb">PPDB</a>
+    </div>
+    <div>
+      <h4>Unit</h4>
+      <a href="unit-live?unit=tk-baituljannah">TK</a><a href="unit-live?unit=sd-baituljannah">SD</a><a href="unit-live?unit=smp-baituljannah">SMP</a><a href="unit-live?unit=smk-baituljannah">SMK</a>
+    </div>
+  </div>
+  <div class="container"><small>© 2026 Baituljannah School Network</small></div>
+</footer>
+
+<script src="ppdb-form.js"></script>
+</body>
+</html>
