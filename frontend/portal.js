@@ -690,7 +690,6 @@ async function route() {
       // Render home with empty state if API fails
     }
   }
-
   const hash = decodeURIComponent(location.hash);
 
   if (hash.startsWith('#/unit/')) {
